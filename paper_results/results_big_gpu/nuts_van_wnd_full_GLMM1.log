@@ -1,0 +1,18 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64
+[bench_nuts] n_devices=1  shards=1  par_per_shard=140
+[bench_nuts] BENCH_ONLY filter -> 1 models
+
+=== GLMM_data_GLMM1_model ===
+  [warmup] mode=window_full  t_adapt=39.4s  step_size=0.3235  acc=0.793  inv_mass_shape=(237, 237)
+  [burnin] chunked: 2000 iters in chunks of 500
+  [burnin] t_burnin=8.7s  (2000 NUTS iters)
+  [sample] chunked: 8000 iters in chunks of 500
+  [sample] t_sample=33.6s  (8000 NUTS iters, ~15.0 grads/iter, mean_acc=0.867)
+  t_map=1.10  t_hess=0.11  t_adapt=39.43  t_burnin=8.73  t_sample=33.60
+  variant: precond=vanilla  warmup=window_full  inv_mass_shape=(237, 237)  max_doublings=10  div_thr=1000
+  step=0.3235  grads/iter=15.00  ess(avg/worst)=13,425/8656.5
+  g/ess_avg = 9.03 ± 0.0748     g/ess_worst = 15.19 ± 1.29
+  ess_avg/sec (total) = 57,146 ± 494.6     ess_worst/sec (total) = 33,137 ± 2644.5
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 1/1 succeeded. NPZ: results_big/bench_nuts_van_wnd_full_GLMM1.npz

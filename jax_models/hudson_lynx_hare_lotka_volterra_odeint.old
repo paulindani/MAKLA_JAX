@@ -1,0 +1,198 @@
+import json
+import jax
+import jax.numpy as jnp
+from jax.experimental.ode import odeint
+from jax.scipy.stats import norm
+from pathlib import Path
+script_dir = Path(__file__).parent
+
+# -----------------------------------------------------------------------------
+# 1. Load Data
+# -----------------------------------------------------------------------------
+
+def load_data():
+    with open(script_dir/'hudson_lynx_hare.json', 'r') as f:
+        data = json.load(f)
+    return {
+        'N': data['N'],
+        'ts': jnp.array(data['ts']),
+        'y_init': jnp.array(data['y_init']),
+        'y': jnp.array(data['y'])
+    }
+
+_DATA = load_data()
+
+# -----------------------------------------------------------------------------
+# 2. Dimensions
+# -----------------------------------------------------------------------------
+
+def constrained_dim():
+    """
+    Returns the number of scalar parameters in the constrained space.
+    theta (4) + z_init (2) + sigma (2) = 8
+    """
+    return 8
+
+def unconstrained_dim():
+    """
+    Returns the dimension of the unconstrained parameter vector.
+    theta (4) + z_init (2) + sigma (2) = 8
+    """
+    return 8
+
+# -----------------------------------------------------------------------------
+# 3. Model Dynamics (ODE)
+# -----------------------------------------------------------------------------
+
+def dz_dt(z, t, theta):
+    """
+    Lotka-Volterra equations.
+    z: [u, v] (prey, predator)
+    theta: [alpha, beta, gamma, delta]
+    """
+    u = z[0]
+    v = z[1]
+    
+    alpha = theta[0]
+    beta = theta[1]
+    gamma = theta[2]
+    delta = theta[3]
+    
+    du_dt = (alpha - beta * v) * u
+    dv_dt = (-gamma + delta * u) * v
+    
+    return jnp.stack([du_dt, dv_dt])
+
+# -----------------------------------------------------------------------------
+# 4. Parameter Transformations
+# -----------------------------------------------------------------------------
+
+def constrain_params(params_unc):
+    """
+    Converts unconstrained parameters (flat vector) to a dictionary of 
+    constrained parameters.
+    
+    All parameters are lower=0, so transform is exp().
+    
+    Mapping:
+    0-3: theta (alpha, beta, gamma, delta)
+    4-5: z_init
+    6-7: sigma
+    """
+    # Apply exp to all since all are lower=0
+    params_con_vec = jnp.exp(params_unc)
+    
+    return {
+        "theta": params_con_vec[0:4],
+        "z_init": params_con_vec[4:6],
+        "sigma": params_con_vec[6:8]
+    }
+
+def unconstrain_params(params_con):
+    """
+    Converts a dictionary of constrained parameters to an unconstrained 
+    flat vector.
+    """
+    theta = params_con["theta"]
+    z_init = params_con["z_init"]
+    sigma = params_con["sigma"]
+    
+    # Concatenate and apply log
+    con_vec = jnp.concatenate([
+        jnp.array(theta), 
+        jnp.array(z_init), 
+        jnp.array(sigma)
+    ])
+    return jnp.log(con_vec)
+
+# -----------------------------------------------------------------------------
+# 5. Negative Log Posterior (NLP)
+# -----------------------------------------------------------------------------
+
+def nlp(params_unc):
+    """
+    Computes the negative log posterior density.
+    Returns: - (log_prior + log_likelihood + log_jacobian)
+    """
+    # 1. Transform Parameters & Jacobian
+    # ---------------------------------------------------
+    # All parameters are strictly positive (lower=0), so we use exp transform.
+    # Jacobian of exp(y) is exp(y), log det Jacobian is y.
+    
+    params_con = jnp.exp(params_unc)
+    log_jac = jnp.sum(params_unc)
+    
+    theta = params_con[0:4]   # [alpha, beta, gamma, delta]
+    z_init = params_con[4:6]
+    sigma = params_con[6:8]
+    
+    # Unconstrained values (useful for lognormal priors)
+    # theta_unc = params_unc[0:4]
+    z_init_unc = params_unc[4:6]
+    sigma_unc = params_unc[6:8]
+
+    # 2. Priors
+    # ---------------------------------------------------
+    log_prior = 0.0
+    
+    # theta[{1, 3}] ~ normal(1, 0.5) -> alpha, gamma (indices 0, 2)
+    log_prior += norm.logpdf(theta[0], loc=1.0, scale=0.5)
+    log_prior += norm.logpdf(theta[2], loc=1.0, scale=0.5)
+    
+    # theta[{2, 4}] ~ normal(0.05, 0.05) -> beta, delta (indices 1, 3)
+    log_prior += norm.logpdf(theta[1], loc=0.05, scale=0.05)
+    log_prior += norm.logpdf(theta[3], loc=0.05, scale=0.05)
+    
+    # sigma ~ lognormal(-1, 1)
+    # This implies log(sigma) ~ normal(-1, 1). 
+    # Since sigma_unc = log(sigma), we can put the prior directly on sigma_unc.
+    # The Jacobian adjustment for the variable transform exp() cancels with the -log(sigma) 
+    # term from the density change of variable formula P(y) = P(x)|dx/dy| if we did it on sigma.
+    # So simpler: sigma_unc ~ normal(-1, 1)
+    log_prior += jnp.sum(norm.logpdf(sigma_unc, loc=-1.0, scale=1.0))
+    
+    # z_init ~ lognormal(log(10), 1)
+    # Similar logic: z_init_unc ~ normal(log(10), 1)
+    log_prior += jnp.sum(norm.logpdf(z_init_unc, loc=jnp.log(10.0), scale=1.0))
+    
+    # 3. Model Dynamics (Likelihood)
+    # ---------------------------------------------------
+    ts = _DATA['ts']
+    y_init_obs = _DATA['y_init']
+    y_obs = _DATA['y']
+    
+    # Initial observation likelihood
+    # y_init ~ lognormal(log(z_init), sigma)
+    # log(y_init) ~ normal(log(z_init), sigma)
+    # log(z_init) is exactly z_init_unc
+    log_lik_init = jnp.sum(norm.logpdf(jnp.log(y_init_obs), loc=z_init_unc, scale=sigma))
+    
+    # Solve ODE
+    # We need outputs at 'ts'. The initial condition is at t=0.
+    # odeint expects time points including the start if we want to solve from there.
+    # We create a time grid [0, t1, t2, ..., tN]
+    t_eval = jnp.concatenate([jnp.array([0.0]), ts])
+    
+    # jax.experimental.ode.odeint(func, y0, t, *args)
+    # Tolerances chosen to match typical Stan defaults or ensure precision
+    z_all = odeint(dz_dt, z_init, t_eval, theta, rtol=1e-6, atol=1e-6)
+    
+    # z_all[0] corresponds to t=0 (should be z_init).
+    # z_all[1:] corresponds to ts.
+    z_sol = z_all[1:]
+    
+    # Trajectory likelihood
+    # y ~ lognormal(log(z), sigma)
+    # log(y) ~ normal(log(z), sigma)
+    # We use z_sol for z.
+    # Safe log in case z goes negative (though ODE keeps positive for positive params)
+    log_z_sol = jnp.log(jnp.maximum(z_sol, 1e-10))
+    
+    # Broadcasting: y_obs is (N, 2), log_z_sol is (N, 2), sigma is (2,) broadcasted to (N, 2)
+    log_lik_traj = jnp.sum(norm.logpdf(jnp.log(y_obs), loc=log_z_sol, scale=sigma))
+    
+    # 4. Total Probability
+    # ---------------------------------------------------
+    total_log_prob = log_prior + log_lik_init + log_lik_traj + log_jac
+    
+    return -total_log_prob

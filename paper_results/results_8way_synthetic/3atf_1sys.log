@@ -1,0 +1,55 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_3phase_atf] devices=14  shards=14  par_per_shard=10
+  ADAPT_TIME=2000.0  RESET_TIMES=[200.0, 400.0, 600.0, 800.0, 1000.0]  PRR=0.5
+  NUM_SYSTEMS=1
+  H_START=2.4  H_DECREASE_FACTOR=0.8  TARGET=16.0
+  BURNIN_TIME=2000.0  SAMPLE_TIME=8000.0
+  N_CHAINS_ADAPT=20  N_CHAINS_SAMPLE=140
+  GAM=0.1  INIT_NOISE=1.0  EPS=1e-06  C_INIT=1.0
+[bench_3phase_atf] BENCH_ONLY filter -> 2 models
+
+=== synthetic_banana_gc_d2 ===
+    [adapt] h=2.4000  acc_check=0.151  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.165  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.159  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.156  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.273  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.288  target=0.951  (too big)
+    [adapt] h=0.6291  acc_check=0.467  target=0.961  (too big)
+    [adapt] h=0.5033  acc_check=0.375  target=0.969  (too big)
+    [adapt] h=0.4027  acc_check=0.486  target=0.975  (too big)
+    [adapt] h=0.3221  acc_check=0.595  target=0.980  (too big)
+    [adapt] h=0.2577  acc_check=0.634  target=0.984  (too big)
+    [adapt] h=0.2062  acc_check=0.674  target=0.987  (too big)
+    [adapt] h=0.1649  acc_check=0.689  target=0.990  (too big)
+    [adapt] h=0.1319  acc_check=0.783  target=0.992  (too big)
+    [adapt] h=0.1056  acc_check=0.937  target=0.993  (too big)
+    [adapt] h=0.0844  acc_check=0.955  target=0.995  (too big)
+    [adapt] h=0.0676  acc_check=0.977  target=0.996  (too big)
+    [adapt] h=0.0540  acc_check=0.990  target=0.997  (too big)
+    [adapt] h=0.0432  acc_check=0.997  target=0.997  (too big)
+    [adapt] h=0.0346  acc_check=0.998  target=0.998  (ACCEPT)
+    [refine] h=0.0346  acc=0.998  target=0.998  (ACCEPT)
+    [refine ↑] h=0.0432  acc=0.997  target=0.997  (too big)
+  d=2  t_map=0.17  t_hess=0.12  t_adapt=4.30  t_h_refine=0.14  t_burnin=0.25  t_sample=1.02
+  h=0.0346  n_burn/n_samp=57825/231297  adapt_acc=0.998  sample_acc=0.998  ess(avg/worst)=1633.1/300.7
+  g/ess_avg = 850.8 ± 81.14     g/ess_worst = 1546.1 ± 157.9
+  ess_avg/sec (total) = 231,864 ± 38,802     ess_worst/sec (total) = 41,520 ± 4282.7
+  R-hat(min/max)=1.0002/1.0017
+
+=== synthetic_student_t_d10 ===
+    [adapt] h=2.4000  acc_check=0.398  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.451  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.672  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.848  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.930  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.958  target=0.951  (ACCEPT)
+    [refine] h=0.7864  acc=0.962  target=0.951  (ACCEPT)
+    [refine ↑] h=0.9830  acc=0.928  target=0.939  (too big)
+  d=10  t_map=0.15  t_hess=0.15  t_adapt=2.12  t_h_refine=0.04  t_burnin=0.05  t_sample=0.17
+  h=0.7864  n_burn/n_samp=2544/10173  adapt_acc=0.958  sample_acc=0.961  ess(avg/worst)=4771.5/4552.1
+  g/ess_avg = 4.28 ± 0.5841     g/ess_worst = 4.59 ± 0.6488
+  ess_avg/sec (total) = 4,077,602 ± 565,813     ess_worst/sec (total) = 3,783,546 ± 553,157
+  R-hat(min/max)=1.0000/1.0001
+
+Done. 2/2 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_3atf_1sys.npz

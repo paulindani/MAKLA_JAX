@@ -1,0 +1,72 @@
+=== bench_8way_synthetic ===
+  targets   : ['synthetic_student_t_d10', 'synthetic_banana_gc_d2']
+  out_dir   : /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic
+  budget    : burnin=2000.0  sample=8000.0  (diffusion-time, MAKLA/MALA-family)
+  samplers  : ['makla', '3atf_1sys', '3atf_2sys', 'coupled_makla', 'mala_fxa', 'amala_1sys_fxa', 'amala_2sys_fxa', 'coupled_mala_fxa']
+
+[makla] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_makla.py
+[makla] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0'}
+[makla] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[makla] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/makla.log
+[makla] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_makla.npz
+[makla] DONE in 7.4s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+[3atf_1sys] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[3atf_1sys] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0', 'BENCH_NUM_SYSTEMS': '1'}
+[3atf_1sys] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[3atf_1sys] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/3atf_1sys.log
+[3atf_1sys] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_3atf_1sys.npz
+[3atf_1sys] DONE in 22.5s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+[3atf_2sys] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[3atf_2sys] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0', 'BENCH_NUM_SYSTEMS': '2'}
+[3atf_2sys] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[3atf_2sys] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/3atf_2sys.log
+[3atf_2sys] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_3atf_2sys.npz
+[3atf_2sys] DONE in 21.2s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+[coupled_makla] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_coupled_makla.py
+[coupled_makla] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0'}
+[coupled_makla] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[coupled_makla] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/coupled_makla.log
+[coupled_makla] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_coupled_makla.npz
+[coupled_makla] DONE in 12.8s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+[mala_fxa] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_mala.py
+[mala_fxa] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0', 'BENCH_ACC_TARGET': '0.574', 'BENCH_H_START': '1.0'}
+[mala_fxa] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[mala_fxa] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/mala_fxa.log
+[mala_fxa] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_mala_fxa.npz
+[mala_fxa] DONE in 6.8s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+[amala_1sys_fxa] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf_mala.py
+[amala_1sys_fxa] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0', 'BENCH_ACC_TARGET': '0.574', 'BENCH_H_START': '1.0', 'BENCH_NUM_SYSTEMS': '1'}
+[amala_1sys_fxa] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[amala_1sys_fxa] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/amala_1sys_fxa.log
+[amala_1sys_fxa] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_amala_1sys_fxa.npz
+[amala_1sys_fxa] DONE in 24.5s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+[amala_2sys_fxa] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf_mala.py
+[amala_2sys_fxa] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0', 'BENCH_ACC_TARGET': '0.574', 'BENCH_H_START': '1.0', 'BENCH_NUM_SYSTEMS': '2'}
+[amala_2sys_fxa] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[amala_2sys_fxa] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/amala_2sys_fxa.log
+[amala_2sys_fxa] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_amala_2sys_fxa.npz
+[amala_2sys_fxa] DONE in 27.3s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+[coupled_mala_fxa] launching /Users/danielpaulin/venv314/bin/python /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_coupled_mala.py
+[coupled_mala_fxa] extra env: {'BENCH_BURNIN_TIME': '2000.0', 'BENCH_SAMPLE_TIME': '8000.0', 'BENCH_ACC_TARGET': '0.574', 'BENCH_H_START': '1.0'}
+[coupled_mala_fxa] BENCH_ONLY = synthetic_student_t_d10,synthetic_banana_gc_d2
+[coupled_mala_fxa] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/coupled_mala_fxa.log
+[coupled_mala_fxa] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_coupled_mala_fxa.npz
+[coupled_mala_fxa] DONE in 16.8s  --  npz now contains: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+======================================================================
+Wall-time per sampler:
+  makla                  7.4s
+  3atf_1sys              22.5s
+  3atf_2sys              21.2s
+  coupled_makla          12.8s
+  mala_fxa               6.8s
+  amala_1sys_fxa         24.5s
+  amala_2sys_fxa         27.3s
+  coupled_mala_fxa       16.8s

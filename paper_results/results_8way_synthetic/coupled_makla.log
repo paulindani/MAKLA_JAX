@@ -1,0 +1,51 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_coupled_makla] jax 0.10.0, devices=14, INDEPENDENT_SHARDS=True, n_shards=14
+[bench_coupled_makla] BENCH_ONLY -> running 2 models
+[bench_coupled_makla] running 2 models -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_coupled_makla.npz
+
+=== synthetic_banana_gc_d2 ===
+    h=2.4000  acc=0.139  target=0.850  (too big)
+    h=1.9200  acc=0.181  target=0.880  (too big)
+    h=1.5360  acc=0.200  target=0.904  (too big)
+    h=1.2288  acc=0.235  target=0.923  (too big)
+    h=0.9830  acc=0.314  target=0.939  (too big)
+    h=0.7864  acc=0.343  target=0.951  (too big)
+    h=0.6291  acc=0.401  target=0.961  (too big)
+    h=0.5033  acc=0.513  target=0.969  (too big)
+    h=0.4027  acc=0.546  target=0.975  (too big)
+    h=0.3221  acc=0.634  target=0.980  (too big)
+    h=0.2577  acc=0.708  target=0.984  (too big)
+    h=0.2062  acc=0.697  target=0.987  (too big)
+    h=0.1649  acc=0.755  target=0.990  (too big)
+    h=0.1319  acc=0.868  target=0.992  (too big)
+    h=0.1056  acc=0.898  target=0.993  (too big)
+    h=0.0844  acc=0.942  target=0.995  (too big)
+    h=0.0676  acc=0.975  target=0.996  (too big)
+    h=0.0540  acc=0.983  target=0.997  (too big)
+    h=0.0432  acc=0.987  target=0.997  (too big)
+    h=0.0346  acc=0.997  target=0.998  (too big)
+    h=0.0277  acc=0.999  target=0.998  (ACCEPT)
+  d=2  N=224 (14 shards × 16/shard, 8/system/shard)  t_map=0.16  t_hess=0.07  t_adapt=1.44  t_burnin=0.52  t_sample=2.05
+  h=0.0277  n_burn/n_samp=72281/289121  acc=0.998  ess(avg/worst)=830.6/409.2
+  g/ess_avg = 1919.7 ± 589.9     g/ess_worst = 2908.7 ± 967.9
+  ess_avg/sec (total) = 48,605 ± 13,550     ess_worst/sec (total) = 24,467 ± 8651.3
+  R-hat(min/max)=1.0004/1.0012
+
+=== synthetic_student_t_d10 ===
+    h=2.4000  acc=0.373  target=0.850  (too big)
+    h=1.9200  acc=0.472  target=0.880  (too big)
+    h=1.5360  acc=0.618  target=0.904  (too big)
+    h=1.2288  acc=0.750  target=0.923  (too big)
+    h=0.9830  acc=0.862  target=0.939  (too big)
+    h=0.7864  acc=0.926  target=0.951  (too big)
+    h=0.6291  acc=0.960  target=0.961  (too big)
+    h=0.5033  acc=0.981  target=0.969  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.15  t_hess=0.09  t_adapt=1.57  t_burnin=0.31  t_sample=1.24
+  h=0.5033  n_burn/n_samp=3974/15895  acc=0.983  ess(avg/worst)=4892.6/4135.8
+  g/ess_avg = 12.72 ± 3.01     g/ess_worst = 15.42 ± 5.75
+  ess_avg/sec (total) = 2,392,418 ± 513,719     ess_worst/sec (total) = 2,079,498 ± 644,988
+  R-hat(min/max)=1.0001/1.0001
+
+Done. 2/2 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_coupled_makla.npz
+
+Skipping 3-way comparison: missing bench_makla.npz, bench_nuts.npz

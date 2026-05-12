@@ -1,0 +1,18 @@
+[bench_common] BENCH_USE_X64=0  default_dtype=float32
+[bench_nuts] n_devices=1  shards=1  par_per_shard=140
+[bench_nuts] BENCH_ONLY filter -> 1 models
+
+=== fims_Aus_Jpn_irt_2pl_latent_reg_irt ===
+  [warmup] mode=da  t_adapt=158.0s  step_size=0.2413  acc=0.798  inv_mass_shape=(531,)
+  [burnin] chunked: 2000 iters in chunks of 500
+  [burnin] t_burnin=415.3s  (2000 NUTS iters)
+  [sample] chunked: 8000 iters in chunks of 500
+  [sample] t_sample=1634.7s  (8000 NUTS iters, ~647.8 grads/iter, mean_acc=0.822)
+  t_map=1.92  t_hess=0.47  t_adapt=158.03  t_burnin=415.27  t_sample=1634.66
+  variant: precond=hess  warmup=da  inv_mass_shape=(531,)  max_doublings=10  div_thr=1000
+  step=0.2413  grads/iter=647.79  ess(avg/worst)=8373.8/1044.3
+  g/ess_avg = 687.6 ± 4.90     g/ess_worst = 4864.8 ± 620.7
+  ess_avg/sec (total) = 732.8 ± 4.83     ess_worst/sec (total) = 92.74 ± 12.02
+  R-hat(min/max)=1.0000/1.0004
+
+Done. 1/1 succeeded. NPZ: results_big/bench_nuts_hess_da_2pl_irt.npz

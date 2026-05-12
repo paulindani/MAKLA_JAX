@@ -1,0 +1,832 @@
+Running 3 variants on 45 models
+  num_chains=140  parallel_chains=14  num_warmup=2000  num_samples=8000
+  out_dir = /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_cmdstan_3way
+
+==============================================================================
+  Variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric))
+==============================================================================
+
+--- arK_arK  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+2026-05-05 02:53:43,711 - jax._src.xla_bridge - INFO - Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: dlopen(libtpu.so, 0x0001): tried: 'libtpu.so' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibtpu.so' (no such file), '/usr/lib/libtpu.so' (no such file, not in dyld cache), 'libtpu.so' (no such file)
+  d=7  step=0.9372  grads/iter=4.01  div=0  td=2.07  t_warmup_wall=1.8s  t_sample_wall=6.8s  (per-chain max: warm=0.3s, smp=0.8s)
+  ess(avg/worst) = 11,573 / 10,254
+  g/ess_avg = 2.78 ± 0.1457     g/ess_worst = 3.37 ± 0.2886
+  ess_avg/sec (total) = 242,536 ± 12,605     ess_worst/sec (total) = 197,088 ± 16,444
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- arma_arma11  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=4  step=1.0289  grads/iter=2.97  div=0  td=1.94  t_warmup_wall=0.7s  t_sample_wall=2.8s  (per-chain max: warm=0.1s, smp=0.3s)
+  ess(avg/worst) = 12,567 / 11,114
+  g/ess_avg = 1.91 ± 0.1274     g/ess_worst = 2.23 ± 0.2300
+  ess_avg/sec (total) = 632,809 ± 42,649     ess_worst/sec (total) = 536,982 ± 55,053
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- bball_drive_event_0_hmm_drive_0  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=6  step=0.9109  grads/iter=4.32  div=0  td=2.14  t_warmup_wall=19.3s  t_sample_wall=83.2s  (per-chain max: warm=2.0s, smp=9.0s)
+  ess(avg/worst) = 10,485 / 6342.5
+  g/ess_avg = 3.44 ± 0.2016     g/ess_worst = 5.43 ± 0.6150
+  ess_avg/sec (total) = 17,863 ± 1098.8     ess_worst/sec (total) = 10,860 ± 1253.7
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- bball_drive_event_1_hmm_drive_1  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=6  step=0.9142  grads/iter=4.19  div=0  td=2.11  t_warmup_wall=21.2s  t_sample_wall=90.1s  (per-chain max: warm=2.3s, smp=9.5s)
+  ess(avg/worst) = 11,097 / 9107.7
+  g/ess_avg = 3.03 ± 0.1735     g/ess_worst = 3.70 ± 0.3909
+  ess_avg/sec (total) = 17,693 ± 975.2     ess_worst/sec (total) = 14,217 ± 1441.9
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- diamonds_diamonds  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=26  step=0.7163  grads/iter=6.93  div=0  td=2.98  t_warmup_wall=5.9s  t_sample_wall=25.4s  (per-chain max: warm=0.6s, smp=2.6s)
+  ess(avg/worst) = 21,931 / 17,437
+  g/ess_avg = 2.54 ± 0.0815     g/ess_worst = 3.49 ± 0.2447
+  ess_avg/sec (total) = 123,876 ± 4035.1     ess_worst/sec (total) = 88,142 ± 6049.2
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- earnings_earn_height  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.1144  grads/iter=2.86  div=0  td=1.86  t_warmup_wall=1.3s  t_sample_wall=5.1s  (per-chain max: warm=0.2s, smp=0.5s)
+  ess(avg/worst) = 14,707 / 12,926
+  g/ess_avg = 1.57 ± 0.1778     g/ess_worst = 1.75 ± 0.2417
+  ess_avg/sec (total) = 421,375 ± 45,031     ess_worst/sec (total) = 368,240 ± 51,473
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- earnings_log10earn_height  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.1144  grads/iter=2.86  div=0  td=1.86  t_warmup_wall=1.3s  t_sample_wall=5.0s  (per-chain max: warm=0.1s, smp=0.6s)
+  ess(avg/worst) = 14,170 / 12,526
+  g/ess_avg = 1.62 ± 0.1769     g/ess_worst = 1.81 ± 0.2394
+  ess_avg/sec (total) = 407,630 ± 42,665     ess_worst/sec (total) = 357,589 ± 47,125
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- earnings_logearn_height  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.1136  grads/iter=2.86  div=0  td=1.86  t_warmup_wall=1.3s  t_sample_wall=5.1s  (per-chain max: warm=0.2s, smp=0.5s)
+  ess(avg/worst) = 14,032 / 12,290
+  g/ess_avg = 1.65 ± 0.1780     g/ess_worst = 1.84 ± 0.2441
+  ess_avg/sec (total) = 402,825 ± 41,650     ess_worst/sec (total) = 350,813 ± 46,526
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- earnings_logearn_height_male  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=4  step=1.0528  grads/iter=2.95  div=0  td=1.94  t_warmup_wall=2.4s  t_sample_wall=8.7s  (per-chain max: warm=0.3s, smp=0.9s)
+  ess(avg/worst) = 15,052 / 14,028
+  g/ess_avg = 1.56 ± 0.1256     g/ess_worst = 1.75 ± 0.1724
+  ess_avg/sec (total) = 248,163 ± 19,779     ess_worst/sec (total) = 218,655 ± 21,331
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- earnings_logearn_interaction  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0103  grads/iter=3.01  div=0  td=1.98  t_warmup_wall=3.7s  t_sample_wall=12.6s  (per-chain max: warm=0.5s, smp=1.4s)
+  ess(avg/worst) = 16,756 / 14,920
+  g/ess_avg = 1.45 ± 0.1200     g/ess_worst = 1.67 ± 0.1502
+  ess_avg/sec (total) = 189,098 ± 17,065     ess_worst/sec (total) = 161,217 ± 14,387
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- earnings_logearn_interaction_z  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0106  grads/iter=3.01  div=0  td=1.98  t_warmup_wall=3.6s  t_sample_wall=12.6s  (per-chain max: warm=0.5s, smp=1.4s)
+  ess(avg/worst) = 15,674 / 13,719
+  g/ess_avg = 1.55 ± 0.0953     g/ess_worst = 1.84 ± 0.1494
+  ess_avg/sec (total) = 176,847 ± 11,742     ess_worst/sec (total) = 146,527 ± 11,680
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- earnings_logearn_logheight_male  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=4  step=1.0525  grads/iter=2.95  div=0  td=1.94  t_warmup_wall=2.4s  t_sample_wall=8.8s  (per-chain max: warm=0.4s, smp=0.9s)
+  ess(avg/worst) = 15,095 / 14,305
+  g/ess_avg = 1.56 ± 0.1259     g/ess_worst = 1.75 ± 0.1713
+  ess_avg/sec (total) = 245,215 ± 19,598     ess_worst/sec (total) = 215,693 ± 21,089
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- eight_schools_eight_schools_noncentered  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.5820  grads/iter=15.91  div=1350  td=3.90  t_warmup_wall=0.5s  t_sample_wall=2.2s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 7491.7 / 3398.9
+  g/ess_avg = 20.06 ± 0.8631     g/ess_worst = 38.73 ± 3.92
+  ess_avg/sec (total) = 490,576 ± 18,611     ess_worst/sec (total) = 212,015 ± 21,603
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- garch_garch11  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=4  step=0.7735  grads/iter=5.15  div=1320  td=2.33  t_warmup_wall=1.5s  t_sample_wall=6.1s  (per-chain max: warm=0.2s, smp=0.6s)
+  ess(avg/worst) = 4464.1 / 3266.3
+  g/ess_avg = 9.87 ± 0.8018     g/ess_worst = 12.58 ± 1.62
+  ess_avg/sec (total) = 103,563 ± 7621.6     ess_worst/sec (total) = 75,859 ± 9504.9
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- gp_pois_regr_gp_pois_regr  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=13  step=0.1708  grads/iter=42.17  div=35805  td=4.90  t_warmup_wall=4.1s  t_sample_wall=14.7s  (per-chain max: warm=0.5s, smp=1.7s)
+  ess(avg/worst) = 629.0 / 67.12
+  g/ess_avg = 1551.3 ± 329.7     g/ess_worst = 5108.9 ± 1526.3
+  ess_avg/sec (total) = 6559.7 ± 1525.3     ess_worst/sec (total) = 685.4 ± 208.4
+  R-hat(min/max) = 1.0001 / 1.0075
+
+--- gp_pois_regr_gp_regr  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.0598  grads/iter=2.87  div=4  td=1.87  t_warmup_wall=0.4s  t_sample_wall=1.6s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 10,739 / 9538.2
+  g/ess_avg = 2.16 ± 0.1470     g/ess_worst = 2.49 ± 0.2377
+  ess_avg/sec (total) = 941,493 ± 68,264     ess_worst/sec (total) = 803,099 ± 75,647
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- hmm_example_hmm_example  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=4  step=1.0004  grads/iter=3.11  div=0  td=1.95  t_warmup_wall=3.2s  t_sample_wall=13.4s  (per-chain max: warm=0.4s, smp=1.4s)
+  ess(avg/worst) = 11,890 / 9571.2
+  g/ess_avg = 2.09 ± 0.1329     g/ess_worst = 2.57 ± 0.2788
+  ess_avg/sec (total) = 127,403 ± 8831.1     ess_worst/sec (total) = 102,422 ± 10,771
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- hudson_lynx_hare_lotka_volterra  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+2026-05-05 03:03:59,470 - cmdstanpy - WARNING - Stan compiler has produced 1 warnings:
+2026-05-05 03:03:59,470 - cmdstanpy - WARNING - 
+--- Translating Stan model to C++ code ---
+bin/stanc --filename-in-msg=hudson_lynx_hare_lotka_volterra.stan --o=/private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra.hpp /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra.stan
+Warning in 'hudson_lynx_hare_lotka_volterra.stan', line 37, column 23 to column 41:
+    integrate_ode_rk45 is deprecated and will be removed in Stan 3.0. Use
+    ode_rk45 instead. The new interface is slightly different, see:
+    https://mc-stan.org/users/documentation/case-studies/convert_odes.html
+
+--- Compiling C++ code ---
+clang++ -std=c++17 -Wno-unknown-warning-option -Wno-tautological-compare -Wno-sign-compare -D_REENTRANT -ffp-contract=off -Wno-ignored-attributes      -I stan/lib/stan_math/lib/tbb_2020.3/include    -O3 -I src -I stan/src -I stan/lib/rapidjson_1.1.0/ -I lib/CLI11-1.9.1/ -I stan/lib/stan_math/ -I stan/lib/stan_math/lib/eigen_3.4.0 -I stan/lib/stan_math/lib/boost_1.87.0 -I stan/lib/stan_math/lib/sundials_6.1.1/include -I stan/lib/stan_math/lib/sundials_6.1.1/src/sundials    -DBOOST_DISABLE_ASSERTS          -c -include-pch stan/src/stan/model/model_header.hpp.gch/model_header_17_0.hpp.gch -x c++ -o /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra.o /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra.hpp
+
+--- Linking model ---
+clang++ -std=c++17 -Wno-unknown-warning-option -Wno-tautological-compare -Wno-sign-compare -D_REENTRANT -ffp-contract=off -Wno-ignored-attributes      -I stan/lib/stan_math/lib/tbb_2020.3/include    -O3 -I src -I stan/src -I stan/lib/rapidjson_1.1.0/ -I lib/CLI11-1.9.1/ -I stan/lib/stan_math/ -I stan/lib/stan_math/lib/eigen_3.4.0 -I stan/lib/stan_math/lib/boost_1.87.0 -I stan/lib/stan_math/lib/sundials_6.1.1/include -I stan/lib/stan_math/lib/sundials_6.1.1/src/sundials    -DBOOST_DISABLE_ASSERTS               -Wl,-L,"/Users/danielpaulin/.cmdstan/cmdstan-2.38.0/stan/lib/stan_math/lib/tbb"   -Wl,-rpath,"/Users/danielpaulin/.cmdstan/cmdstan-2.38.0/stan/lib/stan_math/lib/tbb"      /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra.o src/cmdstan/main.o       -ltbb   stan/lib/stan_math/lib/sundials_6.1.1/lib/libsundials_nvecserial.a stan/lib/stan_math/lib/sundials_6.1.1/lib/libsundials_cvodes.a stan/lib/stan_math/lib/sundials_6.1.1/lib/libsundials_idas.a stan/lib/stan_math/lib/sundials_6.1.1/lib/libsundials_kinsol.a  stan/lib/stan_math/lib/tbb/libtbb.dylib stan/lib/stan_math/lib/tbb/libtbbmalloc.dylib stan/lib/stan_math/lib/tbb/libtbbmalloc_proxy.dylib -o /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra
+rm /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra.hpp /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra.o
+
+  d=8  step=0.8586  grads/iter=5.63  div=0  td=2.57  t_warmup_wall=23.5s  t_sample_wall=100.8s  (per-chain max: warm=4.1s, smp=10.6s)
+  ess(avg/worst) = 8468.9 / 6714.8
+  g/ess_avg = 5.29 ± 0.2433     g/ess_worst = 6.77 ± 0.7515
+  ess_avg/sec (total) = 12,062 ± 588.5     ess_worst/sec (total) = 9348.8 ± 1002.8
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_kidscore_interaction  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0060  grads/iter=3.04  div=0  td=1.98  t_warmup_wall=1.3s  t_sample_wall=4.7s  (per-chain max: warm=0.1s, smp=0.5s)
+  ess(avg/worst) = 11,138 / 10,543
+  g/ess_avg = 2.17 ± 0.2203     g/ess_worst = 2.33 ± 0.2510
+  ess_avg/sec (total) = 339,184 ± 35,150     ess_worst/sec (total) = 313,285 ± 34,255
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_kidscore_momhs  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.1120  grads/iter=2.86  div=0  td=1.86  t_warmup_wall=0.5s  t_sample_wall=2.0s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 14,223 / 12,273
+  g/ess_avg = 1.63 ± 0.1231     g/ess_worst = 1.87 ± 0.1848
+  ess_avg/sec (total) = 999,062 ± 78,936     ess_worst/sec (total) = 860,060 ± 85,226
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_kidscore_momhsiq  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=4  step=1.0538  grads/iter=2.95  div=0  td=1.94  t_warmup_wall=0.9s  t_sample_wall=3.3s  (per-chain max: warm=0.1s, smp=0.3s)
+  ess(avg/worst) = 14,360 / 13,561
+  g/ess_avg = 1.64 ± 0.1281     g/ess_worst = 1.84 ± 0.1851
+  ess_avg/sec (total) = 626,723 ± 47,575     ess_worst/sec (total) = 554,057 ± 56,169
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_kidscore_momiq  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.1118  grads/iter=2.86  div=0  td=1.86  t_warmup_wall=0.5s  t_sample_wall=2.0s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 13,615 / 12,384
+  g/ess_avg = 1.70 ± 0.1287     g/ess_worst = 1.88 ± 0.1694
+  ess_avg/sec (total) = 948,907 ± 76,161     ess_worst/sec (total) = 848,225 ± 76,732
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_with_mom_work_kidscore_interaction_c  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0067  grads/iter=3.03  div=0  td=1.98  t_warmup_wall=1.3s  t_sample_wall=4.7s  (per-chain max: warm=0.3s, smp=0.5s)
+  ess(avg/worst) = 14,820 / 13,384
+  g/ess_avg = 1.64 ± 0.0998     g/ess_worst = 1.96 ± 0.1776
+  ess_avg/sec (total) = 457,341 ± 27,500     ess_worst/sec (total) = 375,854 ± 33,982
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_with_mom_work_kidscore_interaction_c2  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0066  grads/iter=3.04  div=0  td=1.98  t_warmup_wall=1.3s  t_sample_wall=4.7s  (per-chain max: warm=0.2s, smp=0.5s)
+  ess(avg/worst) = 13,964 / 11,745
+  g/ess_avg = 1.75 ± 0.1249     g/ess_worst = 2.09 ± 0.2105
+  ess_avg/sec (total) = 430,623 ± 28,674     ess_worst/sec (total) = 352,335 ± 35,105
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_with_mom_work_kidscore_interaction_z  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0066  grads/iter=3.04  div=0  td=1.98  t_warmup_wall=1.3s  t_sample_wall=4.7s  (per-chain max: warm=0.2s, smp=0.5s)
+  ess(avg/worst) = 14,989 / 13,073
+  g/ess_avg = 1.62 ± 0.0980     g/ess_worst = 1.97 ± 0.1867
+  ess_avg/sec (total) = 461,488 ± 27,566     ess_worst/sec (total) = 374,477 ± 34,682
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_with_mom_work_kidscore_mom_work  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0067  grads/iter=3.04  div=0  td=1.98  t_warmup_wall=1.3s  t_sample_wall=4.7s  (per-chain max: warm=0.1s, smp=0.5s)
+  ess(avg/worst) = 14,938 / 13,199
+  g/ess_avg = 1.62 ± 0.1199     g/ess_worst = 1.88 ± 0.1863
+  ess_avg/sec (total) = 458,501 ± 33,069     ess_worst/sec (total) = 392,166 ± 38,943
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kilpisjarvi_mod_kilpisjarvi  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.0794  grads/iter=2.87  div=0  td=1.87  t_warmup_wall=0.2s  t_sample_wall=0.7s  (per-chain max: warm=0.0s, smp=0.1s)
+  ess(avg/worst) = 11,440 / 10,442
+  g/ess_avg = 2.00 ± 0.1720     g/ess_worst = 2.22 ± 0.2192
+  ess_avg/sec (total) = 2,336,173 ± 213,401     ess_worst/sec (total) = 2,089,761 ± 206,660
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- low_dim_gauss_mix_low_dim_gauss_mix  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=1.0039  grads/iter=3.03  div=0  td=1.98  t_warmup_wall=12.3s  t_sample_wall=42.3s  (per-chain max: warm=1.3s, smp=4.5s)
+  ess(avg/worst) = 14,549 / 12,605
+  g/ess_avg = 1.67 ± 0.0858     g/ess_worst = 2.01 ± 0.1789
+  ess_avg/sec (total) = 49,125 ± 2651.0     ess_worst/sec (total) = 40,279 ± 3490.2
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- mesquite-mesquite  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=8  step=0.9224  grads/iter=5.09  div=0  td=2.37  t_warmup_wall=0.4s  t_sample_wall=2.0s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 10,636 / 6631.5
+  g/ess_avg = 4.00 ± 0.2082     g/ess_worst = 6.09 ± 0.9491
+  ess_avg/sec (total) = 764,659 ± 40,500     ess_worst/sec (total) = 484,384 ± 72,882
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- mesquite_logmesquite  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=8  step=0.9229  grads/iter=5.09  div=0  td=2.37  t_warmup_wall=0.4s  t_sample_wall=2.0s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 10,766 / 7000.9
+  g/ess_avg = 3.90 ± 0.2156     g/ess_worst = 5.81 ± 0.9534
+  ess_avg/sec (total) = 776,262 ± 40,101     ess_worst/sec (total) = 509,695 ± 80,546
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- mesquite_logmesquite_logva  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=5  step=0.9848  grads/iter=3.65  div=0  td=2.02  t_warmup_wall=0.2s  t_sample_wall=1.1s  (per-chain max: warm=0.0s, smp=0.1s)
+  ess(avg/worst) = 10,331 / 9746.4
+  g/ess_avg = 2.83 ± 0.1823     g/ess_worst = 3.21 ± 0.2654
+  ess_avg/sec (total) = 1,385,960 ± 91,246     ess_worst/sec (total) = 1,211,009 ± 100,361
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- mesquite_logmesquite_logvas  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=8  step=0.9225  grads/iter=5.09  div=0  td=2.37  t_warmup_wall=0.4s  t_sample_wall=2.0s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 10,854 / 6566.7
+  g/ess_avg = 3.86 ± 0.2215     g/ess_worst = 6.16 ± 0.9494
+  ess_avg/sec (total) = 786,094 ± 45,702     ess_worst/sec (total) = 480,126 ± 73,056
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- mesquite_logmesquite_logvash  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=7  step=0.9401  grads/iter=4.66  div=0  td=2.23  t_warmup_wall=0.4s  t_sample_wall=1.7s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 8992.4 / 7918.5
+  g/ess_avg = 4.13 ± 0.2665     g/ess_worst = 4.89 ± 0.4414
+  ess_avg/sec (total) = 777,857 ± 50,989     ess_worst/sec (total) = 649,150 ± 58,124
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- mesquite_logmesquite_logvolume  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=3  step=1.0638  grads/iter=2.89  div=0  td=1.87  t_warmup_wall=0.1s  t_sample_wall=0.6s  (per-chain max: warm=0.0s, smp=0.1s)
+  ess(avg/worst) = 11,437 / 10,730
+  g/ess_avg = 2.00 ± 0.1468     g/ess_worst = 2.19 ± 0.1988
+  ess_avg/sec (total) = 2,568,294 ± 191,432     ess_worst/sec (total) = 2,341,587 ± 206,911
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1972_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8698  grads/iter=5.00  div=0  td=2.32  t_warmup_wall=13.0s  t_sample_wall=52.3s  (per-chain max: warm=1.4s, smp=5.8s)
+  ess(avg/worst) = 10,291 / 8958.2
+  g/ess_avg = 3.90 ± 0.1608     g/ess_worst = 4.84 ± 0.3897
+  ess_avg/sec (total) = 28,098 ± 1199.2     ess_worst/sec (total) = 22,253 ± 1712.5
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1976_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8689  grads/iter=4.99  div=0  td=2.32  t_warmup_wall=11.4s  t_sample_wall=46.1s  (per-chain max: warm=1.2s, smp=5.0s)
+  ess(avg/worst) = 10,548 / 7675.3
+  g/ess_avg = 3.85 ± 0.1895     g/ess_worst = 5.32 ± 0.5493
+  ess_avg/sec (total) = 32,632 ± 1625.1     ess_worst/sec (total) = 23,057 ± 2231.0
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1980_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8695  grads/iter=5.04  div=0  td=2.33  t_warmup_wall=6.7s  t_sample_wall=27.3s  (per-chain max: warm=0.8s, smp=3.0s)
+  ess(avg/worst) = 10,535 / 9796.1
+  g/ess_avg = 3.83 ± 0.1557     g/ess_worst = 4.60 ± 0.2927
+  ess_avg/sec (total) = 54,927 ± 2322.8     ess_worst/sec (total) = 45,101 ± 2837.0
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1984_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8689  grads/iter=5.00  div=0  td=2.32  t_warmup_wall=11.9s  t_sample_wall=47.9s  (per-chain max: warm=1.3s, smp=5.2s)
+  ess(avg/worst) = 9579.3 / 8108.3
+  g/ess_avg = 4.16 ± 0.1841     g/ess_worst = 5.09 ± 0.3825
+  ess_avg/sec (total) = 28,612 ± 1329.3     ess_worst/sec (total) = 23,099 ± 1682.7
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1988_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8689  grads/iter=5.01  div=0  td=2.33  t_warmup_wall=10.8s  t_sample_wall=43.8s  (per-chain max: warm=1.1s, smp=4.7s)
+  ess(avg/worst) = 11,260 / 9822.6
+  g/ess_avg = 3.58 ± 0.1608     g/ess_worst = 4.50 ± 0.3784
+  ess_avg/sec (total) = 36,698 ± 1589.2     ess_worst/sec (total) = 28,719 ± 2419.3
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1992_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8705  grads/iter=4.98  div=0  td=2.31  t_warmup_wall=13.1s  t_sample_wall=52.6s  (per-chain max: warm=1.4s, smp=5.6s)
+  ess(avg/worst) = 10,189 / 7575.7
+  g/ess_avg = 3.96 ± 0.1767     g/ess_worst = 5.34 ± 0.4989
+  ess_avg/sec (total) = 27,660 ± 1247.0     ess_worst/sec (total) = 20,027 ± 1826.8
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1996_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8700  grads/iter=4.99  div=0  td=2.32  t_warmup_wall=10.1s  t_sample_wall=40.6s  (per-chain max: warm=1.0s, smp=4.4s)
+  ess(avg/worst) = 10,357 / 9203.0
+  g/ess_avg = 3.85 ± 0.1851     g/ess_worst = 4.79 ± 0.3900
+  ess_avg/sec (total) = 36,507 ± 1765.5     ess_worst/sec (total) = 28,897 ± 2315.1
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes2000_nes  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=10  step=0.8714  grads/iter=5.06  div=0  td=2.34  t_warmup_wall=4.6s  t_sample_wall=18.7s  (per-chain max: warm=0.5s, smp=2.0s)
+  ess(avg/worst) = 10,940 / 8667.8
+  g/ess_avg = 3.75 ± 0.2072     g/ess_worst = 4.95 ± 0.5144
+  ess_avg/sec (total) = 83,514 ± 4402.3     ess_worst/sec (total) = 61,878 ± 6330.9
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- one_comp_mm_elim_abs_one_comp_mm_elim_abs  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=4  step=0.8371  grads/iter=5.18  div=5893  td=2.37  t_warmup_wall=65.5s  t_sample_wall=267.0s  (per-chain max: warm=6.9s, smp=28.4s)
+  ess(avg/worst) = 1912.6 / 23.92
+  g/ess_avg = 806.7 ± 246.8     g/ess_worst = 1628.5 ± 493.1
+  ess_avg/sec (total) = 1052.0 ± 102.7     ess_worst/sec (total) = 14.87 ± 5.40
+  R-hat(min/max) = 1.0001 / 1.0217
+
+--- sblrc_blr  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=6  step=0.9624  grads/iter=3.74  div=0  td=2.03  t_warmup_wall=0.2s  t_sample_wall=1.0s  (per-chain max: warm=0.0s, smp=0.1s)
+  ess(avg/worst) = 10,809 / 8767.7
+  g/ess_avg = 2.80 ± 0.2985     g/ess_worst = 3.47 ± 0.3206
+  ess_avg/sec (total) = 1,534,521 ± 176,029     ess_worst/sec (total) = 1,204,650 ± 111,385
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- sblri_blr  /  variant: nuts_hess_da  (NUTS Hessian + dual-averaging step (fixed metric)) ---
+  d=6  step=0.9644  grads/iter=3.74  div=0  td=2.03  t_warmup_wall=0.2s  t_sample_wall=1.0s  (per-chain max: warm=0.0s, smp=0.1s)
+  ess(avg/worst) = 11,427 / 9318.3
+  g/ess_avg = 2.65 ± 0.1291     g/ess_worst = 3.37 ± 0.2881
+  ess_avg/sec (total) = 1,644,833 ± 87,728     ess_worst/sec (total) = 1,255,635 ± 102,385
+  R-hat(min/max) = 1.0000 / 1.0000
+
+==============================================================================
+  Variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag))
+==============================================================================
+
+--- arK_arK  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/arK_arK_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=7  step=0.1203  grads/iter=31.17  div=0  td=4.75  t_warmup_wall=9.5s  t_sample_wall=42.2s  (per-chain max: warm=1.0s, smp=5.1s)
+  ess(avg/worst) = 6694.0 / 4936.4
+  g/ess_avg = 39.39 ± 2.38     g/ess_worst = 53.39 ± 5.50
+  ess_avg/sec (total) = 22,811 ± 1184.6     ess_worst/sec (total) = 15,653 ± 1574.4
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- arma_arma11  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/arma_arma11_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.7200  grads/iter=5.35  div=0  td=2.44  t_warmup_wall=0.9s  t_sample_wall=4.3s  (per-chain max: warm=0.1s, smp=0.5s)
+  ess(avg/worst) = 8102.5 / 6116.5
+  g/ess_avg = 5.42 ± 0.3371     g/ess_worst = 6.96 ± 0.7163
+  ess_avg/sec (total) = 267,989 ± 16,898     ess_worst/sec (total) = 201,795 ± 20,417
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- bball_drive_event_0_hmm_drive_0  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/bball_drive_event_0_hmm_drive_0_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=6  step=0.6366  grads/iter=6.28  div=0  td=2.71  t_warmup_wall=25.8s  t_sample_wall=111.7s  (per-chain max: warm=3.0s, smp=11.9s)
+  ess(avg/worst) = 11,145 / 6948.3
+  g/ess_avg = 4.67 ± 0.2343     g/ess_worst = 7.14 ± 0.8313
+  ess_avg/sec (total) = 14,294 ± 806.7     ess_worst/sec (total) = 8932.0 ± 1023.4
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- bball_drive_event_1_hmm_drive_1  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/bball_drive_event_1_hmm_drive_1_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=6  step=0.2907  grads/iter=13.23  div=0  td=3.53  t_warmup_wall=87.5s  t_sample_wall=233.6s  (per-chain max: warm=9.8s, smp=26.1s)
+  ess(avg/worst) = 8198.8 / 4773.8
+  g/ess_avg = 13.58 ± 0.6408     g/ess_worst = 21.82 ± 2.26
+  ess_avg/sec (total) = 5003.7 ± 259.1     ess_worst/sec (total) = 2939.6 ± 302.6
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- diamonds_diamonds  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/diamonds_diamonds_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=26  step=0.0037  grads/iter=994.71  div=0  td=9.90  t_warmup_wall=570.7s  t_sample_wall=3314.7s  (per-chain max: warm=64.6s, smp=342.7s)
+  ess(avg/worst) = 7878.8 / 2562.4
+  g/ess_avg = 1320.3 ± 66.67     g/ess_worst = 3167.1 ± 323.2
+  ess_avg/sec (total) = 339.6 ± 10.81     ess_worst/sec (total) = 107.3 ± 11.16
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- earnings_earn_height  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/earnings_earn_height_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.0413  grads/iter=60.78  div=0  td=4.94  t_warmup_wall=27.7s  t_sample_wall=80.6s  (per-chain max: warm=3.1s, smp=9.2s)
+  ess(avg/worst) = 2441.4 / 2112.2
+  g/ess_avg = 202.5 ± 17.16     g/ess_worst = 227.5 ± 24.53
+  ess_avg/sec (total) = 4369.8 ± 343.1     ess_worst/sec (total) = 3754.2 ± 408.8
+  R-hat(min/max) = 1.0001 / 1.0002
+
+--- earnings_log10earn_height  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/earnings_log10earn_height_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.0359  grads/iter=65.71  div=0  td=5.06  t_warmup_wall=30.7s  t_sample_wall=87.3s  (per-chain max: warm=3.3s, smp=9.8s)
+  ess(avg/worst) = 3165.0 / 2536.5
+  g/ess_avg = 177.1 ± 19.13     g/ess_worst = 206.9 ± 28.61
+  ess_avg/sec (total) = 5178.6 ± 459.9     ess_worst/sec (total) = 4153.9 ± 592.0
+  R-hat(min/max) = 1.0001 / 1.0001
+
+--- earnings_logearn_height  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/earnings_logearn_height_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.0402  grads/iter=61.72  div=0  td=4.96  t_warmup_wall=24.1s  t_sample_wall=81.2s  (per-chain max: warm=2.6s, smp=9.3s)
+  ess(avg/worst) = 2546.4 / 2111.8
+  g/ess_avg = 204.5 ± 19.19     g/ess_worst = 235.0 ± 28.79
+  ess_avg/sec (total) = 4441.3 ± 351.5     ess_worst/sec (total) = 3680.3 ± 465.1
+  R-hat(min/max) = 1.0001 / 1.0002
+
+--- earnings_logearn_height_male  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/earnings_logearn_height_male_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.0297  grads/iter=97.45  div=0  td=5.86  t_warmup_wall=59.6s  t_sample_wall=221.5s  (per-chain max: warm=6.4s, smp=26.6s)
+  ess(avg/worst) = 3034.5 / 2439.6
+  g/ess_avg = 269.8 ± 24.16     g/ess_worst = 322.8 ± 35.34
+  ess_avg/sec (total) = 1934.6 ± 160.7     ess_worst/sec (total) = 1545.6 ± 174.8
+  R-hat(min/max) = 1.0001 / 1.0001
+
+--- earnings_logearn_interaction  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/earnings_logearn_interaction_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.0167  grads/iter=167.66  div=0  td=6.42  t_warmup_wall=133.2s  t_sample_wall=537.8s  (per-chain max: warm=14.2s, smp=62.6s)
+  ess(avg/worst) = 2986.6 / 2778.4
+  g/ess_avg = 449.6 ± 39.94     g/ess_worst = 492.3 ± 52.20
+  ess_avg/sec (total) = 790.2 ± 69.98     ess_worst/sec (total) = 717.2 ± 76.72
+  R-hat(min/max) = 1.0001 / 1.0001
+
+--- earnings_logearn_interaction_z  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/earnings_logearn_interaction_z_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.3250  grads/iter=11.64  div=0  td=3.25  t_warmup_wall=9.0s  t_sample_wall=40.1s  (per-chain max: warm=1.0s, smp=4.7s)
+  ess(avg/worst) = 4653.0 / 3647.8
+  g/ess_avg = 20.79 ± 1.66     g/ess_worst = 25.61 ± 2.75
+  ess_avg/sec (total) = 16,572 ± 1126.9     ess_worst/sec (total) = 12,848 ± 1367.7
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- earnings_logearn_logheight_male  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/earnings_logearn_logheight_male_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.0070  grads/iter=396.95  div=0  td=7.71  t_warmup_wall=176.9s  t_sample_wall=901.4s  (per-chain max: warm=19.5s, smp=104.2s)
+  ess(avg/worst) = 2333.8 / 2081.5
+  g/ess_avg = 1365.1 ± 137.1     g/ess_worst = 1513.4 ± 189.0
+  ess_avg/sec (total) = 374.3 ± 34.06     ess_worst/sec (total) = 330.9 ± 40.72
+  R-hat(min/max) = 1.0001 / 1.0002
+
+--- eight_schools_eight_schools_noncentered  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/eight_schools_eight_schools_noncentered_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.4402  grads/iter=8.82  div=272  td=3.12  t_warmup_wall=0.2s  t_sample_wall=1.4s  (per-chain max: warm=0.0s, smp=0.2s)
+  ess(avg/worst) = 9302.3 / 5149.5
+  g/ess_avg = 7.94 ± 0.3285     g/ess_worst = 13.40 ± 1.60
+  ess_avg/sec (total) = 946,852 ± 35,276     ess_worst/sec (total) = 531,685 ± 63,825
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- garch_garch11  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/garch_garch11_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.3106  grads/iter=11.23  div=0  td=3.20  t_warmup_wall=2.7s  t_sample_wall=12.0s  (per-chain max: warm=0.4s, smp=1.4s)
+  ess(avg/worst) = 4395.4 / 3683.6
+  g/ess_avg = 20.48 ± 1.54     g/ess_worst = 24.64 ± 2.38
+  ess_avg/sec (total) = 52,726 ± 4173.2     ess_worst/sec (total) = 43,121 ± 4178.0
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- gp_pois_regr_gp_pois_regr  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/gp_pois_regr_gp_pois_regr_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=13  step=0.0272  grads/iter=159.99  div=4098  td=6.99  t_warmup_wall=11.7s  t_sample_wall=52.1s  (per-chain max: warm=1.2s, smp=7.0s)
+  ess(avg/worst) = 3593.9 / 308.1
+  g/ess_avg = 662.3 ± 344.1     g/ess_worst = 3855.0 ± 3357.4
+  ess_avg/sec (total) = 10,399 ± 1457.6     ess_worst/sec (total) = 3045.5 ± 3000.6
+  R-hat(min/max) = 1.0000 / 1.0016
+
+--- gp_pois_regr_gp_regr  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/gp_pois_regr_gp_regr_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.7744  grads/iter=4.64  div=0  td=2.27  t_warmup_wall=0.4s  t_sample_wall=2.2s  (per-chain max: warm=0.1s, smp=0.3s)
+  ess(avg/worst) = 7420.4 / 6770.9
+  g/ess_avg = 5.01 ± 0.3599     g/ess_worst = 5.65 ± 0.5680
+  ess_avg/sec (total) = 478,290 ± 34,320     ess_worst/sec (total) = 419,988 ± 41,301
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- hmm_example_hmm_example  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/hmm_example_hmm_example_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.3198  grads/iter=11.37  div=0  td=3.23  t_warmup_wall=8.4s  t_sample_wall=36.1s  (per-chain max: warm=0.9s, smp=4.1s)
+  ess(avg/worst) = 6977.2 / 5096.6
+  g/ess_avg = 13.43 ± 0.8071     g/ess_worst = 17.85 ± 1.93
+  ess_avg/sec (total) = 27,475 ± 1665.2     ess_worst/sec (total) = 19,985 ± 2105.3
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- hudson_lynx_hare_lotka_volterra  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/hudson_lynx_hare_lotka_volterra_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=8  step=0.1068  grads/iter=34.62  div=0  td=4.74  t_warmup_wall=117.7s  t_sample_wall=510.9s  (per-chain max: warm=14.6s, smp=66.9s)
+  ess(avg/worst) = 4011.4 / 2736.2
+  g/ess_avg = 75.20 ± 5.99     g/ess_worst = 102.1 ± 11.78
+  ess_avg/sec (total) = 1130.7 ± 72.88     ess_worst/sec (total) = 753.8 ± 90.23
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- kidiq_kidscore_interaction  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_kidscore_interaction_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.0310  grads/iter=86.60  div=0  td=5.55  t_warmup_wall=26.3s  t_sample_wall=99.6s  (per-chain max: warm=3.0s, smp=12.5s)
+  ess(avg/worst) = 2118.7 / 1989.4
+  g/ess_avg = 325.3 ± 33.39     g/ess_worst = 348.3 ± 40.58
+  ess_avg/sec (total) = 3058.3 ± 297.7     ess_worst/sec (total) = 2832.1 ± 328.5
+  R-hat(min/max) = 1.0001 / 1.0002
+
+--- kidiq_kidscore_momhs  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_kidscore_momhs_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.3414  grads/iter=9.47  div=0  td=2.85  t_warmup_wall=1.6s  t_sample_wall=5.0s  (per-chain max: warm=0.2s, smp=0.6s)
+  ess(avg/worst) = 3261.2 / 3068.2
+  g/ess_avg = 23.28 ± 1.87     g/ess_worst = 25.14 ± 2.36
+  ess_avg/sec (total) = 92,174 ± 7385.6     ess_worst/sec (total) = 84,630 ± 7972.5
+  R-hat(min/max) = 1.0001 / 1.0001
+
+--- kidiq_kidscore_momhsiq  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_kidscore_momhsiq_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.1016  grads/iter=32.16  div=0  td=4.50  t_warmup_wall=9.6s  t_sample_wall=26.6s  (per-chain max: warm=1.1s, smp=3.3s)
+  ess(avg/worst) = 4289.9 / 3418.7
+  g/ess_avg = 62.31 ± 5.78     g/ess_worst = 75.60 ± 9.56
+  ess_avg/sec (total) = 23,153 ± 2042.9     ess_worst/sec (total) = 18,199 ± 2251.5
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- kidiq_kidscore_momiq  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_kidscore_momiq_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.1059  grads/iter=25.29  div=0  td=3.92  t_warmup_wall=4.3s  t_sample_wall=12.8s  (per-chain max: warm=0.5s, smp=1.5s)
+  ess(avg/worst) = 3015.5 / 2963.8
+  g/ess_avg = 66.10 ± 5.17     g/ess_worst = 70.06 ± 5.57
+  ess_avg/sec (total) = 33,926 ± 2647.7     ess_worst/sec (total) = 31,893 ± 2530.1
+  R-hat(min/max) = 1.0001 / 1.0001
+
+--- kidiq_with_mom_work_kidscore_interaction_c  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_with_mom_work_kidscore_interaction_c_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.6410  grads/iter=5.98  div=0  td=2.57  t_warmup_wall=2.7s  t_sample_wall=8.0s  (per-chain max: warm=0.3s, smp=0.9s)
+  ess(avg/worst) = 8739.0 / 7683.5
+  g/ess_avg = 5.51 ± 0.3150     g/ess_worst = 6.51 ± 0.5604
+  ess_avg/sec (total) = 155,401 ± 8232.5     ess_worst/sec (total) = 128,700 ± 11,058
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_with_mom_work_kidscore_interaction_c2  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_with_mom_work_kidscore_interaction_c2_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.4988  grads/iter=7.48  div=0  td=2.72  t_warmup_wall=3.1s  t_sample_wall=9.8s  (per-chain max: warm=0.4s, smp=1.1s)
+  ess(avg/worst) = 4783.6 / 3924.4
+  g/ess_avg = 12.78 ± 1.12     g/ess_worst = 15.34 ± 1.82
+  ess_avg/sec (total) = 69,959 ± 5702.0     ess_worst/sec (total) = 56,746 ± 6731.4
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- kidiq_with_mom_work_kidscore_interaction_z  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_with_mom_work_kidscore_interaction_z_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.6493  grads/iter=5.99  div=0  td=2.57  t_warmup_wall=4.4s  t_sample_wall=8.1s  (per-chain max: warm=0.5s, smp=0.9s)
+  ess(avg/worst) = 7931.7 / 7266.6
+  g/ess_avg = 5.96 ± 0.3952     g/ess_worst = 6.92 ± 0.7210
+  ess_avg/sec (total) = 141,756 ± 9437.5     ess_worst/sec (total) = 120,929 ± 11,709
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- kidiq_with_mom_work_kidscore_mom_work  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kidiq_with_mom_work_kidscore_mom_work_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.3452  grads/iter=10.31  div=0  td=3.03  t_warmup_wall=5.9s  t_sample_wall=12.9s  (per-chain max: warm=0.7s, smp=1.5s)
+  ess(avg/worst) = 3761.8 / 3093.9
+  g/ess_avg = 22.28 ± 1.99     g/ess_worst = 26.76 ± 2.90
+  ess_avg/sec (total) = 42,219 ± 3468.9     ess_worst/sec (total) = 33,897 ± 3664.8
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- kilpisjarvi_mod_kilpisjarvi  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/kilpisjarvi_mod_kilpisjarvi_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.0033  grads/iter=606.83  div=0  td=7.82  t_warmup_wall=17.0s  t_sample_wall=79.9s  (per-chain max: warm=1.8s, smp=8.6s)
+  ess(avg/worst) = 2167.5 / 1903.2
+  g/ess_avg = 2281.4 ± 199.6     g/ess_worst = 2523.0 ± 276.1
+  ess_avg/sec (total) = 3868.1 ± 310.9     ess_worst/sec (total) = 3412.4 ± 380.9
+  R-hat(min/max) = 1.0001 / 1.0002
+
+--- low_dim_gauss_mix_low_dim_gauss_mix  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/low_dim_gauss_mix_low_dim_gauss_mix_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.6183  grads/iter=6.24  div=0  td=2.65  t_warmup_wall=19.4s  t_sample_wall=75.6s  (per-chain max: warm=2.0s, smp=8.3s)
+  ess(avg/worst) = 8913.1 / 6614.8
+  g/ess_avg = 5.81 ± 0.3293     g/ess_worst = 7.66 ± 0.8246
+  ess_avg/sec (total) = 16,736 ± 891.6     ess_worst/sec (total) = 12,200 ± 1289.5
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- mesquite-mesquite  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/mesquite-mesquite_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=8  step=0.0721  grads/iter=52.71  div=0  td=5.43  t_warmup_wall=5.7s  t_sample_wall=15.0s  (per-chain max: warm=0.7s, smp=1.7s)
+  ess(avg/worst) = 4822.5 / 3862.7
+  g/ess_avg = 88.94 ± 5.29     g/ess_worst = 114.3 ± 14.03
+  ess_avg/sec (total) = 45,562 ± 2539.7     ess_worst/sec (total) = 34,827 ± 4141.3
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- mesquite_logmesquite  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/mesquite_logmesquite_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=8  step=0.1431  grads/iter=27.18  div=0  td=4.45  t_warmup_wall=1.7s  t_sample_wall=8.1s  (per-chain max: warm=0.2s, smp=0.9s)
+  ess(avg/worst) = 4465.1 / 3520.4
+  g/ess_avg = 49.49 ± 3.09     g/ess_worst = 62.76 ± 5.74
+  ess_avg/sec (total) = 78,667 ± 4710.1     ess_worst/sec (total) = 60,560 ± 5653.5
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- mesquite_logmesquite_logva  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/mesquite_logmesquite_logva_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=5  step=0.1113  grads/iter=30.23  div=0  td=4.56  t_warmup_wall=1.2s  t_sample_wall=5.6s  (per-chain max: warm=0.1s, smp=0.7s)
+  ess(avg/worst) = 4075.5 / 3325.1
+  g/ess_avg = 60.76 ± 5.56     g/ess_worst = 73.66 ± 9.19
+  ess_avg/sec (total) = 102,993 ± 9054.5     ess_worst/sec (total) = 82,656 ± 10,325
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- mesquite_logmesquite_logvas  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/mesquite_logmesquite_logvas_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=8  step=0.0767  grads/iter=50.57  div=0  td=5.25  t_warmup_wall=2.9s  t_sample_wall=14.4s  (per-chain max: warm=0.3s, smp=1.8s)
+  ess(avg/worst) = 4091.6 / 3273.2
+  g/ess_avg = 101.8 ± 7.03     g/ess_worst = 128.1 ± 12.00
+  ess_avg/sec (total) = 40,427 ± 2680.5     ess_worst/sec (total) = 31,045 ± 3000.5
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- mesquite_logmesquite_logvash  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/mesquite_logmesquite_logvash_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=7  step=0.0780  grads/iter=48.57  div=0  td=5.17  t_warmup_wall=2.5s  t_sample_wall=12.2s  (per-chain max: warm=0.3s, smp=1.5s)
+  ess(avg/worst) = 3705.8 / 3062.5
+  g/ess_avg = 105.1 ± 7.29     g/ess_worst = 127.3 ± 13.23
+  ess_avg/sec (total) = 43,552 ± 2879.8     ess_worst/sec (total) = 35,499 ± 3611.2
+  R-hat(min/max) = 1.0001 / 1.0001
+
+--- mesquite_logmesquite_logvolume  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/mesquite_logmesquite_logvolume_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=3  step=0.5303  grads/iter=6.12  div=0  td=2.45  t_warmup_wall=0.2s  t_sample_wall=0.9s  (per-chain max: warm=0.0s, smp=0.1s)
+  ess(avg/worst) = 5028.7 / 5009.9
+  g/ess_avg = 9.69 ± 0.7993     g/ess_worst = 10.45 ± 0.9523
+  ess_avg/sec (total) = 761,796 ± 63,822     ess_worst/sec (total) = 702,989 ± 65,363
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1972_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes1972_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0915  grads/iter=43.02  div=0  td=5.15  t_warmup_wall=85.8s  t_sample_wall=383.7s  (per-chain max: warm=9.1s, smp=46.9s)
+  ess(avg/worst) = 5868.6 / 3865.1
+  g/ess_avg = 59.98 ± 2.77     g/ess_worst = 88.24 ± 9.23
+  ess_avg/sec (total) = 2182.4 ± 96.07     ess_worst/sec (total) = 1439.1 ± 154.2
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- nes1976_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes1976_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0895  grads/iter=44.20  div=0  td=5.17  t_warmup_wall=78.0s  t_sample_wall=348.3s  (per-chain max: warm=8.3s, smp=43.9s)
+  ess(avg/worst) = 5933.4 / 4516.0
+  g/ess_avg = 61.16 ± 3.39     g/ess_worst = 83.55 ± 9.04
+  ess_avg/sec (total) = 2430.7 ± 126.4     ess_worst/sec (total) = 1719.8 ± 175.9
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- nes1980_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes1980_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0901  grads/iter=43.76  div=0  td=5.16  t_warmup_wall=45.3s  t_sample_wall=202.9s  (per-chain max: warm=4.9s, smp=24.3s)
+  ess(avg/worst) = 5857.4 / 3995.3
+  g/ess_avg = 61.42 ± 3.18     g/ess_worst = 89.14 ± 8.56
+  ess_avg/sec (total) = 4126.8 ± 195.4     ess_worst/sec (total) = 2734.6 ± 266.0
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- nes1984_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes1984_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0908  grads/iter=43.51  div=0  td=5.16  t_warmup_wall=79.9s  t_sample_wall=359.3s  (per-chain max: warm=8.5s, smp=44.4s)
+  ess(avg/worst) = 5172.9 / 2984.7
+  g/ess_avg = 70.33 ± 4.34     g/ess_worst = 116.8 ± 16.70
+  ess_avg/sec (total) = 2060.0 ± 104.9     ess_worst/sec (total) = 1185.5 ± 170.6
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- nes1988_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes1988_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0911  grads/iter=42.93  div=0  td=5.14  t_warmup_wall=72.0s  t_sample_wall=319.3s  (per-chain max: warm=7.8s, smp=41.3s)
+  ess(avg/worst) = 5661.5 / 3364.8
+  g/ess_avg = 63.14 ± 3.35     g/ess_worst = 102.5 ± 10.51
+  ess_avg/sec (total) = 2532.9 ± 129.7     ess_worst/sec (total) = 1483.6 ± 151.2
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- nes1992_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes1992_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0935  grads/iter=42.48  div=0  td=5.12  t_warmup_wall=86.4s  t_sample_wall=382.9s  (per-chain max: warm=9.3s, smp=46.0s)
+  ess(avg/worst) = 5168.9 / 3009.0
+  g/ess_avg = 68.26 ± 3.80     g/ess_worst = 112.5 ± 14.05
+  ess_avg/sec (total) = 1930.8 ± 97.80     ess_worst/sec (total) = 1122.3 ± 142.6
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- nes1996_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes1996_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0849  grads/iter=46.94  div=0  td=5.24  t_warmup_wall=73.3s  t_sample_wall=325.7s  (per-chain max: warm=7.7s, smp=41.0s)
+  ess(avg/worst) = 5306.3 / 3491.0
+  g/ess_avg = 73.05 ± 3.85     g/ess_worst = 107.5 ± 12.83
+  ess_avg/sec (total) = 2319.2 ± 110.4     ess_worst/sec (total) = 1523.7 ± 180.9
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- nes2000_nes  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/nes2000_nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=10  step=0.0819  grads/iter=49.28  div=0  td=5.31  t_warmup_wall=34.4s  t_sample_wall=154.6s  (per-chain max: warm=3.6s, smp=18.1s)
+  ess(avg/worst) = 4901.1 / 3228.6
+  g/ess_avg = 86.31 ± 5.22     g/ess_worst = 125.3 ± 11.36
+  ess_avg/sec (total) = 4531.1 ± 237.0     ess_worst/sec (total) = 2872.6 ± 262.3
+  R-hat(min/max) = 1.0000 / 1.0001
+
+--- one_comp_mm_elim_abs_one_comp_mm_elim_abs  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/one_comp_mm_elim_abs_one_comp_mm_elim_abs_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.4118  grads/iter=8.25  div=3265  td=2.86  t_warmup_wall=98.8s  t_sample_wall=392.1s  (per-chain max: warm=11.8s, smp=58.1s)
+  ess(avg/worst) = 1967.1 / 155.3
+  g/ess_avg = 208.4 ± 26.26     g/ess_worst = 422.3 ± 55.39
+  ess_avg/sec (total) = 725.4 ± 58.96     ess_worst/sec (total) = 56.85 ± 8.15
+  R-hat(min/max) = 1.0001 / 1.0032
+
+--- sblrc_blr  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/sblrc_blr_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=6  step=0.1527  grads/iter=12.98  div=0  td=3.16  t_warmup_wall=0.7s  t_sample_wall=2.4s  (per-chain max: warm=0.1s, smp=0.3s)
+  ess(avg/worst) = 3046.4 / 2821.4
+  g/ess_avg = 33.83 ± 3.45     g/ess_worst = 38.48 ± 3.34
+  ess_avg/sec (total) = 182,886 ± 20,068     ess_worst/sec (total) = 158,997 ± 13,865
+  R-hat(min/max) = 1.0001 / 1.0001
+
+--- sblri_blr  /  variant: nuts_van_wnd_diag  (NUTS no preconditioning + window adapt (diag)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/sblri_blr_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=6  step=0.3075  grads/iter=7.05  div=0  td=2.70  t_warmup_wall=0.4s  t_sample_wall=1.5s  (per-chain max: warm=0.1s, smp=0.2s)
+  ess(avg/worst) = 8804.5 / 2691.4
+  g/ess_avg = 8.18 ± 0.5355     g/ess_worst = 20.80 ± 2.60
+  ess_avg/sec (total) = 832,178 ± 51,593     ess_worst/sec (total) = 254,586 ± 32,489
+  R-hat(min/max) = 1.0000 / 1.0001
+
+==============================================================================
+  Variant: nuts_van_wnd_full  (NUTS no preconditioning + window adapt (full))
+==============================================================================
+
+--- arK_arK  /  variant: nuts_van_wnd_full  (NUTS no preconditioning + window adapt (full)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/arK_arK_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=7  step=0.6921  grads/iter=6.19  div=0  td=2.72  t_warmup_wall=2.6s  t_sample_wall=9.6s  (per-chain max: warm=0.3s, smp=1.1s)
+  ess(avg/worst) = 12,723 / 10,985
+  g/ess_avg = 3.90 ± 0.1732     g/ess_worst = 4.81 ± 0.4080
+  ess_avg/sec (total) = 189,274 ± 8415.2     ess_worst/sec (total) = 151,051 ± 12,731
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- arma_arma11  /  variant: nuts_van_wnd_full  (NUTS no preconditioning + window adapt (full)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/arma_arma11_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=4  step=0.7331  grads/iter=5.30  div=0  td=2.46  t_warmup_wall=0.9s  t_sample_wall=4.3s  (per-chain max: warm=0.1s, smp=0.5s)
+  ess(avg/worst) = 9035.6 / 8602.6
+  g/ess_avg = 4.66 ± 0.3146     g/ess_worst = 5.32 ± 0.4394
+  ess_avg/sec (total) = 300,983 ± 20,559     ess_worst/sec (total) = 260,851 ± 21,737
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- bball_drive_event_0_hmm_drive_0  /  variant: nuts_van_wnd_full  (NUTS no preconditioning + window adapt (full)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/bball_drive_event_0_hmm_drive_0_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+  d=6  step=0.6390  grads/iter=6.30  div=0  td=2.72  t_warmup_wall=27.5s  t_sample_wall=115.8s  (per-chain max: warm=3.8s, smp=16.4s)
+  ess(avg/worst) = 9160.6 / 7140.7
+  g/ess_avg = 5.54 ± 0.2869     g/ess_worst = 7.16 ± 0.8563
+  ess_avg/sec (total) = 11,304 ± 564.9     ess_worst/sec (total) = 8622.6 ± 995.1
+  R-hat(min/max) = 1.0000 / 1.0000
+
+--- bball_drive_event_1_hmm_drive_1  /  variant: nuts_van_wnd_full  (NUTS no preconditioning + window adapt (full)) ---
+/Users/danielpaulin/venv314/lib/python3.14/site-packages/bridgestan/model.py:146: UserWarning: Loading a shared object /private/tmp/bs_nuts_build/bball_drive_event_1_hmm_drive_1_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(

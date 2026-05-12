@@ -1,0 +1,33 @@
+[bench_common] BENCH_USE_X64=0  default_dtype=float32  matmul_precision=highest
+[bench_3phase_atf] devices=1  shards=1  par_per_shard=140
+  ADAPT_TIME=5000.0  RESET_TIMES=[250.0, 500.0, 750.0, 1000.0, 1250.0, 1500.0, 1750.0, 2000.0, 2250.0, 2500.0]  PRR=0.5
+  NUM_SYSTEMS=1
+  H_START=2.4  H_DECREASE_FACTOR=0.8  TARGET=16.0
+  BURNIN_TIME=5000.0  SAMPLE_TIME=30000.0
+  N_CHAINS_ADAPT=20  N_CHAINS_SAMPLE=140
+  GAM=0.1  INIT_NOISE=1.0  EPS=0.0001  C_INIT=1.0
+[bench_3phase_atf] BENCH_ONLY filter -> 1 models
+
+=== Mth_data_Mth_model ===
+/home/user/MAKLA/source/Samplers/JaxCodes/adaptive_makla_jax.py:366: UserWarning: Explicitly requested dtype float64 requested in zeros is not available, and will be truncated to dtype float32. To enable more dtypes, set the jax_enable_x64 configuration option or the JAX_ENABLE_X64 shell environment variable. See https://github.com/jax-ml/jax#current-gotchas for more.
+  running_means = jnp.zeros(X1.shape, dtype=jnp.float64)
+/home/user/MAKLA/source/Samplers/JaxCodes/adaptive_makla_jax.py:367: UserWarning: Explicitly requested dtype float64 requested in zeros is not available, and will be truncated to dtype float32. To enable more dtypes, set the jax_enable_x64 configuration option or the JAX_ENABLE_X64 shell environment variable. See https://github.com/jax-ml/jax#current-gotchas for more.
+  running_squared_means = jnp.zeros(X1.shape, dtype=jnp.float64)
+/home/user/jax_env/lib/python3.12/site-packages/jax/_src/numpy/scalar_types.py:55: UserWarning: Explicitly requested dtype float64 requested in asarray is not available, and will be truncated to dtype float32. To enable more dtypes, set the jax_enable_x64 configuration option or the JAX_ENABLE_X64 shell environment variable. See https://github.com/jax-ml/jax#current-gotchas for more.
+  return asarray(x, dtype=self.dtype)
+    [adapt] h=2.4000  acc_check=0.200  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.215  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.265  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.342  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.409  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.579  target=0.951  (too big)
+    [adapt] h=0.6291  acc_check=0.963  target=0.961  (ACCEPT)
+    [refine] h=0.6291  acc=0.964  target=0.961  (ACCEPT)
+    [refine ↑] h=0.7864  acc=0.932  target=0.951  (too big)
+  d=394  t_map=1.65  t_hess=0.50  t_adapt=16.19  t_h_refine=0.24  t_burnin=1.13  t_sample=7.35
+  h=0.6291  n_burn/n_samp=7948/47684  adapt_acc=0.963  sample_acc=0.965  ess(avg/worst)=34,485/1353.4
+  g/ess_avg = 3.37 ± 0.0798     g/ess_worst = 70.40 ± 6.95
+  ess_avg/sec (total) = 670,935 ± 6316.6     ess_worst/sec (total) = 26,076 ± 2687.7
+  R-hat(min/max)=1.0000/1.0004
+
+Done. 1/1 succeeded. NPZ: results_big_gpu/bench_1sys_Mth.npz

@@ -1,0 +1,26 @@
+2026-05-08 12:47:52,902 - jax._src.xla_bridge - INFO - Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: dlopen(libtpu.so, 0x0001): tried: 'libtpu.so' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibtpu.so' (no such file), '/usr/lib/libtpu.so' (no such file, not in dyld cache), 'libtpu.so' (no such file)
+2026-05-08 12:47:53,091 - arviz - INFO - Found 'auto' as default backend, checking available backends
+2026-05-08 12:47:53,125 - arviz - INFO - Matplotlib is available, defining as default backend
+2026-05-08 12:47:53,177 - arviz - INFO - arviz_base 1.1.0 available, exposing its functions as part of the `arviz` namespace
+2026-05-08 12:47:53,364 - arviz - INFO - arviz_stats 1.1.0 available, exposing its functions as part of the `arviz` namespace
+2026-05-08 12:47:53,450 - arviz - INFO - arviz_plots 1.1.0 available, exposing its functions as part of the `arviz` namespace
+[bench_makla_big] n_devices=14  shards=14  par_per_shard=10
+[bench_makla_big] models = ['fims_Aus_Jpn_irt_2pl_latent_reg_irt']
+
+=== fims_Aus_Jpn_irt_2pl_latent_reg_irt ===
+    h=2.4000  acc=0.156  target=0.850  (too big)
+    h=1.9200  acc=0.181  target=0.880  (too big)
+    h=1.5360  acc=0.204  target=0.904  (too big)
+    h=1.2288  acc=0.239  target=0.923  (too big)
+    h=0.9830  acc=0.315  target=0.939  (too big)
+    h=0.7864  acc=0.447  target=0.951  (too big)
+    h=0.6291  acc=0.704  target=0.961  (too big)
+    h=0.5033  acc=0.902  target=0.969  (too big)
+    h=0.4027  acc=0.978  target=0.975  (ACCEPT)
+  t_map=2.24  t_hess=0.11  t_adapt=41.29  t_burnin=117.26  t_sample=686.85
+  h=0.4027  n_burn/n_samp=12418/74506  acc=0.960  ess(avg/worst)=707.5/5.79
+  g/ess_avg = 1465.5 ± 21.56     g/ess_worst = 26,470 ± 1871.0
+  ess_avg/sec (total) = 147.2 ± 2.96     ess_worst/sec (total) = 1.15 ± 0.0804
+  R-hat(min/max)=1.0001/1.1002
+
+Done. 1/1 succeeded. NPZ: results_big/bench_makla_2pl_irt.npz

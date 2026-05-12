@@ -1,0 +1,39 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_makla] n_devices=14  shards=14  par_per_shard=10
+[bench_makla] BENCH_ONLY filter -> 2 models: ['synthetic_banana_gc_d2', 'synthetic_student_t_d10']
+
+=== synthetic_banana_gc_d2 ===
+    h=2.4000  acc=0.140  target=0.850  (too big)
+    h=1.9200  acc=0.162  target=0.880  (too big)
+    h=1.5360  acc=0.192  target=0.904  (too big)
+    h=1.2288  acc=0.235  target=0.923  (too big)
+    h=0.9830  acc=0.277  target=0.939  (too big)
+    h=0.7864  acc=0.361  target=0.951  (too big)
+    h=0.6291  acc=0.428  target=0.961  (too big)
+    h=0.5033  acc=0.536  target=0.969  (too big)
+    h=0.4027  acc=0.612  target=0.975  (too big)
+    h=0.3221  acc=0.720  target=0.980  (too big)
+    h=0.2577  acc=0.787  target=0.984  (too big)
+    h=0.2062  acc=0.846  target=0.987  (too big)
+    h=0.1649  acc=0.875  target=0.990  (too big)
+    h=0.1319  acc=0.944  target=0.992  (too big)
+    h=0.1056  acc=0.965  target=0.993  (too big)
+    h=0.0844  acc=0.984  target=0.995  (too big)
+    h=0.0676  acc=0.992  target=0.996  (too big)
+    h=0.0540  acc=0.997  target=0.997  (too big)
+    h=0.0432  acc=0.997  target=0.997  (ACCEPT)
+  t_map=0.18  t_hess=0.08  t_adapt=0.35  t_burnin=0.23  t_sample=0.91
+  h=0.0432  n_burn/n_samp=46260/185038  acc=0.997  ess(avg/worst)=22.06/18.41
+  g/ess_avg = 16,720 ± 4970.6     g/ess_worst = 19,447 ± 6907.4
+  ess_avg/sec (total) = 3784.8 ± 1035.4     ess_worst/sec (total) = 3305.3 ± 1158.1
+  R-hat(min/max)=1.0202/1.0285
+
+=== synthetic_student_t_d10 ===
+    h=2.4000  acc=0.942  target=0.850  (ACCEPT)
+  t_map=0.18  t_hess=0.11  t_adapt=0.01  t_burnin=0.02  t_sample=0.07
+  h=2.4000  n_burn/n_samp=834/3334  acc=0.944  ess(avg/worst)=1461.1/1376.3
+  g/ess_avg = 4.46 ± 0.4614     g/ess_worst = 4.90 ± 0.5461
+  ess_avg/sec (total) = 2,929,506 ± 305,742     ess_worst/sec (total) = 2,669,830 ± 294,676
+  R-hat(min/max)=1.0002/1.0002
+
+Done. 2/2 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_makla.npz

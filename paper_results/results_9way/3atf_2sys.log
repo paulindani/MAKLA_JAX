@@ -1,0 +1,525 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_3phase_atf] devices=14  shards=14  par_per_shard=10
+  ADAPT_TIME=2000.0  RESET_TIMES=[200.0, 400.0, 600.0, 800.0, 1000.0]  PRR=0.5
+  NUM_SYSTEMS=2
+  H_START=2.4  H_DECREASE_FACTOR=0.8  TARGET=16.0
+  BURNIN_TIME=5000.0  SAMPLE_TIME=30000.0
+  N_CHAINS_ADAPT=20  N_CHAINS_SAMPLE=140
+  GAM=0.1  INIT_NOISE=1.0  EPS=1e-06  C_INIT=1.0
+
+=== arK_arK ===
+    [adapt] h=2.4000  acc_check=0.758  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.945  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.948  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.815  target=0.850  (too big)
+  d=7  t_map=0.29  t_hess=0.15  t_adapt=0.66  t_h_refine=0.03  t_burnin=0.08  t_sample=0.41
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.945  sample_acc=0.946  ess(avg/worst)=39,054/25,411
+  g/ess_avg = 0.8244 ± 0.0437     g/ess_worst = 1.22 ± 0.1460
+  ess_avg/sec (total) = 13,457,933 ± 776,392     ess_worst/sec (total) = 8,756,691 ± 1,040,709
+  R-hat(min/max)=1.0000/1.0000
+
+=== arma_arma11 ===
+    [adapt] h=2.4000  acc_check=0.771  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.939  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.946  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.825  target=0.850  (too big)
+  d=4  t_map=0.30  t_hess=0.14  t_adapt=1.28  t_h_refine=0.14  t_burnin=0.61  t_sample=3.48
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.939  sample_acc=0.946  ess(avg/worst)=34,003/29,508
+  g/ess_avg = 0.9254 ± 0.0558     g/ess_worst = 1.10 ± 0.1146
+  ess_avg/sec (total) = 1,391,729 ± 82,135     ess_worst/sec (total) = 1,149,389 ± 117,963
+  R-hat(min/max)=1.0000/1.0000
+
+=== bball_drive_event_0_hmm_drive_0 ===
+    [adapt] h=2.4000  acc_check=0.435  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.795  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.938  target=0.904  (ACCEPT)
+    [refine] h=1.5360  acc=0.941  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.845  target=0.880  (too big)
+  d=6  t_map=0.63  t_hess=0.16  t_adapt=4.27  t_h_refine=0.44  t_burnin=2.20  t_sample=12.37
+  h=1.5360  n_burn/n_samp=3256/19532  adapt_acc=0.938  sample_acc=0.943  ess(avg/worst)=30,458/14,266
+  g/ess_avg = 1.38 ± 0.0782     g/ess_worst = 2.70 ± 0.2958
+  ess_avg/sec (total) = 354,903 ± 20,970     ess_worst/sec (total) = 165,521 ± 18,250
+  R-hat(min/max)=1.0000/1.0000
+
+=== bball_drive_event_1_hmm_drive_1 ===
+    [adapt] h=2.4000  acc_check=0.584  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.781  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.947  target=0.904  (ACCEPT)
+    [refine] h=1.5360  acc=0.948  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.877  target=0.880  (too big)
+  d=6  t_map=0.63  t_hess=0.00  t_adapt=4.60  t_h_refine=0.45  t_burnin=2.23  t_sample=13.12
+  h=1.5360  n_burn/n_samp=3256/19532  adapt_acc=0.947  sample_acc=0.948  ess(avg/worst)=38,823/34,394
+  g/ess_avg = 0.9989 ± 0.0602     g/ess_worst = 1.24 ± 0.1225
+  ess_avg/sec (total) = 427,340 ± 26,503     ess_worst/sec (total) = 340,541 ± 32,601
+  R-hat(min/max)=1.0000/1.0000
+
+=== diamonds_diamonds ===
+    [adapt] h=2.4000  acc_check=0.299  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.953  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.964  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.773  target=0.850  (too big)
+  d=26  t_map=0.51  t_hess=0.18  t_adapt=2.05  t_h_refine=0.32  t_burnin=1.67  t_sample=12.41
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.953  sample_acc=0.964  ess(avg/worst)=44,717/36,792
+  g/ess_avg = 0.6988 ± 0.0195     g/ess_worst = 0.9124 ± 0.0527
+  ess_avg/sec (total) = 515,156 ± 14,617     ess_worst/sec (total) = 387,570 ± 21,950
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_earn_height ===
+    [adapt] h=2.4000  acc_check=0.926  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.927  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.683  target=0.812  (too big)
+  d=3  t_map=0.24  t_hess=0.14  t_adapt=0.29  t_h_refine=0.02  t_burnin=0.08  t_sample=0.44
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.926  sample_acc=0.928  ess(avg/worst)=35,725/34,567
+  g/ess_avg = 0.6986 ± 0.0689     g/ess_worst = 0.7500 ± 0.0815
+  ess_avg/sec (total) = 11,561,135 ± 1,089,423     ess_worst/sec (total) = 10,687,193 ± 1,125,793
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_log10earn_height ===
+    [adapt] h=2.4000  acc_check=0.931  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.932  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.692  target=0.812  (too big)
+  d=3  t_map=0.21  t_hess=0.00  t_adapt=0.30  t_h_refine=0.02  t_burnin=0.08  t_sample=0.45
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.931  sample_acc=0.932  ess(avg/worst)=28,978/28,160
+  g/ess_avg = 0.8629 ± 0.0815     g/ess_worst = 0.9382 ± 0.1030
+  ess_avg/sec (total) = 9,140,096 ± 881,311     ess_worst/sec (total) = 8,364,968 ± 928,514
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_height ===
+    [adapt] h=2.4000  acc_check=0.931  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.932  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.692  target=0.812  (too big)
+  d=3  t_map=0.20  t_hess=0.00  t_adapt=0.29  t_h_refine=0.02  t_burnin=0.08  t_sample=0.43
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.931  sample_acc=0.932  ess(avg/worst)=29,043/28,478
+  g/ess_avg = 0.8607 ± 0.0821     g/ess_worst = 0.9318 ± 0.1020
+  ess_avg/sec (total) = 9,510,899 ± 924,109     ess_worst/sec (total) = 8,742,778 ± 971,095
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_height_male ===
+    [adapt] h=2.4000  acc_check=0.899  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.909  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.622  target=0.812  (too big)
+  d=4  t_map=0.22  t_hess=0.00  t_adapt=0.33  t_h_refine=0.03  t_burnin=0.12  t_sample=0.67
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.899  sample_acc=0.909  ess(avg/worst)=33,480/27,237
+  g/ess_avg = 0.7475 ± 0.0586     g/ess_worst = 0.9119 ± 0.1074
+  ess_avg/sec (total) = 7,170,530 ± 611,847     ess_worst/sec (total) = 5,795,649 ± 665,603
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_interaction ===
+    [adapt] h=2.4000  acc_check=0.883  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.901  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.587  target=0.812  (too big)
+  d=5  t_map=0.26  t_hess=0.15  t_adapt=0.35  t_h_refine=0.04  t_burnin=0.15  t_sample=0.88
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.883  sample_acc=0.900  ess(avg/worst)=30,225/25,506
+  g/ess_avg = 0.8564 ± 0.0743     g/ess_worst = 1.05 ± 0.1050
+  ess_avg/sec (total) = 4,896,849 ± 443,945     ess_worst/sec (total) = 3,845,214 ± 385,431
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_interaction_z ===
+    [adapt] h=2.4000  acc_check=0.883  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.900  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.585  target=0.812  (too big)
+  d=5  t_map=0.27  t_hess=0.00  t_adapt=0.35  t_h_refine=0.04  t_burnin=0.15  t_sample=0.87
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.883  sample_acc=0.899  ess(avg/worst)=28,514/26,255
+  g/ess_avg = 0.8861 ± 0.0617     g/ess_worst = 1.04 ± 0.0893
+  ess_avg/sec (total) = 4,643,903 ± 341,801     ess_worst/sec (total) = 3,905,971 ± 333,144
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_logheight_male ===
+    [adapt] h=2.4000  acc_check=0.899  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.909  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.623  target=0.812  (too big)
+  d=4  t_map=0.21  t_hess=0.00  t_adapt=0.33  t_h_refine=0.03  t_burnin=0.12  t_sample=0.67
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.899  sample_acc=0.909  ess(avg/worst)=32,775/27,794
+  g/ess_avg = 0.7588 ± 0.0641     g/ess_worst = 0.8997 ± 0.1014
+  ess_avg/sec (total) = 7,053,699 ± 647,920     ess_worst/sec (total) = 5,873,557 ± 636,279
+  R-hat(min/max)=1.0000/1.0000
+
+=== eight_schools_eight_schools_noncentered ===
+    [adapt] h=2.4000  acc_check=0.422  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.597  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.731  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.831  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.904  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.961  target=0.951  (ACCEPT)
+    [refine] h=0.7864  acc=0.961  target=0.951  (ACCEPT)
+    [refine ↑] h=0.9830  acc=0.928  target=0.939  (too big)
+  d=10  t_map=0.22  t_hess=0.18  t_adapt=2.02  t_h_refine=0.03  t_burnin=0.10  t_sample=0.50
+  h=0.7864  n_burn/n_samp=6358/38147  adapt_acc=0.961  sample_acc=0.963  ess(avg/worst)=33,856/9657.1
+  g/ess_avg = 2.74 ± 0.1380     g/ess_worst = 7.91 ± 1.01
+  ess_avg/sec (total) = 9,704,839 ± 395,447     ess_worst/sec (total) = 2,754,552 ± 379,811
+  R-hat(min/max)=1.0000/1.0000
+
+=== garch_garch11 ===
+    [adapt] h=2.4000  acc_check=0.306  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.382  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.670  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.860  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.948  target=0.939  (ACCEPT)
+    [refine] h=0.9830  acc=0.947  target=0.939  (ACCEPT)
+    [refine ↑] h=1.2288  acc=0.873  target=0.923  (too big)
+  d=4  t_map=0.33  t_hess=0.00  t_adapt=4.19  t_h_refine=0.28  t_burnin=1.32  t_sample=8.11
+  h=0.9830  n_burn/n_samp=5087/30518  adapt_acc=0.948  sample_acc=0.947  ess(avg/worst)=19,192/9693.9
+  g/ess_avg = 3.81 ± 0.3167     g/ess_worst = 6.26 ± 0.6745
+  ess_avg/sec (total) = 338,174 ± 28,466     ess_worst/sec (total) = 170,434 ± 18,791
+  R-hat(min/max)=1.0000/1.0000
+
+=== gp_pois_regr_gp_pois_regr ===
+    [adapt] h=2.4000  acc_check=0.151  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.150  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.174  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.212  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.227  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.328  target=0.951  (too big)
+    [adapt] h=0.6291  acc_check=0.486  target=0.961  (too big)
+    [adapt] h=0.5033  acc_check=0.711  target=0.969  (too big)
+    [adapt] h=0.4027  acc_check=0.674  target=0.975  (too big)
+    [adapt] h=0.3221  acc_check=0.848  target=0.980  (too big)
+    [adapt] h=0.2577  acc_check=0.918  target=0.984  (too big)
+    [adapt] h=0.2062  acc_check=0.970  target=0.987  (too big)
+    [adapt] h=0.1649  acc_check=0.990  target=0.990  (ACCEPT)
+    [refine] h=0.1649  acc=0.991  target=0.990  (ACCEPT)
+    [refine ↑] h=0.2062  acc=0.978  target=0.987  (too big)
+  d=13  t_map=0.38  t_hess=0.17  t_adapt=9.43  t_h_refine=0.31  t_burnin=1.49  t_sample=8.86
+  h=0.1649  n_burn/n_samp=30317/181899  adapt_acc=0.990  sample_acc=0.990  ess(avg/worst)=16,173/2975.3
+  g/ess_avg = 44.63 ± 3.46     g/ess_worst = 122.5 ± 14.57
+  ess_avg/sec (total) = 263,234 ± 13,681     ess_worst/sec (total) = 47,601 ± 5541.7
+  R-hat(min/max)=1.0000/1.0002
+
+=== gp_pois_regr_gp_regr ===
+    [adapt] h=2.4000  acc_check=0.767  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.956  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.962  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.862  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.614  target=0.812  (too big)
+  d=3  t_map=0.35  t_hess=0.00  t_adapt=0.79  t_h_refine=0.05  t_burnin=0.10  t_sample=0.58
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.956  sample_acc=0.864  ess(avg/worst)=17,730/10,655
+  g/ess_avg = 1.55 ± 0.1097     g/ess_worst = 2.33 ± 0.2525
+  ess_avg/sec (total) = 4,437,942 ± 337,372     ess_worst/sec (total) = 2,640,200 ± 295,130
+  R-hat(min/max)=1.0000/1.0000
+
+=== hmm_example_hmm_example ===
+    [adapt] h=2.4000  acc_check=0.594  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.908  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.921  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.769  target=0.850  (too big)
+  d=4  t_map=0.39  t_hess=0.00  t_adapt=1.16  t_h_refine=0.11  t_burnin=0.44  t_sample=2.64
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.908  sample_acc=0.919  ess(avg/worst)=27,947/18,454
+  g/ess_avg = 1.15 ± 0.0790     g/ess_worst = 1.68 ± 0.2272
+  ess_avg/sec (total) = 1,519,149 ± 103,713     ess_worst/sec (total) = 1,006,807 ± 136,710
+  R-hat(min/max)=1.0000/1.0000
+
+=== hudson_lynx_hare_lotka_volterra ===
+    [adapt] h=2.4000  acc_check=0.367  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.634  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.892  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.966  target=0.923  (ACCEPT)
+    [refine] h=1.2288  acc=0.967  target=0.923  (ACCEPT)
+    [refine ↑] h=1.5360  acc=0.908  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.764  target=0.880  (too big)
+  d=8  t_map=11.21  t_hess=0.16  t_adapt=9.92  t_h_refine=0.94  t_burnin=3.13  t_sample=19.45
+  h=1.5360  n_burn/n_samp=3256/19532  adapt_acc=0.966  sample_acc=0.908  ess(avg/worst)=12,768/8231.9
+  g/ess_avg = 3.22 ± 0.2136     g/ess_worst = 4.80 ± 0.4564
+  ess_avg/sec (total) = 94,243 ± 6575.9     ess_worst/sec (total) = 59,136 ± 5588.0
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_interaction ===
+    [adapt] h=2.4000  acc_check=0.870  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.883  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.578  target=0.812  (too big)
+  d=5  t_map=0.23  t_hess=0.00  t_adapt=0.32  t_h_refine=0.02  t_burnin=0.08  t_sample=0.43
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.870  sample_acc=0.880  ess(avg/worst)=30,005/21,120
+  g/ess_avg = 0.8511 ± 0.0658     g/ess_worst = 1.16 ± 0.1363
+  ess_avg/sec (total) = 10,052,951 ± 920,871     ess_worst/sec (total) = 7,170,818 ± 890,668
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momhs ===
+    [adapt] h=2.4000  acc_check=0.918  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.916  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.681  target=0.812  (too big)
+  d=3  t_map=0.19  t_hess=0.00  t_adapt=0.28  t_h_refine=0.02  t_burnin=0.05  t_sample=0.24
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.918  sample_acc=0.919  ess(avg/worst)=33,251/25,412
+  g/ess_avg = 0.7733 ± 0.0610     g/ess_worst = 0.9918 ± 0.1138
+  ess_avg/sec (total) = 19,411,671 ± 1,644,260     ess_worst/sec (total) = 14,613,557 ± 1,679,031
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momhsiq ===
+    [adapt] h=2.4000  acc_check=0.880  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.897  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.620  target=0.812  (too big)
+  d=4  t_map=0.20  t_hess=0.00  t_adapt=0.30  t_h_refine=0.02  t_burnin=0.06  t_sample=0.34
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.880  sample_acc=0.897  ess(avg/worst)=30,186/22,368
+  g/ess_avg = 0.8391 ± 0.0468     g/ess_worst = 1.12 ± 0.1213
+  ess_avg/sec (total) = 12,826,923 ± 803,019     ess_worst/sec (total) = 9,356,908 ± 1,006,759
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momiq ===
+    [adapt] h=2.4000  acc_check=0.918  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.917  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.678  target=0.812  (too big)
+  d=3  t_map=0.19  t_hess=0.00  t_adapt=0.27  t_h_refine=0.02  t_burnin=0.05  t_sample=0.24
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.918  sample_acc=0.919  ess(avg/worst)=30,481/23,973
+  g/ess_avg = 0.8321 ± 0.0746     g/ess_worst = 1.05 ± 0.1208
+  ess_avg/sec (total) = 18,502,364 ± 1,923,944     ess_worst/sec (total) = 14,179,783 ± 1,671,919
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_c ===
+    [adapt] h=2.4000  acc_check=0.860  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.876  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.566  target=0.812  (too big)
+  d=5  t_map=0.23  t_hess=0.00  t_adapt=0.30  t_h_refine=0.02  t_burnin=0.08  t_sample=0.42
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.860  sample_acc=0.876  ess(avg/worst)=27,323/19,728
+  g/ess_avg = 0.9451 ± 0.0514     g/ess_worst = 1.27 ± 0.1389
+  ess_avg/sec (total) = 9,274,008 ± 498,530     ess_worst/sec (total) = 6,684,916 ± 718,678
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_c2 ===
+    [adapt] h=2.4000  acc_check=0.860  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.877  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.565  target=0.812  (too big)
+  d=5  t_map=0.22  t_hess=0.00  t_adapt=0.32  t_h_refine=0.02  t_burnin=0.08  t_sample=0.42
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.860  sample_acc=0.876  ess(avg/worst)=24,466/19,676
+  g/ess_avg = 1.04 ± 0.0687     g/ess_worst = 1.29 ± 0.1403
+  ess_avg/sec (total) = 8,221,933 ± 562,933     ess_worst/sec (total) = 6,519,682 ± 694,867
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_z ===
+    [adapt] h=2.4000  acc_check=0.860  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.876  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.569  target=0.812  (too big)
+  d=5  t_map=0.25  t_hess=0.00  t_adapt=0.31  t_h_refine=0.02  t_burnin=0.08  t_sample=0.42
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.860  sample_acc=0.876  ess(avg/worst)=27,645/20,892
+  g/ess_avg = 0.9240 ± 0.0503     g/ess_worst = 1.19 ± 0.1204
+  ess_avg/sec (total) = 9,343,003 ± 525,368     ess_worst/sec (total) = 7,050,073 ± 715,373
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_mom_work ===
+    [adapt] h=2.4000  acc_check=0.860  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.876  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.567  target=0.812  (too big)
+  d=5  t_map=0.24  t_hess=0.00  t_adapt=0.31  t_h_refine=0.02  t_burnin=0.09  t_sample=0.50
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.860  sample_acc=0.876  ess(avg/worst)=27,901/20,937
+  g/ess_avg = 0.9229 ± 0.0662     g/ess_worst = 1.20 ± 0.1254
+  ess_avg/sec (total) = 7,906,745 ± 582,281     ess_worst/sec (total) = 5,934,615 ± 615,886
+  R-hat(min/max)=1.0000/1.0000
+
+=== kilpisjarvi_mod_kilpisjarvi ===
+    [adapt] h=2.4000  acc_check=0.755  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.951  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.952  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.849  target=0.850  (too big)
+  d=3  t_map=0.28  t_hess=0.00  t_adapt=0.53  t_h_refine=0.01  t_burnin=0.03  t_sample=0.14
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.951  sample_acc=0.951  ess(avg/worst)=34,143/23,609
+  g/ess_avg = 0.9547 ± 0.0949     g/ess_worst = 1.30 ± 0.1570
+  ess_avg/sec (total) = 35,270,218 ± 4,270,245     ess_worst/sec (total) = 24,371,995 ± 2,903,180
+  R-hat(min/max)=1.0000/1.0000
+
+=== low_dim_gauss_mix_low_dim_gauss_mix ===
+    [adapt] h=2.4000  acc_check=0.875  target=0.850  (ACCEPT)
+    [refine] h=2.4000  acc=0.881  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.572  target=0.812  (too big)
+  d=5  t_map=0.42  t_hess=0.00  t_adapt=0.75  t_h_refine=0.16  t_burnin=0.76  t_sample=4.39
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.875  sample_acc=0.882  ess(avg/worst)=23,258/20,900
+  g/ess_avg = 1.07 ± 0.0552     g/ess_worst = 1.28 ± 0.1224
+  ess_avg/sec (total) = 761,762 ± 39,877     ess_worst/sec (total) = 628,809 ± 57,906
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite-mesquite ===
+    [adapt] h=2.4000  acc_check=0.494  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.779  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.940  target=0.904  (ACCEPT)
+    [refine] h=1.5360  acc=0.943  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.845  target=0.880  (too big)
+  d=8  t_map=0.23  t_hess=0.00  t_adapt=1.05  t_h_refine=0.02  t_burnin=0.06  t_sample=0.40
+  h=1.5360  n_burn/n_samp=3256/19532  adapt_acc=0.940  sample_acc=0.943  ess(avg/worst)=29,059/8070.9
+  g/ess_avg = 1.66 ± 0.1017     g/ess_worst = 4.79 ± 0.6462
+  ess_avg/sec (total) = 10,418,709 ± 526,867     ess_worst/sec (total) = 2,916,749 ± 399,881
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite ===
+    [adapt] h=2.4000  acc_check=0.492  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.779  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.940  target=0.904  (ACCEPT)
+    [refine] h=1.5360  acc=0.942  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.844  target=0.880  (too big)
+  d=8  t_map=0.24  t_hess=0.00  t_adapt=1.08  t_h_refine=0.02  t_burnin=0.07  t_sample=0.36
+  h=1.5360  n_burn/n_samp=3256/19532  adapt_acc=0.940  sample_acc=0.943  ess(avg/worst)=29,514/7997.8
+  g/ess_avg = 1.66 ± 0.0978     g/ess_worst = 4.83 ± 0.5868
+  ess_avg/sec (total) = 11,767,388 ± 739,515     ess_worst/sec (total) = 3,205,509 ± 388,120
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logva ===
+    [adapt] h=2.4000  acc_check=0.617  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.868  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.964  target=0.904  (ACCEPT)
+    [refine] h=1.5360  acc=0.964  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.905  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.743  target=0.850  (too big)
+  d=5  t_map=0.22  t_hess=0.00  t_adapt=0.93  t_h_refine=0.02  t_burnin=0.04  t_sample=0.24
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.964  sample_acc=0.902  ess(avg/worst)=25,225/10,452
+  g/ess_avg = 1.46 ± 0.0774     g/ess_worst = 2.98 ± 0.3125
+  ess_avg/sec (total) = 15,196,456 ± 956,059     ess_worst/sec (total) = 6,265,816 ± 688,631
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logvas ===
+    [adapt] h=2.4000  acc_check=0.485  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.779  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.940  target=0.904  (ACCEPT)
+    [refine] h=1.5360  acc=0.942  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.844  target=0.880  (too big)
+  d=8  t_map=0.24  t_hess=0.00  t_adapt=1.05  t_h_refine=0.02  t_burnin=0.07  t_sample=0.34
+  h=1.5360  n_burn/n_samp=3256/19532  adapt_acc=0.940  sample_acc=0.943  ess(avg/worst)=29,561/7839.9
+  g/ess_avg = 1.67 ± 0.1072     g/ess_worst = 4.93 ± 0.6334
+  ess_avg/sec (total) = 12,349,248 ± 772,327     ess_worst/sec (total) = 3,306,400 ± 433,313
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logvash ===
+    [adapt] h=2.4000  acc_check=0.513  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.827  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.957  target=0.904  (ACCEPT)
+    [refine] h=1.5360  acc=0.955  target=0.904  (ACCEPT)
+    [refine ↑] h=1.9200  acc=0.875  target=0.880  (too big)
+  d=7  t_map=0.22  t_hess=0.00  t_adapt=0.99  t_h_refine=0.02  t_burnin=0.06  t_sample=0.34
+  h=1.5360  n_burn/n_samp=3256/19532  adapt_acc=0.957  sample_acc=0.954  ess(avg/worst)=34,115/11,421
+  g/ess_avg = 1.37 ± 0.0759     g/ess_worst = 3.38 ± 0.4060
+  ess_avg/sec (total) = 14,359,806 ± 919,864     ess_worst/sec (total) = 4,857,662 ± 592,118
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logvolume ===
+    [adapt] h=2.4000  acc_check=0.701  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.918  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.925  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.794  target=0.850  (too big)
+  d=3  t_map=0.18  t_hess=0.00  t_adapt=0.54  t_h_refine=0.01  t_burnin=0.03  t_sample=0.15
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.918  sample_acc=0.926  ess(avg/worst)=24,323/14,934
+  g/ess_avg = 1.41 ± 0.1051     g/ess_worst = 2.08 ± 0.2324
+  ess_avg/sec (total) = 23,571,424 ± 1,974,253     ess_worst/sec (total) = 14,409,312 ± 1,600,992
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1972_nes ===
+    [adapt] h=2.4000  acc_check=0.831  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.966  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.972  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.854  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.455  target=0.812  (too big)
+  d=10  t_map=0.30  t_hess=0.00  t_adapt=1.43  t_h_refine=0.43  t_burnin=1.39  t_sample=8.85
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.966  sample_acc=0.849  ess(avg/worst)=22,091/18,523
+  g/ess_avg = 1.14 ± 0.0565     g/ess_worst = 1.42 ± 0.1257
+  ess_avg/sec (total) = 355,797 ± 17,666     ess_worst/sec (total) = 279,906 ± 23,312
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1976_nes ===
+    [adapt] h=2.4000  acc_check=0.803  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.968  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.969  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.847  target=0.850  (too big)
+  d=10  t_map=0.30  t_hess=0.00  t_adapt=1.38  t_h_refine=0.30  t_burnin=1.63  t_sample=9.87
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.968  sample_acc=0.970  ess(avg/worst)=49,591/36,113
+  g/ess_avg = 0.6470 ± 0.0248     g/ess_worst = 0.9167 ± 0.0730
+  ess_avg/sec (total) = 718,968 ± 30,828     ess_worst/sec (total) = 486,786 ± 38,004
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1980_nes ===
+    [adapt] h=2.4000  acc_check=0.824  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.957  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.963  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.836  target=0.850  (too big)
+  d=10  t_map=0.32  t_hess=0.00  t_adapt=1.36  t_h_refine=0.17  t_burnin=0.90  t_sample=5.40
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.957  sample_acc=0.963  ess(avg/worst)=45,434/31,474
+  g/ess_avg = 0.7021 ± 0.0294     g/ess_worst = 1.01 ± 0.1077
+  ess_avg/sec (total) = 1,198,733 ± 50,998     ess_worst/sec (total) = 812,548 ± 85,012
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1984_nes ===
+    [adapt] h=2.4000  acc_check=0.819  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.967  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.971  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.849  target=0.850  (too big)
+  d=10  t_map=0.30  t_hess=0.00  t_adapt=1.42  t_h_refine=0.30  t_burnin=1.61  t_sample=9.97
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.967  sample_acc=0.971  ess(avg/worst)=51,825/39,150
+  g/ess_avg = 0.6122 ± 0.0287     g/ess_worst = 0.8424 ± 0.0752
+  ess_avg/sec (total) = 743,624 ± 36,684     ess_worst/sec (total) = 525,172 ± 46,413
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1988_nes ===
+    [adapt] h=2.4000  acc_check=0.827  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.966  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.970  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.848  target=0.850  (too big)
+  d=10  t_map=0.30  t_hess=0.00  t_adapt=1.39  t_h_refine=0.28  t_burnin=1.50  t_sample=8.73
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.966  sample_acc=0.970  ess(avg/worst)=51,859/38,072
+  g/ess_avg = 0.6157 ± 0.0280     g/ess_worst = 0.8441 ± 0.0748
+  ess_avg/sec (total) = 848,773 ± 41,923     ess_worst/sec (total) = 598,224 ± 51,622
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1992_nes ===
+    [adapt] h=2.4000  acc_check=0.836  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.968  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.973  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.852  target=0.850  (ACCEPT)
+    [refine ↑] h=3.0000  acc=0.451  target=0.812  (too big)
+  d=10  t_map=0.30  t_hess=0.00  t_adapt=1.44  t_h_refine=0.44  t_burnin=1.47  t_sample=8.86
+  h=2.4000  n_burn/n_samp=2084/12500  adapt_acc=0.968  sample_acc=0.849  ess(avg/worst)=23,055/17,085
+  g/ess_avg = 1.09 ± 0.0520     g/ess_worst = 1.49 ± 0.1446
+  ess_avg/sec (total) = 373,297 ± 17,707     ess_worst/sec (total) = 268,231 ± 26,197
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1996_nes ===
+    [adapt] h=2.4000  acc_check=0.840  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.966  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.968  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.843  target=0.850  (too big)
+  d=10  t_map=0.31  t_hess=0.00  t_adapt=1.39  t_h_refine=0.26  t_burnin=1.33  t_sample=8.02
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.966  sample_acc=0.968  ess(avg/worst)=50,192/36,482
+  g/ess_avg = 0.6311 ± 0.0293     g/ess_worst = 0.8701 ± 0.0744
+  ess_avg/sec (total) = 897,992 ± 43,119     ess_worst/sec (total) = 631,694 ± 53,410
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes2000_nes ===
+    [adapt] h=2.4000  acc_check=0.798  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.954  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.956  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.822  target=0.850  (too big)
+  d=10  t_map=0.30  t_hess=0.00  t_adapt=1.20  t_h_refine=0.07  t_burnin=0.29  t_sample=1.72
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.954  sample_acc=0.956  ess(avg/worst)=45,135/27,131
+  g/ess_avg = 0.7149 ± 0.0353     g/ess_worst = 1.15 ± 0.1313
+  ess_avg/sec (total) = 3,754,075 ± 200,908     ess_worst/sec (total) = 2,238,666 ± 256,498
+  R-hat(min/max)=1.0000/1.0000
+
+=== one_comp_mm_elim_abs_one_comp_mm_elim_abs ===
+    [adapt] h=2.4000  acc_check=0.291  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.523  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.582  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.813  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.903  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.957  target=0.951  (ACCEPT)
+    [refine] h=0.7864  acc=0.965  target=0.951  (ACCEPT)
+    [refine ↑] h=0.9830  acc=0.923  target=0.939  (too big)
+  d=4  t_map=1.51  t_hess=0.00  t_adapt=40.47  t_h_refine=2.99  t_burnin=15.92  t_sample=97.92
+  h=0.7864  n_burn/n_samp=6358/38147  adapt_acc=0.957  sample_acc=0.962  ess(avg/worst)=5054.1/234.9
+  g/ess_avg = 157.3 ± 28.97     g/ess_worst = 314.7 ± 58.12
+  ess_avg/sec (total) = 7485.1 ± 659.7     ess_worst/sec (total) = 359.3 ± 71.39
+  R-hat(min/max)=1.0000/1.0021
+
+=== sblrc_blr ===
+    [adapt] h=2.4000  acc_check=0.687  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.924  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.927  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.778  target=0.850  (too big)
+  d=6  t_map=0.20  t_hess=0.00  t_adapt=0.62  t_h_refine=0.02  t_burnin=0.06  t_sample=0.30
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.924  sample_acc=0.927  ess(avg/worst)=32,198/18,088
+  g/ess_avg = 1.03 ± 0.0792     g/ess_worst = 1.71 ± 0.2309
+  ess_avg/sec (total) = 15,430,313 ± 1,410,457     ess_worst/sec (total) = 8,739,142 ± 1,218,512
+  R-hat(min/max)=1.0000/1.0000
+
+=== sblri_blr ===
+    [adapt] h=2.4000  acc_check=0.665  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.924  target=0.880  (ACCEPT)
+    [refine] h=1.9200  acc=0.927  target=0.880  (ACCEPT)
+    [refine ↑] h=2.4000  acc=0.778  target=0.850  (too big)
+  d=6  t_map=0.19  t_hess=0.00  t_adapt=0.59  t_h_refine=0.02  t_burnin=0.06  t_sample=0.31
+  h=1.9200  n_burn/n_samp=2605/15625  adapt_acc=0.924  sample_acc=0.927  ess(avg/worst)=33,851/18,241
+  g/ess_avg = 1.00 ± 0.0506     g/ess_worst = 1.69 ± 0.2234
+  ess_avg/sec (total) = 15,417,517 ± 798,312     ess_worst/sec (total) = 8,397,336 ± 1,096,261
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 45/45 succeeded. NPZ: results_9way/bench_3atf_2sys.npz

@@ -1,0 +1,35 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_3phase_atf] devices=14  shards=14  par_per_shard=10
+  ADAPT_TIME=5000.0  RESET_TIMES=[250.0, 500.0, 750.0, 1000.0, 1250.0, 1500.0, 1750.0, 2000.0, 2250.0, 2500.0]  PRR=0.5
+  NUM_SYSTEMS=1
+  H_START=2.4  H_DECREASE_FACTOR=0.8  TARGET=16.0
+  BURNIN_TIME=5000.0  SAMPLE_TIME=30000.0
+  N_CHAINS_ADAPT=20  N_CHAINS_SAMPLE=140
+  GAM=0.1  INIT_NOISE=1.0  EPS=1e-06  C_INIT=1.0
+[bench_3phase_atf] BENCH_ONLY filter -> 1 models
+
+=== fims_Aus_Jpn_irt_2pl_latent_reg_irt ===
+    [adapt] h=2.4000  acc_check=0.017  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.043  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.064  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.126  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.277  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.546  target=0.951  (too big)
+    [adapt] h=0.6291  acc_check=0.731  target=0.961  (too big)
+    [adapt] h=0.5033  acc_check=0.858  target=0.969  (too big)
+    [adapt] h=0.4027  acc_check=0.965  target=0.975  (too big)
+    [adapt] h=0.3221  acc_check=0.996  target=0.980  (ACCEPT)
+    [refine] h=0.3221  acc=0.998  target=0.980  (ACCEPT)
+    [refine ↑] h=0.4027  acc=0.996  target=0.975  (ACCEPT)
+    [refine ↑] h=0.5033  acc=0.992  target=0.969  (ACCEPT)
+    [refine ↑] h=0.6291  acc=0.984  target=0.961  (ACCEPT)
+    [refine ↑] h=0.7864  acc=0.971  target=0.951  (ACCEPT)
+    [refine ↑] h=0.9830  acc=0.943  target=0.939  (ACCEPT)
+    [refine ↑] h=1.2288  acc=0.893  target=0.923  (too big)
+  d=531  t_map=2.27  t_hess=0.20  t_adapt=303.19  t_h_refine=52.94  t_burnin=49.65  t_sample=310.33
+  h=0.9830  n_burn/n_samp=5087/30518  adapt_acc=0.996  sample_acc=0.944  ess(avg/worst)=14,432/3785.1
+  g/ess_avg = 4.47 ± 0.0504     g/ess_worst = 16.41 ± 1.67
+  ess_avg/sec (total) = 6648.3 ± 55.95     ess_worst/sec (total) = 1695.9 ± 179.3
+  R-hat(min/max)=1.0000/1.0001
+
+Done. 1/1 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_1sys_2pl_irt.npz

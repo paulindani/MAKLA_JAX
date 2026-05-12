@@ -1,0 +1,18 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_nuts] n_devices=14  shards=14  par_per_shard=10
+[bench_nuts] BENCH_ONLY filter -> 1 models
+
+=== fims_Aus_Jpn_irt_2pl_latent_reg_irt ===
+  [warmup] mode=window_full  t_adapt=509.8s  step_size=0.2626  acc=0.793  inv_mass_shape=(531, 531)
+  [burnin] chunked: 2000 iters in chunks of 500
+  [burnin] t_burnin=328.8s  (2000 NUTS iters)
+  [sample] chunked: 8000 iters in chunks of 500
+  [sample] t_sample=1391.0s  (8000 NUTS iters, ~30.9 grads/iter, mean_acc=0.842)
+  t_map=2.30  t_hess=0.09  t_adapt=509.84  t_burnin=328.83  t_sample=1390.97
+  variant: precond=vanilla  warmup=window_full  inv_mass_shape=(531, 531)  max_doublings=10  div_thr=1000
+  step=0.2626  grads/iter=30.92  ess(avg/worst)=10,327/4676.9
+  g/ess_avg = 24.26 ± 0.1565     g/ess_worst = 53.58 ± 5.36
+  ess_avg/sec (total) = 1062.2 ± 6.87     ess_worst/sec (total) = 469.3 ± 46.08
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 1/1 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_nuts_van_wnd_full_2pl_irt.npz

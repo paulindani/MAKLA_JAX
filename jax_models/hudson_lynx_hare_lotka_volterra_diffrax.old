@@ -1,0 +1,309 @@
+import json
+import jax
+import jax.numpy as jnp
+from jax.scipy.stats import norm
+import diffrax
+from diffrax import diffeqsolve, ODETerm, SaveAt, PIDController,DirectAdjoint
+
+from pathlib import Path
+script_dir = Path(__file__).parent
+# -----------------------------------------------------------------------------
+# 1. Load Data
+# -----------------------------------------------------------------------------
+
+def load_data():
+    with open(script_dir/'hudson_lynx_hare.json', 'r') as f:
+        data = json.load(f)
+    
+    return {
+        'N': data['N'],
+        'ts': jnp.array(data['ts'], dtype=float),
+        'y_init': jnp.array(data['y_init'], dtype=float),
+        'y': jnp.array(data['y'], dtype=float)
+    }
+
+# Load data globally for easy access in nlp
+_DATA = load_data()
+
+# -----------------------------------------------------------------------------
+# 2. Dimensions
+# -----------------------------------------------------------------------------
+
+def constrained_dim():
+    """
+    Returns the number of scalar parameters in the constrained space.
+    theta (4) + z_init (2) + sigma (2) = 8
+    """
+    return 8
+
+def unconstrained_dim():
+    """
+    Returns the dimension of the unconstrained parameter vector.
+    theta (4) + z_init (2) + sigma (2) = 8
+    """
+    return 8
+
+# -----------------------------------------------------------------------------
+# 3. Parameter Transformations
+# -----------------------------------------------------------------------------
+
+def constrain_params(params_unc):
+    """
+    Converts unconstrained parameters (flat vector) to a dictionary of 
+    constrained parameters.
+    
+    All parameters (theta, z_init, sigma) are constrained lower=0.
+    Transform: x = exp(y)
+    
+    Mapping:
+    0-3: theta
+    4-5: z_init
+    6-7: sigma
+    """
+    # Apply exp to all
+    params_con_vec = jnp.exp(params_unc)
+    
+    return {
+        "theta": params_con_vec[0:4],
+        "z_init": params_con_vec[4:6],
+        "sigma": params_con_vec[6:8]
+    }
+
+def unconstrain_params(params_con):
+    """
+    Converts a dictionary of constrained parameters to an unconstrained 
+    flat vector.
+    
+    Transform: y = log(x)
+    """
+    theta = params_con["theta"]
+    z_init = params_con["z_init"]
+    sigma = params_con["sigma"]
+    
+    con_vec = jnp.concatenate([theta, z_init, sigma])
+    return jnp.log(con_vec)
+
+# -----------------------------------------------------------------------------
+# 4. ODE System (Lotka-Volterra)
+# -----------------------------------------------------------------------------
+
+def dz_dt(t, z, args):
+    """
+    Lotka-Volterra equations for Diffrax.
+    z: [u, v] (prey, predator)
+    args: theta [alpha, beta, gamma, delta]
+    """
+    u = z[0]
+    v = z[1]
+    
+    alpha = args[0]
+    beta = args[1]
+    gamma = args[2]
+    delta = args[3]
+    
+    du_dt = (alpha - beta * v) * u
+    dv_dt = (-gamma + delta * u) * v
+    
+    return jnp.stack([du_dt, dv_dt])
+
+# -----------------------------------------------------------------------------
+# 5. Negative Log Posterior (NLP)
+# -----------------------------------------------------------------------------
+
+#@jax.hessian
+def nlp_adjoint(params_unc):
+    """
+    Computes the negative log posterior density.
+    Returns: - (log_prior + log_likelihood + log_jacobian)
+    """
+    # 1. Transform Parameters & Jacobian
+    # ---------------------------------------------------
+    # x = exp(y), log|J| = y
+    params_con = jnp.exp(params_unc)
+    log_jac = jnp.sum(params_unc)
+    
+    theta = params_con[0:4]   # [alpha, beta, gamma, delta]
+    z_init = params_con[4:6]
+    sigma = params_con[6:8]
+    
+    # 2. Priors
+    # ---------------------------------------------------
+    log_prior = 0.0
+    
+    # theta[{1, 3}] ~ normal(1, 0.5) -> alpha, gamma (indices 0, 2)
+    log_prior += norm.logpdf(theta[0], 1.0, 0.5)
+    log_prior += norm.logpdf(theta[2], 1.0, 0.5)
+    
+    # theta[{2, 4}] ~ normal(0.05, 0.05) -> beta, delta (indices 1, 3)
+    log_prior += norm.logpdf(theta[1], 0.05, 0.05)
+    log_prior += norm.logpdf(theta[3], 0.05, 0.05)
+    
+    # sigma ~ lognormal(-1, 1)
+    # log(sigma) ~ normal(-1, 1). 
+    # Density of x wrt lognormal is normal_pdf(log(x), mu, sigma) - log(x).
+    # We sum over the 2 elements of sigma.
+    log_prior += jnp.sum(norm.logpdf(jnp.log(sigma), -1.0, 1.0) - jnp.log(sigma))
+    
+    # z_init ~ lognormal(log(10), 1)
+    log_prior += jnp.sum(norm.logpdf(jnp.log(z_init), jnp.log(10.0), 1.0) - jnp.log(z_init))
+    
+    # 3. Model Dynamics (ODE Solve with Diffrax)
+    # ---------------------------------------------------
+    ts = _DATA['ts']
+    t0 = 0.0
+    t1 = ts[-1]
+    
+    term = ODETerm(dz_dt)
+    #solver = diffrax.Tsit5()
+    solver = diffrax.Dopri5()
+
+    
+    # Stan model used rtol=1e-5, atol=1e-3.
+    # PIDController handles adaptive step size.
+    stepsize_controller = PIDController(rtol=1e-8, atol=1e-8)
+    
+    # Solve from t0 to t1, saving results at `ts`
+    #@jax.hessian
+    #def internal_func(theta,z_init,sigma):
+    sol = diffeqsolve(
+    term, 
+    solver, 
+    t0=t0, 
+    t1=t1, 
+    dt0=0.1, # initial step guess
+    y0=z_init, 
+    args=theta,
+    adjoint=DirectAdjoint(),
+    saveat=SaveAt(ts=ts),
+    stepsize_controller=stepsize_controller,
+    max_steps=5000 # Safety limit
+    )
+        
+    
+    
+    z_sol = sol.ys # Shape (N, 2)
+    
+    # 4. Likelihood
+    # ---------------------------------------------------
+    y_init_obs = _DATA['y_init']
+    y_obs = _DATA['y']
+    
+    # y_init ~ lognormal(log(z_init), sigma)
+    # log(y_init) ~ normal(log(z_init), sigma)
+    # log density includes -log(y_init) term
+    log_lik_init = jnp.sum(
+        norm.logpdf(jnp.log(y_init_obs), loc=jnp.log(z_init), scale=sigma) 
+        - jnp.log(y_init_obs)
+    )
+    
+    # y ~ lognormal(log(z), sigma)
+    # Broadcasting: z_sol is (N, 2), sigma is (2,) -> (1, 2)
+    log_lik_traj = jnp.sum(
+        norm.logpdf(jnp.log(y_obs), loc=jnp.log(z_sol), scale=sigma[None, :])
+        - jnp.log(y_obs)
+    )
+    
+    # 5. Total Probability
+    # ---------------------------------------------------
+    total_log_prob = log_prior + log_lik_init + log_lik_traj + log_jac
+    
+    # Return negative log posterior
+    return -total_log_prob
+
+
+def nlp(params_unc):
+    """
+    Computes the negative log posterior density.
+    Returns: - (log_prior + log_likelihood + log_jacobian)
+    """
+    # 1. Transform Parameters & Jacobian
+    # ---------------------------------------------------
+    # x = exp(y), log|J| = y
+    params_con = jnp.exp(params_unc)
+    log_jac = jnp.sum(params_unc)
+    
+    theta = params_con[0:4]   # [alpha, beta, gamma, delta]
+    z_init = params_con[4:6]
+    sigma = params_con[6:8]
+    
+    # 2. Priors
+    # ---------------------------------------------------
+    log_prior = 0.0
+    
+    # theta[{1, 3}] ~ normal(1, 0.5) -> alpha, gamma (indices 0, 2)
+    log_prior += norm.logpdf(theta[0], 1.0, 0.5)
+    log_prior += norm.logpdf(theta[2], 1.0, 0.5)
+    
+    # theta[{2, 4}] ~ normal(0.05, 0.05) -> beta, delta (indices 1, 3)
+    log_prior += norm.logpdf(theta[1], 0.05, 0.05)
+    log_prior += norm.logpdf(theta[3], 0.05, 0.05)
+    
+    # sigma ~ lognormal(-1, 1)
+    # log(sigma) ~ normal(-1, 1). 
+    # Density of x wrt lognormal is normal_pdf(log(x), mu, sigma) - log(x).
+    # We sum over the 2 elements of sigma.
+    log_prior += jnp.sum(norm.logpdf(jnp.log(sigma), -1.0, 1.0) - jnp.log(sigma))
+    
+    # z_init ~ lognormal(log(10), 1)
+    log_prior += jnp.sum(norm.logpdf(jnp.log(z_init), jnp.log(10.0), 1.0) - jnp.log(z_init))
+    
+    # 3. Model Dynamics (ODE Solve with Diffrax)
+    # ---------------------------------------------------
+    ts = _DATA['ts']
+    t0 = 0.0
+    t1 = ts[-1]
+    
+    term = ODETerm(dz_dt)
+    solver = diffrax.Dopri5()
+
+    
+    # Stan model used rtol=1e-5, atol=1e-3.
+    # PIDController handles adaptive step size.
+    stepsize_controller = PIDController(rtol=1e-8, atol=1e-8)
+    
+    # Solve from t0 to t1, saving results at `ts`
+    #@jax.hessian
+    #def internal_func(theta,z_init,sigma):
+    sol = diffeqsolve(
+    term, 
+    solver, 
+    t0=t0, 
+    t1=t1, 
+    dt0=0.1, # initial step guess
+    y0=z_init, 
+    args=theta,
+    saveat=SaveAt(ts=ts),
+    stepsize_controller=stepsize_controller,
+    max_steps=5000 # Safety limit
+    )
+        
+    
+    
+    z_sol = sol.ys # Shape (N, 2)
+    
+    # 4. Likelihood
+    # ---------------------------------------------------
+    y_init_obs = _DATA['y_init']
+    y_obs = _DATA['y']
+    
+    # y_init ~ lognormal(log(z_init), sigma)
+    # log(y_init) ~ normal(log(z_init), sigma)
+    # log density includes -log(y_init) term
+    log_lik_init = jnp.sum(
+        norm.logpdf(jnp.log(y_init_obs), loc=jnp.log(z_init), scale=sigma) 
+        - jnp.log(y_init_obs)
+    )
+    
+    # y ~ lognormal(log(z), sigma)
+    # Broadcasting: z_sol is (N, 2), sigma is (2,) -> (1, 2)
+    log_lik_traj = jnp.sum(
+        norm.logpdf(jnp.log(y_obs), loc=jnp.log(z_sol), scale=sigma[None, :])
+        - jnp.log(y_obs)
+    )
+    
+    # 5. Total Probability
+    # ---------------------------------------------------
+    total_log_prob = log_prior + log_lik_init + log_lik_traj + log_jac
+    
+    # Return negative log posterior
+    return -total_log_prob

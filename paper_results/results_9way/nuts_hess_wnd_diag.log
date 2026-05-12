@@ -1,0 +1,499 @@
+2026-05-08 19:38:00,395 - jax._src.xla_bridge - INFO - Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: dlopen(libtpu.so, 0x0001): tried: 'libtpu.so' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibtpu.so' (no such file), '/usr/lib/libtpu.so' (no such file, not in dyld cache), 'libtpu.so' (no such file)
+[bench_nuts] n_devices=14  shards=14  par_per_shard=10
+
+=== arK_arK ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.7041  acc=0.794  inv_mass_shape=(7,)
+  [burnin] t_burnin=0.3s  (2000 NUTS iters)
+  [sample] t_sample=1.1s  (8000 NUTS iters, ~6.1 grads/iter, mean_acc=0.894)
+  t_map=0.27  t_hess=0.10  t_adapt=0.34  t_burnin=0.29  t_sample=1.15
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(7,)  max_doublings=10  div_thr=1000
+  step=0.7041  grads/iter=6.15  ess(avg/worst)=12,008/10,992
+  g/ess_avg = 4.10 ± 0.2202     g/ess_worst = 4.92 ± 0.4243
+  ess_avg/sec (total) = 1,496,503 ± 78,215     ess_worst/sec (total) = 1,230,316 ± 106,639
+  R-hat(min/max)=1.0000/1.0000
+
+=== arma_arma11 ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.8144  acc=0.794  inv_mass_shape=(4,)
+  [burnin] t_burnin=1.7s  (2000 NUTS iters)
+  [sample] t_sample=6.8s  (8000 NUTS iters, ~4.8 grads/iter, mean_acc=0.891)
+  t_map=0.30  t_hess=0.09  t_adapt=0.35  t_burnin=1.74  t_sample=6.80
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(4,)  max_doublings=10  div_thr=1000
+  step=0.8144  grads/iter=4.76  ess(avg/worst)=9301.5/8428.5
+  g/ess_avg = 4.10 ± 0.2412     g/ess_worst = 4.73 ± 0.4163
+  ess_avg/sec (total) = 195,008 ± 12,160     ess_worst/sec (total) = 167,022 ± 14,561
+  R-hat(min/max)=1.0000/1.0000
+
+=== bball_drive_event_0_hmm_drive_0 ===
+  [warmup] mode=window_diag  t_adapt=0.7s  step_size=0.6924  acc=0.793  inv_mass_shape=(6,)
+  [burnin] t_burnin=4.5s  (2000 NUTS iters)
+  [sample] t_sample=18.2s  (8000 NUTS iters, ~5.9 grads/iter, mean_acc=0.884)
+  t_map=0.61  t_hess=0.10  t_adapt=0.73  t_burnin=4.51  t_sample=18.24
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(6,)  max_doublings=10  div_thr=1000
+  step=0.6924  grads/iter=5.89  ess(avg/worst)=9993.2/7032.0
+  g/ess_avg = 4.83 ± 0.2532     g/ess_worst = 6.74 ± 0.7202
+  ess_avg/sec (total) = 78,501 ± 4175.1     ess_worst/sec (total) = 54,335 ± 5807.7
+  R-hat(min/max)=1.0000/1.0000
+
+=== bball_drive_event_1_hmm_drive_1 ===
+  [warmup] mode=window_diag  t_adapt=0.7s  step_size=0.7954  acc=0.794  inv_mass_shape=(6,)
+  [burnin] t_burnin=4.8s  (2000 NUTS iters)
+  [sample] t_sample=19.1s  (8000 NUTS iters, ~5.2 grads/iter, mean_acc=0.848)
+  t_map=0.65  t_hess=0.00  t_adapt=0.73  t_burnin=4.84  t_sample=19.07
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(6,)  max_doublings=10  div_thr=1000
+  step=0.7954  grads/iter=5.16  ess(avg/worst)=10,149/7669.7
+  g/ess_avg = 4.14 ± 0.1836     g/ess_worst = 5.42 ± 0.4851
+  ess_avg/sec (total) = 75,739 ± 3535.1     ess_worst/sec (total) = 56,386 ± 5041.0
+  R-hat(min/max)=1.0000/1.0000
+
+=== diamonds_diamonds ===
+  [warmup] mode=window_diag  t_adapt=0.8s  step_size=0.6258  acc=0.794  inv_mass_shape=(26,)
+  [burnin] t_burnin=5.0s  (2000 NUTS iters)
+  [sample] t_sample=23.9s  (8000 NUTS iters, ~7.0 grads/iter, mean_acc=0.852)
+  t_map=0.51  t_hess=0.13  t_adapt=0.78  t_burnin=5.00  t_sample=23.95
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(26,)  max_doublings=10  div_thr=1000
+  step=0.6258  grads/iter=6.99  ess(avg/worst)=21,414/17,781
+  g/ess_avg = 2.63 ± 0.0734     g/ess_worst = 3.50 ± 0.2341
+  ess_avg/sec (total) = 127,923 ± 3578.7     ess_worst/sec (total) = 93,892 ± 6052.0
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_earn_height ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8642  acc=0.793  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.6s  (2000 NUTS iters)
+  [sample] t_sample=2.4s  (8000 NUTS iters, ~4.7 grads/iter, mean_acc=0.897)
+  t_map=0.23  t_hess=0.10  t_adapt=0.33  t_burnin=0.62  t_sample=2.42
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.8642  grads/iter=4.68  ess(avg/worst)=11,090/8402.6
+  g/ess_avg = 3.46 ± 0.3135     g/ess_worst = 4.44 ± 0.6550
+  ess_avg/sec (total) = 659,699 ± 63,347     ess_worst/sec (total) = 499,696 ± 71,604
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_log10earn_height ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.7929  acc=0.794  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.4s  (2000 NUTS iters)
+  [sample] t_sample=1.4s  (8000 NUTS iters, ~4.5 grads/iter, mean_acc=0.910)
+  t_map=0.21  t_hess=0.00  t_adapt=0.32  t_burnin=0.36  t_sample=1.41
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.7929  grads/iter=4.48  ess(avg/worst)=8299.7/8055.7
+  g/ess_avg = 4.29 ± 0.3379     g/ess_worst = 4.64 ± 0.3886
+  ess_avg/sec (total) = 841,798 ± 68,176     ess_worst/sec (total) = 774,487 ± 64,987
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_height ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8402  acc=0.794  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.5s  (2000 NUTS iters)
+  [sample] t_sample=1.5s  (8000 NUTS iters, ~4.2 grads/iter, mean_acc=0.900)
+  t_map=0.20  t_hess=0.00  t_adapt=0.31  t_burnin=0.45  t_sample=1.51
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.8402  grads/iter=4.18  ess(avg/worst)=9714.9/8355.6
+  g/ess_avg = 3.44 ± 0.3247     g/ess_worst = 3.98 ± 0.5202
+  ess_avg/sec (total) = 926,332 ± 92,657     ess_worst/sec (total) = 790,334 ± 99,572
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_height_male ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8763  acc=0.794  inv_mass_shape=(4,)
+  [burnin] t_burnin=0.8s  (2000 NUTS iters)
+  [sample] t_sample=3.1s  (8000 NUTS iters, ~4.7 grads/iter, mean_acc=0.877)
+  t_map=0.22  t_hess=0.00  t_adapt=0.35  t_burnin=0.79  t_sample=3.14
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(4,)  max_doublings=10  div_thr=1000
+  step=0.8763  grads/iter=4.72  ess(avg/worst)=9314.4/8533.3
+  g/ess_avg = 4.01 ± 0.3264     g/ess_worst = 4.52 ± 0.4662
+  ess_avg/sec (total) = 426,923 ± 35,713     ess_worst/sec (total) = 376,365 ± 37,484
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_interaction ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.7565  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.6s  (2000 NUTS iters)
+  [sample] t_sample=2.6s  (8000 NUTS iters, ~5.4 grads/iter, mean_acc=0.897)
+  t_map=0.25  t_hess=0.10  t_adapt=0.39  t_burnin=0.64  t_sample=2.55
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7565  grads/iter=5.37  ess(avg/worst)=10,254/9907.3
+  g/ess_avg = 4.16 ± 0.3374     g/ess_worst = 4.59 ± 0.3724
+  ess_avg/sec (total) = 575,014 ± 48,018     ess_worst/sec (total) = 517,620 ± 42,446
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_interaction_z ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.7142  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.6s  (2000 NUTS iters)
+  [sample] t_sample=2.5s  (8000 NUTS iters, ~5.7 grads/iter, mean_acc=0.910)
+  t_map=0.27  t_hess=0.00  t_adapt=0.37  t_burnin=0.63  t_sample=2.46
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7142  grads/iter=5.72  ess(avg/worst)=12,309/10,574
+  g/ess_avg = 3.76 ± 0.2408     g/ess_worst = 4.50 ± 0.4358
+  ess_avg/sec (total) = 712,355 ± 48,103     ess_worst/sec (total) = 583,240 ± 54,640
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_logheight_male ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8796  acc=0.794  inv_mass_shape=(4,)
+  [burnin] t_burnin=0.8s  (2000 NUTS iters)
+  [sample] t_sample=3.2s  (8000 NUTS iters, ~4.7 grads/iter, mean_acc=0.877)
+  t_map=0.21  t_hess=0.00  t_adapt=0.34  t_burnin=0.82  t_sample=3.20
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(4,)  max_doublings=10  div_thr=1000
+  step=0.8796  grads/iter=4.75  ess(avg/worst)=9798.2/8815.5
+  g/ess_avg = 3.84 ± 0.3508     g/ess_worst = 4.43 ± 0.4639
+  ess_avg/sec (total) = 442,653 ± 41,523     ess_worst/sec (total) = 379,351 ± 39,075
+  R-hat(min/max)=1.0000/1.0000
+
+=== eight_schools_eight_schools_noncentered ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.2362  acc=0.793  inv_mass_shape=(10,)
+  [burnin] t_burnin=0.4s  (2000 NUTS iters)
+  [sample] t_sample=1.4s  (8000 NUTS iters, ~14.8 grads/iter, mean_acc=0.846)
+  t_map=0.21  t_hess=0.12  t_adapt=0.37  t_burnin=0.41  t_sample=1.42
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.2362  grads/iter=14.83  ess(avg/worst)=8303.3/4233.2
+  g/ess_avg = 15.13 ± 0.6299     g/ess_worst = 27.83 ± 3.24
+  ess_avg/sec (total) = 837,534 ± 34,665     ess_worst/sec (total) = 427,104 ± 50,929
+  R-hat(min/max)=1.0000/1.0001
+
+=== garch_garch11 ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.4288  acc=0.794  inv_mass_shape=(4,)
+  [burnin] t_burnin=3.1s  (2000 NUTS iters)
+  [sample] t_sample=12.3s  (8000 NUTS iters, ~6.8 grads/iter, mean_acc=0.890)
+  t_map=0.30  t_hess=0.00  t_adapt=0.44  t_burnin=3.08  t_sample=12.33
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(4,)  max_doublings=10  div_thr=1000
+  step=0.4288  grads/iter=6.80  ess(avg/worst)=5738.6/4848.3
+  g/ess_avg = 9.56 ± 0.8182     g/ess_worst = 11.42 ± 1.03
+  ess_avg/sec (total) = 66,644 ± 6485.6     ess_worst/sec (total) = 54,492 ± 4826.0
+  R-hat(min/max)=1.0000/1.0000
+
+=== gp_pois_regr_gp_pois_regr ===
+  [warmup] mode=window_diag  t_adapt=1.0s  step_size=0.0229  acc=0.792  inv_mass_shape=(13,)
+  [burnin] t_burnin=13.7s  (2000 NUTS iters)
+  [sample] t_sample=55.1s  (8000 NUTS iters, ~146.0 grads/iter, mean_acc=0.919)
+  t_map=0.38  t_hess=0.13  t_adapt=1.01  t_burnin=13.75  t_sample=55.12
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(13,)  max_doublings=10  div_thr=1000
+  step=0.0229  grads/iter=145.99  ess(avg/worst)=3277.8/850.4
+  g/ess_avg = 516.0 ± 37.32     g/ess_worst = 1381.4 ± 151.2
+  ess_avg/sec (total) = 8514.0 ± 480.5     ess_worst/sec (total) = 2173.2 ± 236.9
+  R-hat(min/max)=1.0000/1.0005
+
+=== gp_pois_regr_gp_regr ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.7711  acc=0.794  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.4s  (2000 NUTS iters)
+  [sample] t_sample=1.6s  (8000 NUTS iters, ~4.7 grads/iter, mean_acc=0.915)
+  t_map=0.35  t_hess=0.00  t_adapt=0.38  t_burnin=0.41  t_sample=1.60
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.7711  grads/iter=4.72  ess(avg/worst)=7780.6/6579.8
+  g/ess_avg = 4.89 ± 0.3274     g/ess_worst = 5.74 ± 0.5582
+  ess_avg/sec (total) = 692,832 ± 51,399     ess_worst/sec (total) = 578,988 ± 55,103
+  R-hat(min/max)=1.0000/1.0000
+
+=== hmm_example_hmm_example ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.7115  acc=0.794  inv_mass_shape=(4,)
+  [burnin] t_burnin=1.3s  (2000 NUTS iters)
+  [sample] t_sample=5.0s  (8000 NUTS iters, ~5.4 grads/iter, mean_acc=0.912)
+  t_map=0.39  t_hess=0.00  t_adapt=0.47  t_burnin=1.26  t_sample=4.96
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(4,)  max_doublings=10  div_thr=1000
+  step=0.7115  grads/iter=5.43  ess(avg/worst)=9507.1/9016.6
+  g/ess_avg = 4.55 ± 0.2685     g/ess_worst = 5.15 ± 0.4314
+  ess_avg/sec (total) = 274,528 ± 16,534     ess_worst/sec (total) = 239,887 ± 19,649
+  R-hat(min/max)=1.0000/1.0000
+
+=== hudson_lynx_hare_lotka_volterra ===
+  [warmup] mode=window_diag  t_adapt=1.9s  step_size=0.6030  acc=0.793  inv_mass_shape=(8,)
+  [burnin] t_burnin=6.7s  (2000 NUTS iters)
+  [sample] t_sample=26.7s  (8000 NUTS iters, ~6.6 grads/iter, mean_acc=0.896)
+  t_map=11.10  t_hess=0.10  t_adapt=1.88  t_burnin=6.66  t_sample=26.75
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(8,)  max_doublings=10  div_thr=1000
+  step=0.6030  grads/iter=6.62  ess(avg/worst)=10,501/9543.1
+  g/ess_avg = 5.03 ± 0.2963     g/ess_worst = 6.03 ± 0.6160
+  ess_avg/sec (total) = 56,118 ± 3295.8     ess_worst/sec (total) = 46,408 ± 4502.0
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_interaction ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.7494  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.3s  (2000 NUTS iters)
+  [sample] t_sample=1.4s  (8000 NUTS iters, ~5.6 grads/iter, mean_acc=0.904)
+  t_map=0.23  t_hess=0.00  t_adapt=0.39  t_burnin=0.34  t_sample=1.36
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7494  grads/iter=5.57  ess(avg/worst)=8998.6/8652.3
+  g/ess_avg = 4.92 ± 0.4089     g/ess_worst = 5.42 ± 0.4793
+  ess_avg/sec (total) = 944,324 ± 78,730     ess_worst/sec (total) = 852,732 ± 74,406
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momhs ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8544  acc=0.794  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.4s  (2000 NUTS iters)
+  [sample] t_sample=1.4s  (8000 NUTS iters, ~4.6 grads/iter, mean_acc=0.896)
+  t_map=0.19  t_hess=0.00  t_adapt=0.32  t_burnin=0.36  t_sample=1.41
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.8544  grads/iter=4.58  ess(avg/worst)=10,430/10,154
+  g/ess_avg = 3.46 ± 0.2730     g/ess_worst = 3.77 ± 0.3384
+  ess_avg/sec (total) = 1,064,332 ± 87,246     ess_worst/sec (total) = 973,050 ± 86,638
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momhsiq ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8671  acc=0.794  inv_mass_shape=(4,)
+  [burnin] t_burnin=0.5s  (2000 NUTS iters)
+  [sample] t_sample=1.9s  (8000 NUTS iters, ~4.8 grads/iter, mean_acc=0.877)
+  t_map=0.20  t_hess=0.00  t_adapt=0.33  t_burnin=0.48  t_sample=1.91
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(4,)  max_doublings=10  div_thr=1000
+  step=0.8671  grads/iter=4.84  ess(avg/worst)=10,432/8136.3
+  g/ess_avg = 3.78 ± 0.3264     g/ess_worst = 4.77 ± 0.6141
+  ess_avg/sec (total) = 788,444 ± 64,491     ess_worst/sec (total) = 605,249 ± 77,321
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momiq ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.9125  acc=0.794  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.9s  (8000 NUTS iters, ~3.4 grads/iter, mean_acc=0.873)
+  t_map=0.19  t_hess=0.00  t_adapt=0.31  t_burnin=0.21  t_sample=0.88
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.9125  grads/iter=3.41  ess(avg/worst)=12,316/11,469
+  g/ess_avg = 2.20 ± 0.1753     g/ess_worst = 2.37 ± 0.2260
+  ess_avg/sec (total) = 2,010,149 ± 153,126     ess_worst/sec (total) = 1,857,569 ± 175,782
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_c ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.7585  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.3s  (2000 NUTS iters)
+  [sample] t_sample=1.3s  (8000 NUTS iters, ~5.3 grads/iter, mean_acc=0.892)
+  t_map=0.23  t_hess=0.00  t_adapt=0.33  t_burnin=0.34  t_sample=1.30
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7585  grads/iter=5.27  ess(avg/worst)=10,718/9375.3
+  g/ess_avg = 3.94 ± 0.2315     g/ess_worst = 4.71 ± 0.4006
+  ess_avg/sec (total) = 1,181,698 ± 74,063     ess_worst/sec (total) = 972,780 ± 83,098
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_c2 ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.7615  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.3s  (2000 NUTS iters)
+  [sample] t_sample=1.3s  (8000 NUTS iters, ~5.3 grads/iter, mean_acc=0.893)
+  t_map=0.21  t_hess=0.00  t_adapt=0.34  t_burnin=0.34  t_sample=1.31
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7615  grads/iter=5.28  ess(avg/worst)=10,229/9207.4
+  g/ess_avg = 4.10 ± 0.2946     g/ess_worst = 4.80 ± 0.4529
+  ess_avg/sec (total) = 1,119,308 ± 80,012     ess_worst/sec (total) = 945,796 ± 87,688
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_z ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.7206  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.3s  (2000 NUTS iters)
+  [sample] t_sample=1.3s  (8000 NUTS iters, ~5.7 grads/iter, mean_acc=0.908)
+  t_map=0.25  t_hess=0.00  t_adapt=0.33  t_burnin=0.35  t_sample=1.31
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7206  grads/iter=5.67  ess(avg/worst)=9739.7/7789.2
+  g/ess_avg = 4.74 ± 0.2567     g/ess_worst = 5.91 ± 0.5234
+  ess_avg/sec (total) = 1,064,345 ± 55,003     ess_worst/sec (total) = 829,038 ± 73,999
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_mom_work ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.7834  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.3s  (2000 NUTS iters)
+  [sample] t_sample=1.4s  (8000 NUTS iters, ~5.1 grads/iter, mean_acc=0.888)
+  t_map=0.24  t_hess=0.00  t_adapt=0.34  t_burnin=0.34  t_sample=1.37
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7834  grads/iter=5.15  ess(avg/worst)=11,971/10,403
+  g/ess_avg = 3.45 ± 0.2312     g/ess_worst = 4.10 ± 0.3618
+  ess_avg/sec (total) = 1,256,878 ± 85,063     ess_worst/sec (total) = 1,037,745 ± 91,893
+  R-hat(min/max)=1.0000/1.0000
+
+=== kilpisjarvi_mod_kilpisjarvi ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8800  acc=0.794  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.8s  (8000 NUTS iters, ~4.1 grads/iter, mean_acc=0.881)
+  t_map=0.20  t_hess=0.00  t_adapt=0.30  t_burnin=0.19  t_sample=0.76
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.8800  grads/iter=4.13  ess(avg/worst)=8677.9/8660.7
+  g/ess_avg = 3.78 ± 0.3143     g/ess_worst = 4.06 ± 0.4031
+  ess_avg/sec (total) = 1,641,109 ± 137,366     ess_worst/sec (total) = 1,521,040 ± 150,707
+  R-hat(min/max)=1.0000/1.0000
+
+=== low_dim_gauss_mix_low_dim_gauss_mix ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.7169  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=2.4s  (2000 NUTS iters)
+  [sample] t_sample=9.6s  (8000 NUTS iters, ~5.7 grads/iter, mean_acc=0.908)
+  t_map=0.42  t_hess=0.00  t_adapt=0.51  t_burnin=2.43  t_sample=9.65
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.7169  grads/iter=5.68  ess(avg/worst)=10,788/9662.0
+  g/ess_avg = 4.26 ± 0.2124     g/ess_worst = 5.11 ± 0.4139
+  ess_avg/sec (total) = 159,775 ± 8342.2     ess_worst/sec (total) = 129,882 ± 10,572
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite-mesquite ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.7114  acc=0.794  inv_mass_shape=(8,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.9s  (8000 NUTS iters, ~6.1 grads/iter, mean_acc=0.868)
+  t_map=0.22  t_hess=0.00  t_adapt=0.34  t_burnin=0.23  t_sample=0.86
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(8,)  max_doublings=10  div_thr=1000
+  step=0.7114  grads/iter=6.11  ess(avg/worst)=10,433/7334.2
+  g/ess_avg = 4.78 ± 0.2462     g/ess_worst = 6.68 ± 0.7221
+  ess_avg/sec (total) = 1,735,592 ± 93,408     ess_worst/sec (total) = 1,209,556 ± 130,242
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.5667  acc=0.793  inv_mass_shape=(8,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.8s  (8000 NUTS iters, ~6.8 grads/iter, mean_acc=0.919)
+  t_map=0.24  t_hess=0.00  t_adapt=0.35  t_burnin=0.23  t_sample=0.84
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(8,)  max_doublings=10  div_thr=1000
+  step=0.5667  grads/iter=6.76  ess(avg/worst)=13,029/10,721
+  g/ess_avg = 4.23 ± 0.2300     g/ess_worst = 5.36 ± 0.4523
+  ess_avg/sec (total) = 2,196,880 ± 130,755     ess_worst/sec (total) = 1,688,670 ± 141,206
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logva ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.6453  acc=0.794  inv_mass_shape=(5,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.7s  (8000 NUTS iters, ~6.0 grads/iter, mean_acc=0.917)
+  t_map=0.21  t_hess=0.00  t_adapt=0.32  t_burnin=0.19  t_sample=0.74
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(5,)  max_doublings=10  div_thr=1000
+  step=0.6453  grads/iter=6.04  ess(avg/worst)=9324.3/8109.4
+  g/ess_avg = 5.20 ± 0.3337     g/ess_worst = 6.22 ± 0.5968
+  ess_avg/sec (total) = 1,807,916 ± 122,494     ess_worst/sec (total) = 1,487,598 ± 138,315
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logvas ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.5695  acc=0.794  inv_mass_shape=(8,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.8s  (8000 NUTS iters, ~6.8 grads/iter, mean_acc=0.920)
+  t_map=0.23  t_hess=0.00  t_adapt=0.34  t_burnin=0.22  t_sample=0.84
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(8,)  max_doublings=10  div_thr=1000
+  step=0.5695  grads/iter=6.76  ess(avg/worst)=13,329/10,534
+  g/ess_avg = 4.09 ± 0.2104     g/ess_worst = 5.30 ± 0.5302
+  ess_avg/sec (total) = 2,265,647 ± 124,965     ess_worst/sec (total) = 1,720,209 ± 164,715
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logvash ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.6751  acc=0.794  inv_mass_shape=(7,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.8s  (8000 NUTS iters, ~6.2 grads/iter, mean_acc=0.889)
+  t_map=0.21  t_hess=0.00  t_adapt=0.34  t_burnin=0.23  t_sample=0.83
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(7,)  max_doublings=10  div_thr=1000
+  step=0.6751  grads/iter=6.18  ess(avg/worst)=11,744/6357.6
+  g/ess_avg = 4.43 ± 0.2801     g/ess_worst = 7.62 ± 0.8439
+  ess_avg/sec (total) = 2,027,706 ± 150,024     ess_worst/sec (total) = 1,109,769 ± 126,218
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite_logmesquite_logvolume ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.8187  acc=0.794  inv_mass_shape=(3,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.7s  (8000 NUTS iters, ~4.5 grads/iter, mean_acc=0.893)
+  t_map=0.18  t_hess=0.00  t_adapt=0.31  t_burnin=0.21  t_sample=0.75
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(3,)  max_doublings=10  div_thr=1000
+  step=0.8187  grads/iter=4.52  ess(avg/worst)=7458.4/7329.4
+  g/ess_avg = 4.80 ± 0.3549     g/ess_worst = 5.24 ± 0.4557
+  ess_avg/sec (total) = 1,431,020 ± 108,091     ess_worst/sec (total) = 1,302,564 ± 114,792
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1972_nes ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.7500  acc=0.794  inv_mass_shape=(10,)
+  [burnin] t_burnin=4.9s  (2000 NUTS iters)
+  [sample] t_sample=20.4s  (8000 NUTS iters, ~6.1 grads/iter, mean_acc=0.858)
+  t_map=0.30  t_hess=0.00  t_adapt=0.48  t_burnin=4.95  t_sample=20.36
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.7500  grads/iter=6.13  ess(avg/worst)=13,828/11,262
+  g/ess_avg = 3.57 ± 0.1626     g/ess_worst = 4.54 ± 0.4233
+  ess_avg/sec (total) = 96,994 ± 4339.5     ess_worst/sec (total) = 74,953 ± 6778.4
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1976_nes ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.6645  acc=0.794  inv_mass_shape=(10,)
+  [burnin] t_burnin=4.4s  (2000 NUTS iters)
+  [sample] t_sample=17.8s  (8000 NUTS iters, ~6.7 grads/iter, mean_acc=0.895)
+  t_map=0.30  t_hess=0.00  t_adapt=0.47  t_burnin=4.40  t_sample=17.82
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.6645  grads/iter=6.68  ess(avg/worst)=16,198/14,097
+  g/ess_avg = 3.28 ± 0.1478     g/ess_worst = 4.09 ± 0.2952
+  ess_avg/sec (total) = 130,941 ± 6026.3     ess_worst/sec (total) = 103,162 ± 7348.2
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1980_nes ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.7056  acc=0.793  inv_mass_shape=(10,)
+  [burnin] t_burnin=2.5s  (2000 NUTS iters)
+  [sample] t_sample=9.9s  (8000 NUTS iters, ~6.4 grads/iter, mean_acc=0.876)
+  t_map=0.39  t_hess=0.00  t_adapt=0.43  t_burnin=2.46  t_sample=9.87
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.7056  grads/iter=6.44  ess(avg/worst)=14,942/13,448
+  g/ess_avg = 3.43 ± 0.1442     g/ess_worst = 4.18 ± 0.3140
+  ess_avg/sec (total) = 217,448 ± 9213.9     ess_worst/sec (total) = 175,746 ± 13,125
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1984_nes ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.6433  acc=0.794  inv_mass_shape=(10,)
+  [burnin] t_burnin=4.4s  (2000 NUTS iters)
+  [sample] t_sample=17.6s  (8000 NUTS iters, ~6.7 grads/iter, mean_acc=0.899)
+  t_map=0.30  t_hess=0.00  t_adapt=0.46  t_burnin=4.38  t_sample=17.64
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.6433  grads/iter=6.72  ess(avg/worst)=17,258/14,010
+  g/ess_avg = 3.10 ± 0.1423     g/ess_worst = 4.02 ± 0.3781
+  ess_avg/sec (total) = 141,262 ± 6567.0     ess_worst/sec (total) = 107,093 ± 9659.2
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1988_nes ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.7227  acc=0.793  inv_mass_shape=(10,)
+  [burnin] t_burnin=4.0s  (2000 NUTS iters)
+  [sample] t_sample=16.4s  (8000 NUTS iters, ~6.3 grads/iter, mean_acc=0.867)
+  t_map=0.30  t_hess=0.00  t_adapt=0.46  t_burnin=3.98  t_sample=16.38
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.7227  grads/iter=6.29  ess(avg/worst)=15,122/11,734
+  g/ess_avg = 3.35 ± 0.1432     g/ess_worst = 4.36 ± 0.3192
+  ess_avg/sec (total) = 132,091 ± 6001.6     ess_worst/sec (total) = 99,193 ± 7232.1
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1992_nes ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.6620  acc=0.794  inv_mass_shape=(10,)
+  [burnin] t_burnin=5.3s  (2000 NUTS iters)
+  [sample] t_sample=20.5s  (8000 NUTS iters, ~6.7 grads/iter, mean_acc=0.894)
+  t_map=0.30  t_hess=0.00  t_adapt=0.49  t_burnin=5.26  t_sample=20.47
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.6620  grads/iter=6.67  ess(avg/worst)=17,511/15,048
+  g/ess_avg = 3.04 ± 0.1303     g/ess_worst = 3.86 ± 0.3250
+  ess_avg/sec (total) = 122,583 ± 5448.3     ess_worst/sec (total) = 95,073 ± 7916.5
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1996_nes ===
+  [warmup] mode=window_diag  t_adapt=0.5s  step_size=0.6835  acc=0.794  inv_mass_shape=(10,)
+  [burnin] t_burnin=3.7s  (2000 NUTS iters)
+  [sample] t_sample=15.0s  (8000 NUTS iters, ~6.5 grads/iter, mean_acc=0.884)
+  t_map=0.30  t_hess=0.00  t_adapt=0.46  t_burnin=3.74  t_sample=14.97
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.6835  grads/iter=6.54  ess(avg/worst)=15,547/14,400
+  g/ess_avg = 3.33 ± 0.1607     g/ess_worst = 4.06 ± 0.3002
+  ess_avg/sec (total) = 150,044 ± 7295.2     ess_worst/sec (total) = 121,131 ± 8726.0
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes2000_nes ===
+  [warmup] mode=window_diag  t_adapt=0.4s  step_size=0.6545  acc=0.793  inv_mass_shape=(10,)
+  [burnin] t_burnin=0.9s  (2000 NUTS iters)
+  [sample] t_sample=3.5s  (8000 NUTS iters, ~6.7 grads/iter, mean_acc=0.894)
+  t_map=0.29  t_hess=0.00  t_adapt=0.39  t_burnin=0.91  t_sample=3.48
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(10,)  max_doublings=10  div_thr=1000
+  step=0.6545  grads/iter=6.68  ess(avg/worst)=16,311/14,142
+  g/ess_avg = 3.28 ± 0.1580     g/ess_worst = 4.15 ± 0.3352
+  ess_avg/sec (total) = 673,778 ± 34,119     ess_worst/sec (total) = 521,161 ± 41,722
+  R-hat(min/max)=1.0000/1.0000
+
+=== one_comp_mm_elim_abs_one_comp_mm_elim_abs ===
+  [warmup] mode=window_diag  t_adapt=4.0s  step_size=0.4703  acc=0.793  inv_mass_shape=(4,)
+  [burnin] t_burnin=24.1s  (2000 NUTS iters)
+  [sample] t_sample=95.0s  (8000 NUTS iters, ~6.5 grads/iter, mean_acc=0.877)
+  t_map=1.49  t_hess=0.00  t_adapt=4.03  t_burnin=24.12  t_sample=94.96
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(4,)  max_doublings=10  div_thr=1000
+  step=0.4703  grads/iter=6.49  ess(avg/worst)=1726.5/52.79
+  g/ess_avg = 468.5 ± 128.0     g/ess_worst = 942.5 ± 253.3
+  ess_avg/sec (total) = 2608.5 ± 264.7     ess_worst/sec (total) = 90.06 ± 35.63
+  R-hat(min/max)=1.0001/1.0096
+
+=== sblrc_blr ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.6626  acc=0.794  inv_mass_shape=(6,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.9s  (8000 NUTS iters, ~6.2 grads/iter, mean_acc=0.910)
+  t_map=0.19  t_hess=0.00  t_adapt=0.32  t_burnin=0.22  t_sample=0.94
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(6,)  max_doublings=10  div_thr=1000
+  step=0.6626  grads/iter=6.18  ess(avg/worst)=12,058/9597.6
+  g/ess_avg = 4.10 ± 0.2949     g/ess_worst = 5.11 ± 0.5505
+  ess_avg/sec (total) = 1,839,577 ± 140,418     ess_worst/sec (total) = 1,460,539 ± 153,566
+  R-hat(min/max)=1.0000/1.0000
+
+=== sblri_blr ===
+  [warmup] mode=window_diag  t_adapt=0.3s  step_size=0.6868  acc=0.794  inv_mass_shape=(6,)
+  [burnin] t_burnin=0.2s  (2000 NUTS iters)
+  [sample] t_sample=0.9s  (8000 NUTS iters, ~6.0 grads/iter, mean_acc=0.903)
+  t_map=0.19  t_hess=0.00  t_adapt=0.32  t_burnin=0.23  t_sample=0.87
+  variant: precond=hess  warmup=window_diag  inv_mass_shape=(6,)  max_doublings=10  div_thr=1000
+  step=0.6868  grads/iter=6.04  ess(avg/worst)=11,392/9890.5
+  g/ess_avg = 4.25 ± 0.2412     g/ess_worst = 5.13 ± 0.4327
+  ess_avg/sec (total) = 1,870,410 ± 107,904     ess_worst/sec (total) = 1,524,739 ± 128,779
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 45/45 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_9way/bench_nuts_hess_wnd_diag.npz

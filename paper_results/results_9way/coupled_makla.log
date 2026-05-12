@@ -1,0 +1,494 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_coupled_makla] jax 0.10.0, devices=14, INDEPENDENT_SHARDS=True, n_shards=14, EPS=1e-06, K_cov=10000.0
+[bench_coupled_makla] running 45 models -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_9way/bench_coupled_makla.npz
+
+=== arK_arK ===
+    h=2.4000  acc=0.531  target=0.850  (too big)
+    h=1.9200  acc=0.838  target=0.880  (too big)
+    h=1.5360  acc=0.956  target=0.904  (ACCEPT)
+  d=7  N=784 (14 shards × 56/shard, 28/system/shard)  t_map=0.27  t_hess=0.08  t_adapt=1.20  t_burnin=0.16  t_sample=0.63
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.957  ess(avg/worst)=16,786/10,958
+  g/ess_avg = 1.28 ± 0.0364     g/ess_worst = 1.93 ± 0.1422
+  ess_avg/sec (total) = 10,624,729 ± 313,008     ess_worst/sec (total) = 6,804,750 ± 500,922
+  R-hat(min/max)=1.0000/1.0000
+
+=== arma_arma11 ===
+    h=2.4000  acc=0.631  target=0.850  (too big)
+    h=1.9200  acc=0.867  target=0.880  (too big)
+    h=1.5360  acc=0.963  target=0.904  (ACCEPT)
+  d=4  N=448 (14 shards × 32/shard, 16/system/shard)  t_map=0.31  t_hess=0.09  t_adapt=1.43  t_burnin=0.67  t_sample=2.52
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.964  ess(avg/worst)=14,101/13,419
+  g/ess_avg = 1.47 ± 0.0722     g/ess_worst = 1.65 ± 0.1270
+  ess_avg/sec (total) = 1,277,279 ± 62,024     ess_worst/sec (total) = 1,132,043 ± 84,969
+  R-hat(min/max)=1.0000/1.0000
+
+=== bball_drive_event_0_hmm_drive_0 ===
+    h=2.4000  acc=0.405  target=0.850  (too big)
+    h=1.9200  acc=0.708  target=0.880  (too big)
+    h=1.5360  acc=0.886  target=0.904  (too big)
+    h=1.2288  acc=0.961  target=0.923  (ACCEPT)
+  d=6  N=672 (14 shards × 48/shard, 24/system/shard)  t_map=0.60  t_hess=0.09  t_adapt=4.31  t_burnin=3.26  t_sample=13.08
+  h=1.2288  n_burn/n_samp=1628/6511  acc=0.961  ess(avg/worst)=15,219/6823.3
+  g/ess_avg = 1.86 ± 0.0652     g/ess_worst = 3.80 ± 0.2992
+  ess_avg/sec (total) = 395,065 ± 13,988     ess_worst/sec (total) = 177,241 ± 14,043
+  R-hat(min/max)=1.0000/1.0000
+
+=== bball_drive_event_1_hmm_drive_1 ===
+    h=2.4000  acc=0.464  target=0.850  (too big)
+    h=1.9200  acc=0.762  target=0.880  (too big)
+    h=1.5360  acc=0.918  target=0.904  (ACCEPT)
+  d=6  N=672 (14 shards × 48/shard, 24/system/shard)  t_map=0.64  t_hess=0.00  t_adapt=3.34  t_burnin=2.81  t_sample=11.33
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.920  ess(avg/worst)=12,616/11,872
+  g/ess_avg = 1.65 ± 0.0579     g/ess_worst = 1.83 ± 0.1077
+  ess_avg/sec (total) = 378,513 ± 12,755     ess_worst/sec (total) = 338,755 ± 19,704
+  R-hat(min/max)=1.0000/1.0000
+
+=== diamonds_diamonds ===
+    h=2.4000  acc=0.291  target=0.850  (too big)
+    h=1.9200  acc=0.751  target=0.880  (too big)
+    h=1.5360  acc=0.947  target=0.904  (ACCEPT)
+  d=26  N=2912 (14 shards × 208/shard, 104/system/shard)  t_map=0.49  t_hess=0.11  t_adapt=14.95  t_burnin=18.93  t_sample=76.45
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.947  ess(avg/worst)=16,777/15,348
+  g/ess_avg = 1.25 ± 0.0120     g/ess_worst = 1.40 ± 0.0326
+  ess_avg/sec (total) = 320,072 ± 3107.1     ess_worst/sec (total) = 284,105 ± 6613.2
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_earn_height ===
+    h=2.4000  acc=0.754  target=0.850  (too big)
+    h=1.9200  acc=0.935  target=0.880  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.24  t_hess=0.09  t_adapt=0.70  t_burnin=0.09  t_sample=0.38
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.933  ess(avg/worst)=12,676/11,761
+  g/ess_avg = 1.32 ± 0.0990     g/ess_worst = 1.44 ± 0.1140
+  ess_avg/sec (total) = 5,664,684 ± 449,164     ess_worst/sec (total) = 5,161,956 ± 411,775
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_log10earn_height ===
+    h=2.4000  acc=0.751  target=0.850  (too big)
+    h=1.9200  acc=0.931  target=0.880  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.22  t_hess=0.00  t_adapt=0.66  t_burnin=0.10  t_sample=0.36
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.932  ess(avg/worst)=10,830/10,110
+  g/ess_avg = 1.53 ± 0.1180     g/ess_worst = 1.66 ± 0.1524
+  ess_avg/sec (total) = 5,224,206 ± 409,152     ess_worst/sec (total) = 4,772,968 ± 441,493
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_height ===
+    h=2.4000  acc=0.751  target=0.850  (too big)
+    h=1.9200  acc=0.929  target=0.880  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.20  t_hess=0.00  t_adapt=0.66  t_burnin=0.09  t_sample=0.36
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.933  ess(avg/worst)=11,900/10,931
+  g/ess_avg = 1.41 ± 0.0963     g/ess_worst = 1.52 ± 0.1464
+  ess_avg/sec (total) = 5,690,950 ± 351,952     ess_worst/sec (total) = 5,195,795 ± 488,327
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_height_male ===
+    h=2.4000  acc=0.676  target=0.850  (too big)
+    h=1.9200  acc=0.917  target=0.880  (ACCEPT)
+  d=4  N=448 (14 shards × 32/shard, 16/system/shard)  t_map=0.22  t_hess=0.00  t_adapt=0.94  t_burnin=0.18  t_sample=0.70
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.915  ess(avg/worst)=12,595/11,603
+  g/ess_avg = 1.32 ± 0.1016     g/ess_worst = 1.50 ± 0.1171
+  ess_avg/sec (total) = 4,100,783 ± 346,797     ess_worst/sec (total) = 3,566,182 ± 274,608
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_interaction ===
+    h=2.4000  acc=0.617  target=0.850  (too big)
+    h=1.9200  acc=0.902  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.26  t_hess=0.09  t_adapt=1.10  t_burnin=0.30  t_sample=1.17
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.900  ess(avg/worst)=10,226/9088.4
+  g/ess_avg = 1.64 ± 0.0979     g/ess_worst = 1.83 ± 0.1340
+  ess_avg/sec (total) = 2,471,255 ± 148,002     ess_worst/sec (total) = 2,191,610 ± 157,197
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_interaction_z ===
+    h=2.4000  acc=0.627  target=0.850  (too big)
+    h=1.9200  acc=0.900  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.27  t_hess=0.00  t_adapt=1.08  t_burnin=0.29  t_sample=1.15
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.900  ess(avg/worst)=10,593/9618.8
+  g/ess_avg = 1.57 ± 0.0768     g/ess_worst = 1.77 ± 0.1188
+  ess_avg/sec (total) = 2,616,010 ± 126,333     ess_worst/sec (total) = 2,306,935 ± 152,818
+  R-hat(min/max)=1.0000/1.0000
+
+=== earnings_logearn_logheight_male ===
+    h=2.4000  acc=0.684  target=0.850  (too big)
+    h=1.9200  acc=0.916  target=0.880  (ACCEPT)
+  d=4  N=448 (14 shards × 32/shard, 16/system/shard)  t_map=0.20  t_hess=0.00  t_adapt=0.93  t_burnin=0.18  t_sample=0.70
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.915  ess(avg/worst)=11,118/10,497
+  g/ess_avg = 1.51 ± 0.0833     g/ess_worst = 1.65 ± 0.1158
+  ess_avg/sec (total) = 3,568,872 ± 205,641     ess_worst/sec (total) = 3,249,604 ± 226,146
+  R-hat(min/max)=1.0000/1.0000
+
+=== eight_schools_eight_schools_noncentered ===
+    h=2.4000  acc=0.221  target=0.850  (too big)
+    h=1.9200  acc=0.508  target=0.880  (too big)
+    h=1.5360  acc=0.720  target=0.904  (too big)
+    h=1.2288  acc=0.823  target=0.923  (too big)
+    h=0.9830  acc=0.904  target=0.939  (too big)
+    h=0.7864  acc=0.950  target=0.951  (too big)
+    h=0.6291  acc=0.977  target=0.961  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.22  t_hess=0.10  t_adapt=1.53  t_burnin=0.24  t_sample=0.96
+  h=0.6291  n_burn/n_samp=3179/12716  acc=0.977  ess(avg/worst)=16,403/5402.5
+  g/ess_avg = 3.59 ± 0.0880     g/ess_worst = 9.44 ± 0.5595
+  ess_avg/sec (total) = 9,643,632 ± 182,933     ess_worst/sec (total) = 3,158,981 ± 184,908
+  R-hat(min/max)=1.0000/1.0001
+
+=== garch_garch11 ===
+    h=2.4000  acc=0.321  target=0.850  (too big)
+    h=1.9200  acc=0.476  target=0.880  (too big)
+    h=1.5360  acc=0.668  target=0.904  (too big)
+    h=1.2288  acc=0.839  target=0.923  (too big)
+    h=0.9830  acc=0.931  target=0.939  (too big)
+    h=0.7864  acc=0.970  target=0.951  (ACCEPT)
+  d=4  N=448 (14 shards × 32/shard, 16/system/shard)  t_map=0.30  t_hess=0.00  t_adapt=2.63  t_burnin=1.42  t_sample=5.80
+  h=0.7864  n_burn/n_samp=2544/10173  acc=0.970  ess(avg/worst)=9453.2/6442.5
+  g/ess_avg = 4.60 ± 0.2509     g/ess_worst = 6.26 ± 0.5173
+  ess_avg/sec (total) = 370,510 ± 19,328     ess_worst/sec (total) = 252,695 ± 21,083
+  R-hat(min/max)=1.0000/1.0001
+
+=== gp_pois_regr_gp_pois_regr ===
+    h=2.4000  acc=0.140  target=0.850  (too big)
+    h=1.9200  acc=0.156  target=0.880  (too big)
+    h=1.5360  acc=0.160  target=0.904  (too big)
+    h=1.2288  acc=0.186  target=0.923  (too big)
+    h=0.9830  acc=0.208  target=0.939  (too big)
+    h=0.7864  acc=0.286  target=0.951  (too big)
+    h=0.6291  acc=0.347  target=0.961  (too big)
+    h=0.5033  acc=0.448  target=0.969  (too big)
+    h=0.4027  acc=0.574  target=0.975  (too big)
+    h=0.3221  acc=0.753  target=0.980  (too big)
+    h=0.2577  acc=0.879  target=0.984  (too big)
+    h=0.2062  acc=0.936  target=0.987  (too big)
+    h=0.1649  acc=0.971  target=0.990  (too big)
+    h=0.1319  acc=0.972  target=0.992  (too big)
+    h=0.1056  acc=0.997  target=0.993  (ACCEPT)
+  d=13  N=1456 (14 shards × 104/shard, 52/system/shard)  t_map=0.37  t_hess=0.11  t_adapt=13.16  t_burnin=7.89  t_sample=31.91
+  h=0.1056  n_burn/n_samp=18948/75792  acc=0.997  ess(avg/worst)=8467.6/1495.1
+  g/ess_avg = 78.00 ± 2.50     g/ess_worst = 202.3 ± 9.87
+  ess_avg/sec (total) = 194,029 ± 3996.4     ess_worst/sec (total) = 34,263 ± 1674.2
+  R-hat(min/max)=1.0000/1.0003
+
+=== gp_pois_regr_gp_regr ===
+    h=2.4000  acc=0.684  target=0.850  (too big)
+    h=1.9200  acc=0.889  target=0.880  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.35  t_hess=0.00  t_adapt=0.90  t_burnin=0.11  t_sample=0.45
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.897  ess(avg/worst)=9380.4/7298.2
+  g/ess_avg = 1.83 ± 0.1368     g/ess_worst = 2.29 ± 0.2855
+  ess_avg/sec (total) = 3,587,558 ± 257,876     ess_worst/sec (total) = 2,757,303 ± 345,408
+  R-hat(min/max)=1.0000/1.0000
+
+=== hmm_example_hmm_example ===
+    h=2.4000  acc=0.561  target=0.850  (too big)
+    h=1.9200  acc=0.841  target=0.880  (too big)
+    h=1.5360  acc=0.952  target=0.904  (ACCEPT)
+  d=4  N=448 (14 shards × 32/shard, 16/system/shard)  t_map=0.39  t_hess=0.00  t_adapt=1.45  t_burnin=0.55  t_sample=2.17
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.953  ess(avg/worst)=14,530/11,605
+  g/ess_avg = 1.46 ± 0.0738     g/ess_worst = 1.81 ± 0.1685
+  ess_avg/sec (total) = 1,519,206 ± 74,555     ess_worst/sec (total) = 1,194,986 ± 111,097
+  R-hat(min/max)=1.0000/1.0000
+
+=== hudson_lynx_hare_lotka_volterra ===
+E0512 20:48:01.781073  178283 rendezvous.cc:116] [id=7] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781064  178282 rendezvous.cc:116] [id=4] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781064  178275 rendezvous.cc:116] [id=11] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781087  178277 rendezvous.cc:116] [id=6] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781089  178276 rendezvous.cc:116] [id=1] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781090  178285 rendezvous.cc:116] [id=12] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781094  178274 rendezvous.cc:116] [id=2] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781068  178284 rendezvous.cc:116] [id=5] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781100  178281 rendezvous.cc:116] [id=3] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781106  178286 rendezvous.cc:116] [id=10] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781110  178279 rendezvous.cc:116] [id=0] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781110  178278 rendezvous.cc:116] [id=8] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:01.781115  178280 rendezvous.cc:116] [id=9] This thread has been waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` for 20 seconds and may be stuck. Expected 14 threads to join the rendezvous, but not all of them arrived on time.
+E0512 20:48:09.034073  178275 rendezvous.cc:137] [id=11] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 28.178098s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034114  178280 rendezvous.cc:137] [id=9] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 33.563707s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034072  178283 rendezvous.cc:137] [id=7] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 47.723695s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034079  178277 rendezvous.cc:137] [id=6] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 49.727172s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034079  178278 rendezvous.cc:137] [id=8] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 41.969185s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034084  178284 rendezvous.cc:137] [id=5] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 50.867475s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034084  178282 rendezvous.cc:137] [id=4] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 55.668554s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034088  178286 rendezvous.cc:137] [id=10] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 29.19949s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034088  178281 rendezvous.cc:137] [id=3] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 56.23496s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034100  178285 rendezvous.cc:137] [id=12] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 27.260664s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034102  178276 rendezvous.cc:137] [id=1] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 57.326343s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034075  178274 rendezvous.cc:137] [id=2] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 57.193581s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+E0512 20:48:09.034115  178279 rendezvous.cc:137] [id=0] This thread is unstuck waiting for `all reduce RendezvousKey{run_id=RunId: 914160641, global_devices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], num_local_participants=14, collective_op_kind=cross_module, op_id=12}` after 1m5.363025s. Threads joined rendezvous with significant delay, system can be overloaded and threads make progress at different rate. Warning above was a false-positive. Perhaps the timeout is too short.
+    h=2.4000  acc=0.333  target=0.850  (too big)
+    h=1.9200  acc=0.554  target=0.880  (too big)
+    h=1.5360  acc=0.813  target=0.904  (too big)
+    h=1.2288  acc=0.942  target=0.923  (ACCEPT)
+  d=8  N=896 (14 shards × 64/shard, 32/system/shard)  t_map=11.18  t_hess=0.08  t_adapt=108.58  t_burnin=7.40  t_sample=29.87
+  h=1.2288  n_burn/n_samp=1628/6511  acc=0.940  ess(avg/worst)=8083.2/5210.4
+  g/ess_avg = 3.38 ± 0.1241     g/ess_worst = 5.02 ± 0.2990
+  ess_avg/sec (total) = 122,219 ± 4839.3     ess_worst/sec (total) = 78,038 ± 4627.9
+  R-hat(min/max)=1.0000/1.0001
+
+=== kidiq_kidscore_interaction ===
+    h=2.4000  acc=0.600  target=0.850  (too big)
+    h=1.9200  acc=0.895  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.23  t_hess=0.00  t_adapt=0.99  t_burnin=0.14  t_sample=0.55
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.891  ess(avg/worst)=9946.1/9419.6
+  g/ess_avg = 1.67 ± 0.1082     g/ess_worst = 1.81 ± 0.1226
+  ess_avg/sec (total) = 5,079,891 ± 335,997     ess_worst/sec (total) = 4,674,711 ± 309,845
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momhs ===
+    h=2.4000  acc=0.732  target=0.850  (too big)
+    h=1.9200  acc=0.931  target=0.880  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.20  t_hess=0.00  t_adapt=0.65  t_burnin=0.06  t_sample=0.18
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.928  ess(avg/worst)=9191.6/8481.6
+  g/ess_avg = 1.83 ± 0.1493     g/ess_worst = 2.00 ± 0.1957
+  ess_avg/sec (total) = 8,617,770 ± 719,788     ess_worst/sec (total) = 7,826,097 ± 785,846
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momhsiq ===
+    h=2.4000  acc=0.665  target=0.850  (too big)
+    h=1.9200  acc=0.911  target=0.880  (ACCEPT)
+  d=4  N=448 (14 shards × 32/shard, 16/system/shard)  t_map=0.20  t_hess=0.00  t_adapt=0.88  t_burnin=0.09  t_sample=0.35
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.908  ess(avg/worst)=10,403/10,017
+  g/ess_avg = 1.59 ± 0.0982     g/ess_worst = 1.73 ± 0.1235
+  ess_avg/sec (total) = 6,706,087 ± 414,889     ess_worst/sec (total) = 6,134,238 ± 433,451
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_kidscore_momiq ===
+    h=2.4000  acc=0.741  target=0.850  (too big)
+    h=1.9200  acc=0.920  target=0.880  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.19  t_hess=0.00  t_adapt=0.63  t_burnin=0.05  t_sample=0.18
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.927  ess(avg/worst)=11,431/10,727
+  g/ess_avg = 1.45 ± 0.1145     g/ess_worst = 1.59 ± 0.1205
+  ess_avg/sec (total) = 10,714,784 ± 870,981     ess_worst/sec (total) = 9,742,079 ± 731,238
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_c ===
+    h=2.4000  acc=0.613  target=0.850  (too big)
+    h=1.9200  acc=0.892  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.23  t_hess=0.00  t_adapt=0.97  t_burnin=0.14  t_sample=0.58
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.891  ess(avg/worst)=9955.6/9512.0
+  g/ess_avg = 1.67 ± 0.0675     g/ess_worst = 1.86 ± 0.1109
+  ess_avg/sec (total) = 4,843,025 ± 195,941     ess_worst/sec (total) = 4,331,413 ± 255,686
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_c2 ===
+    h=2.4000  acc=0.608  target=0.850  (too big)
+    h=1.9200  acc=0.891  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.21  t_hess=0.00  t_adapt=0.99  t_burnin=0.16  t_sample=0.55
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.891  ess(avg/worst)=9973.9/9425.7
+  g/ess_avg = 1.68 ± 0.0792     g/ess_worst = 1.85 ± 0.1179
+  ess_avg/sec (total) = 5,119,195 ± 246,188     ess_worst/sec (total) = 4,630,394 ± 291,383
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_interaction_z ===
+    h=2.4000  acc=0.607  target=0.850  (too big)
+    h=1.9200  acc=0.894  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.24  t_hess=0.00  t_adapt=0.99  t_burnin=0.15  t_sample=0.55
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.891  ess(avg/worst)=11,280/9998.5
+  g/ess_avg = 1.47 ± 0.0615     g/ess_worst = 1.71 ± 0.1065
+  ess_avg/sec (total) = 5,796,619 ± 255,217     ess_worst/sec (total) = 4,937,998 ± 306,501
+  R-hat(min/max)=1.0000/1.0000
+
+=== kidiq_with_mom_work_kidscore_mom_work ===
+    h=2.4000  acc=0.605  target=0.850  (too big)
+    h=1.9200  acc=0.892  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.23  t_hess=0.00  t_adapt=0.97  t_burnin=0.15  t_sample=0.55
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.891  ess(avg/worst)=9691.3/8898.5
+  g/ess_avg = 1.72 ± 0.1067     g/ess_worst = 1.91 ± 0.1468
+  ess_avg/sec (total) = 5,005,150 ± 307,677     ess_worst/sec (total) = 4,495,888 ± 343,748
+  R-hat(min/max)=1.0000/1.0000
+
+=== kilpisjarvi_mod_kilpisjarvi ===
+    h=2.4000  acc=0.704  target=0.850  (too big)
+    h=1.9200  acc=0.882  target=0.880  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.19  t_hess=0.00  t_adapt=0.61  t_burnin=0.03  t_sample=0.09
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.886  ess(avg/worst)=8977.0/7323.4
+  g/ess_avg = 1.87 ± 0.1297     g/ess_worst = 2.24 ± 0.2121
+  ess_avg/sec (total) = 17,092,825 ± 1,263,741     ess_worst/sec (total) = 14,027,714 ± 1,328,954
+  R-hat(min/max)=1.0000/1.0000
+
+=== low_dim_gauss_mix_low_dim_gauss_mix ===
+    h=2.4000  acc=0.610  target=0.850  (too big)
+    h=1.9200  acc=0.894  target=0.880  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.42  t_hess=0.00  t_adapt=1.82  t_burnin=1.40  t_sample=5.56
+  h=1.9200  n_burn/n_samp=1042/4167  acc=0.896  ess(avg/worst)=11,410/9312.6
+  g/ess_avg = 1.48 ± 0.0571     g/ess_worst = 1.79 ± 0.1342
+  ess_avg/sec (total) = 579,603 ± 22,291     ess_worst/sec (total) = 471,471 ± 34,961
+  R-hat(min/max)=1.0000/1.0000
+
+=== mesquite-mesquite ===
+    h=2.4000  acc=0.420  target=0.850  (too big)
+    h=1.9200  acc=0.679  target=0.880  (too big)
+    h=1.5360  acc=0.884  target=0.904  (too big)
+    h=1.2288  acc=0.962  target=0.923  (ACCEPT)
+  d=8  N=896 (14 shards × 64/shard, 32/system/shard)  t_map=0.22  t_hess=0.00  t_adapt=1.21  t_burnin=0.15  t_sample=0.58
+  h=1.2288  n_burn/n_samp=1628/6511  acc=0.963  ess(avg/worst)=14,533/4315.2
+  g/ess_avg = 2.18 ± 0.0614     g/ess_worst = 6.04 ± 0.3729
+  ess_avg/sec (total) = 11,309,152 ± 325,855     ess_worst/sec (total) = 3,350,401 ± 209,591
+  R-hat(min/max)=1.0000/1.0001
+
+=== mesquite_logmesquite ===
+    h=2.4000  acc=0.420  target=0.850  (too big)
+    h=1.9200  acc=0.689  target=0.880  (too big)
+    h=1.5360  acc=0.886  target=0.904  (too big)
+    h=1.2288  acc=0.963  target=0.923  (ACCEPT)
+  d=8  N=896 (14 shards × 64/shard, 32/system/shard)  t_map=0.24  t_hess=0.00  t_adapt=1.22  t_burnin=0.15  t_sample=0.58
+  h=1.2288  n_burn/n_samp=1628/6511  acc=0.962  ess(avg/worst)=14,484/4334.9
+  g/ess_avg = 2.18 ± 0.0662     g/ess_worst = 5.98 ± 0.4551
+  ess_avg/sec (total) = 11,348,931 ± 314,987     ess_worst/sec (total) = 3,411,688 ± 259,740
+  R-hat(min/max)=1.0000/1.0001
+
+=== mesquite_logmesquite_logva ===
+    h=2.4000  acc=0.524  target=0.850  (too big)
+    h=1.9200  acc=0.778  target=0.880  (too big)
+    h=1.5360  acc=0.925  target=0.904  (ACCEPT)
+  d=5  N=560 (14 shards × 40/shard, 20/system/shard)  t_map=0.21  t_hess=0.00  t_adapt=0.95  t_burnin=0.07  t_sample=0.31
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.927  ess(avg/worst)=10,724/5097.5
+  g/ess_avg = 2.19 ± 0.1108     g/ess_worst = 4.03 ± 0.3926
+  ess_avg/sec (total) = 9,722,290 ± 579,068     ess_worst/sec (total) = 4,672,045 ± 460,036
+  R-hat(min/max)=1.0000/1.0001
+
+=== mesquite_logmesquite_logvas ===
+    h=2.4000  acc=0.422  target=0.850  (too big)
+    h=1.9200  acc=0.680  target=0.880  (too big)
+    h=1.5360  acc=0.883  target=0.904  (too big)
+    h=1.2288  acc=0.962  target=0.923  (ACCEPT)
+  d=8  N=896 (14 shards × 64/shard, 32/system/shard)  t_map=0.23  t_hess=0.00  t_adapt=1.21  t_burnin=0.15  t_sample=0.59
+  h=1.2288  n_burn/n_samp=1628/6511  acc=0.963  ess(avg/worst)=13,847/3942.5
+  g/ess_avg = 2.31 ± 0.0867     g/ess_worst = 6.55 ± 0.5029
+  ess_avg/sec (total) = 10,594,388 ± 423,403     ess_worst/sec (total) = 3,028,977 ± 237,244
+  R-hat(min/max)=1.0000/1.0001
+
+=== mesquite_logmesquite_logvash ===
+    h=2.4000  acc=0.446  target=0.850  (too big)
+    h=1.9200  acc=0.708  target=0.880  (too big)
+    h=1.5360  acc=0.900  target=0.904  (too big)
+    h=1.2288  acc=0.967  target=0.923  (ACCEPT)
+  d=7  N=784 (14 shards × 56/shard, 28/system/shard)  t_map=0.20  t_hess=0.00  t_adapt=1.17  t_burnin=0.13  t_sample=0.52
+  h=1.2288  n_burn/n_samp=1628/6511  acc=0.967  ess(avg/worst)=14,549/4573.7
+  g/ess_avg = 2.18 ± 0.0838     g/ess_worst = 5.65 ± 0.3921
+  ess_avg/sec (total) = 11,037,669 ± 440,050     ess_worst/sec (total) = 3,473,971 ± 239,383
+  R-hat(min/max)=1.0000/1.0001
+
+=== mesquite_logmesquite_logvolume ===
+    h=2.4000  acc=0.659  target=0.850  (too big)
+    h=1.9200  acc=0.862  target=0.880  (too big)
+    h=1.5360  acc=0.955  target=0.904  (ACCEPT)
+  d=3  N=336 (14 shards × 24/shard, 12/system/shard)  t_map=0.18  t_hess=0.00  t_adapt=0.62  t_burnin=0.03  t_sample=0.11
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.955  ess(avg/worst)=12,266/8261.8
+  g/ess_avg = 1.80 ± 0.1166     g/ess_worst = 2.50 ± 0.2591
+  ess_avg/sec (total) = 18,735,546 ± 1,288,117     ess_worst/sec (total) = 12,590,664 ± 1,298,490
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1972_nes ===
+    h=2.4000  acc=0.461  target=0.850  (too big)
+    h=1.9200  acc=0.847  target=0.880  (too big)
+    h=1.5360  acc=0.964  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.29  t_hess=0.00  t_adapt=3.37  t_burnin=2.75  t_sample=11.31
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.965  ess(avg/worst)=18,638/16,809
+  g/ess_avg = 1.12 ± 0.0268     g/ess_worst = 1.28 ± 0.0556
+  ess_avg/sec (total) = 926,735 ± 21,948     ess_worst/sec (total) = 805,731 ± 34,428
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1976_nes ===
+    h=2.4000  acc=0.454  target=0.850  (too big)
+    h=1.9200  acc=0.844  target=0.880  (too big)
+    h=1.5360  acc=0.964  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.29  t_hess=0.00  t_adapt=3.16  t_burnin=2.54  t_sample=10.21
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.965  ess(avg/worst)=18,558/16,297
+  g/ess_avg = 1.13 ± 0.0254     g/ess_worst = 1.31 ± 0.0597
+  ess_avg/sec (total) = 1,021,251 ± 22,481     ess_worst/sec (total) = 873,149 ± 39,362
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1980_nes ===
+    h=2.4000  acc=0.447  target=0.850  (too big)
+    h=1.9200  acc=0.836  target=0.880  (too big)
+    h=1.5360  acc=0.961  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.32  t_hess=0.00  t_adapt=2.51  t_burnin=1.53  t_sample=6.04
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.962  ess(avg/worst)=19,037/16,322
+  g/ess_avg = 1.10 ± 0.0240     g/ess_worst = 1.29 ± 0.0597
+  ess_avg/sec (total) = 1,777,673 ± 38,962     ess_worst/sec (total) = 1,496,782 ± 68,867
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1984_nes ===
+    h=2.4000  acc=0.449  target=0.850  (too big)
+    h=1.9200  acc=0.843  target=0.880  (too big)
+    h=1.5360  acc=0.965  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.30  t_hess=0.00  t_adapt=3.26  t_burnin=2.64  t_sample=10.69
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.965  ess(avg/worst)=19,034/17,497
+  g/ess_avg = 1.10 ± 0.0258     g/ess_worst = 1.25 ± 0.0577
+  ess_avg/sec (total) = 1,002,012 ± 22,972     ess_worst/sec (total) = 873,109 ± 39,171
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1988_nes ===
+    h=2.4000  acc=0.457  target=0.850  (too big)
+    h=1.9200  acc=0.844  target=0.880  (too big)
+    h=1.5360  acc=0.965  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.30  t_hess=0.00  t_adapt=3.08  t_burnin=2.42  t_sample=9.75
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.965  ess(avg/worst)=18,804/17,243
+  g/ess_avg = 1.11 ± 0.0233     g/ess_worst = 1.25 ± 0.0492
+  ess_avg/sec (total) = 1,084,758 ± 22,869     ess_worst/sec (total) = 962,697 ± 37,731
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1992_nes ===
+    h=2.4000  acc=0.460  target=0.850  (too big)
+    h=1.9200  acc=0.842  target=0.880  (too big)
+    h=1.5360  acc=0.965  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.30  t_hess=0.00  t_adapt=3.46  t_burnin=2.95  t_sample=11.79
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.965  ess(avg/worst)=18,463/15,968
+  g/ess_avg = 1.14 ± 0.0263     g/ess_worst = 1.31 ± 0.0571
+  ess_avg/sec (total) = 879,776 ± 20,086     ess_worst/sec (total) = 755,894 ± 32,719
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes1996_nes ===
+    h=2.4000  acc=0.459  target=0.850  (too big)
+    h=1.9200  acc=0.843  target=0.880  (too big)
+    h=1.5360  acc=0.964  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.30  t_hess=0.00  t_adapt=2.99  t_burnin=2.33  t_sample=9.16
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.965  ess(avg/worst)=18,594/17,576
+  g/ess_avg = 1.12 ± 0.0272     g/ess_worst = 1.26 ± 0.0511
+  ess_avg/sec (total) = 1,142,292 ± 27,498     ess_worst/sec (total) = 1,012,803 ± 40,917
+  R-hat(min/max)=1.0000/1.0000
+
+=== nes2000_nes ===
+    h=2.4000  acc=0.459  target=0.850  (too big)
+    h=1.9200  acc=0.829  target=0.880  (too big)
+    h=1.5360  acc=0.958  target=0.904  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.30  t_hess=0.00  t_adapt=2.01  t_burnin=0.97  t_sample=3.89
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.959  ess(avg/worst)=17,845/15,567
+  g/ess_avg = 1.17 ± 0.0273     g/ess_worst = 1.36 ± 0.0694
+  ess_avg/sec (total) = 2,576,182 ± 59,256     ess_worst/sec (total) = 2,215,716 ± 110,819
+  R-hat(min/max)=1.0000/1.0000
+
+=== one_comp_mm_elim_abs_one_comp_mm_elim_abs ===
+    h=2.4000  acc=0.326  target=0.850  (too big)
+    h=1.9200  acc=0.448  target=0.880  (too big)
+    h=1.5360  acc=0.631  target=0.904  (too big)
+    h=1.2288  acc=0.764  target=0.923  (too big)
+    h=0.9830  acc=0.903  target=0.939  (too big)
+    h=0.7864  acc=0.945  target=0.951  (too big)
+    h=0.6291  acc=0.969  target=0.961  (ACCEPT)
+  d=4  N=448 (14 shards × 32/shard, 16/system/shard)  t_map=1.50  t_hess=0.00  t_adapt=97.60  t_burnin=24.63  t_sample=95.91
+  h=0.6291  n_burn/n_samp=3179/12716  acc=0.973  ess(avg/worst)=2955.3/266.0
+  g/ess_avg = 98.31 ± 8.71     g/ess_worst = 189.7 ± 17.11
+  ess_avg/sec (total) = 6952.0 ± 500.2     ess_worst/sec (total) = 631.6 ± 58.69
+  R-hat(min/max)=1.0001/1.0019
+
+=== sblrc_blr ===
+    h=2.4000  acc=0.535  target=0.850  (too big)
+    h=1.9200  acc=0.821  target=0.880  (too big)
+    h=1.5360  acc=0.947  target=0.904  (ACCEPT)
+  d=6  N=672 (14 shards × 48/shard, 24/system/shard)  t_map=0.20  t_hess=0.00  t_adapt=1.10  t_burnin=0.11  t_sample=0.42
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.948  ess(avg/worst)=13,651/8274.0
+  g/ess_avg = 1.60 ± 0.0870     g/ess_worst = 2.52 ± 0.1865
+  ess_avg/sec (total) = 11,085,281 ± 693,885     ess_worst/sec (total) = 6,728,114 ± 500,084
+  R-hat(min/max)=1.0000/1.0000
+
+=== sblri_blr ===
+    h=2.4000  acc=0.534  target=0.850  (too big)
+    h=1.9200  acc=0.818  target=0.880  (too big)
+    h=1.5360  acc=0.948  target=0.904  (ACCEPT)
+  d=6  N=672 (14 shards × 48/shard, 24/system/shard)  t_map=0.19  t_hess=0.00  t_adapt=1.07  t_burnin=0.10  t_sample=0.37
+  h=1.5360  n_burn/n_samp=1303/5209  acc=0.948  ess(avg/worst)=14,554/9395.1
+  g/ess_avg = 1.49 ± 0.0488     g/ess_worst = 2.21 ± 0.1796
+  ess_avg/sec (total) = 13,209,574 ± 422,267     ess_worst/sec (total) = 8,551,474 ± 706,482
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 45/45 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_9way/bench_coupled_makla.npz
+
+Skipping 3-way comparison: missing bench_makla.npz, bench_nuts.npz

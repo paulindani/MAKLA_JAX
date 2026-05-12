@@ -1,0 +1,47 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_coupled_mala] jax 0.10.0, devices=14, INDEPENDENT_SHARDS=True, n_shards=14
+[bench_coupled_mala] BENCH_ONLY filter -> 2 models
+
+=== synthetic_banana_gc_d2 ===
+    h=1.0000  acc=0.135  target=0.574  (too big)
+    h=0.8000  acc=0.155  target=0.574  (too big)
+    h=0.6400  acc=0.175  target=0.574  (too big)
+    h=0.5120  acc=0.198  target=0.574  (too big)
+    h=0.4096  acc=0.226  target=0.574  (too big)
+    h=0.3277  acc=0.214  target=0.574  (too big)
+    h=0.2621  acc=0.228  target=0.574  (too big)
+    h=0.2097  acc=0.223  target=0.574  (too big)
+    h=0.1678  acc=0.257  target=0.574  (too big)
+    h=0.1342  acc=0.258  target=0.574  (too big)
+    h=0.1074  acc=0.261  target=0.574  (too big)
+    h=0.0859  acc=0.295  target=0.574  (too big)
+    h=0.0687  acc=0.328  target=0.574  (too big)
+    h=0.0550  acc=0.334  target=0.574  (too big)
+    h=0.0440  acc=0.352  target=0.574  (too big)
+    h=0.0352  acc=0.427  target=0.574  (too big)
+    h=0.0281  acc=0.418  target=0.574  (too big)
+    h=0.0225  acc=0.447  target=0.574  (too big)
+    h=0.0180  acc=0.486  target=0.574  (too big)
+    h=0.0144  acc=0.458  target=0.574  (too big)
+    h=0.0115  acc=0.547  target=0.574  (too big)
+    h=0.0092  acc=0.614  target=0.574  (ACCEPT)
+  d=2  N=224 (14 shards × 16/shard, 8/system/shard)  t_map=0.17  t_hess=0.08  t_adapt=2.83  t_burnin=1.39  t_sample=5.73
+  h=0.0092  n_burn/n_samp=216841/867362  acc=0.559  ess(avg/worst)=84.70/73.46
+  g/ess_avg = 20,667 ± 4376.9     g/ess_worst = 23,433 ± 5954.3
+  ess_avg/sec (total) = 1747.9 ± 345.1     ess_worst/sec (total) = 1538.0 ± 374.8
+  R-hat(min/max)=1.0053/1.0069
+
+=== synthetic_student_t_d10 ===
+    h=1.0000  acc=0.293  target=0.574  (too big)
+    h=0.8000  acc=0.353  target=0.574  (too big)
+    h=0.6400  acc=0.402  target=0.574  (too big)
+    h=0.5120  acc=0.471  target=0.574  (too big)
+    h=0.4096  acc=0.555  target=0.574  (too big)
+    h=0.3277  acc=0.617  target=0.574  (ACCEPT)
+  d=10  N=1120 (14 shards × 80/shard, 40/system/shard)  t_map=0.17  t_hess=0.10  t_adapt=1.40  t_burnin=0.40  t_sample=1.51
+  h=0.3277  n_burn/n_samp=6104/24415  acc=0.614  ess(avg/worst)=1442.9/1392.9
+  g/ess_avg = 33.79 ± 2.74     g/ess_worst = 35.15 ± 3.02
+  ess_avg/sec (total) = 539,721 ± 43,521     ess_worst/sec (total) = 518,634 ± 44,159
+  R-hat(min/max)=1.0003/1.0003
+
+Done. 2/2 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_8way_synthetic/bench_coupled_mala_fxa.npz

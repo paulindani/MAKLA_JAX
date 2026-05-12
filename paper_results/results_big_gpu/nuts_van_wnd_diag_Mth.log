@@ -1,0 +1,18 @@
+[bench_common] BENCH_USE_X64=0  default_dtype=float32
+[bench_nuts] n_devices=1  shards=1  par_per_shard=140
+[bench_nuts] BENCH_ONLY filter -> 1 models
+
+=== Mth_data_Mth_model ===
+  [warmup] mode=window_diag  t_adapt=6.2s  step_size=0.3217  acc=0.793  inv_mass_shape=(394,)
+  [burnin] chunked: 2000 iters in chunks of 500
+  [burnin] t_burnin=2.4s  (2000 NUTS iters)
+  [sample] chunked: 8000 iters in chunks of 500
+  [sample] t_sample=9.2s  (8000 NUTS iters, ~15.0 grads/iter, mean_acc=0.830)
+  t_map=1.69  t_hess=0.11  t_adapt=6.15  t_burnin=2.44  t_sample=9.17
+  variant: precond=vanilla  warmup=window_diag  inv_mass_shape=(394,)  max_doublings=10  div_thr=1000
+  step=0.3217  grads/iter=15.00  ess(avg/worst)=17,863/927.6
+  g/ess_avg = 7.93 ± 0.2107     g/ess_worst = 128.2 ± 14.00
+  ess_avg/sec (total) = 278,412 ± 2871.8     ess_worst/sec (total) = 14,468 ± 1645.9
+  R-hat(min/max)=1.0000/1.0005
+
+Done. 1/1 succeeded. NPZ: results_big/bench_nuts_van_wnd_diag_Mth.npz

@@ -1,0 +1,26 @@
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+[bench_3phase_atf] devices=14  shards=14  par_per_shard=10
+  ADAPT_TIME=5000.0  RESET_TIMES=[250.0, 500.0, 750.0, 1000.0, 1250.0, 1500.0, 1750.0, 2000.0, 2250.0, 2500.0]  PRR=0.5
+  NUM_SYSTEMS=2
+  H_START=2.4  H_DECREASE_FACTOR=0.8  TARGET=16.0
+  BURNIN_TIME=5000.0  SAMPLE_TIME=30000.0
+  N_CHAINS_ADAPT=20  N_CHAINS_SAMPLE=140
+  GAM=0.1  INIT_NOISE=1.0  EPS=1e-06  C_INIT=1.0
+[bench_3phase_atf] BENCH_ONLY filter -> 1 models
+
+=== GLMM_data_GLMM1_model ===
+    [adapt] h=2.4000  acc_check=0.227  target=0.850  (too big)
+    [adapt] h=1.9200  acc_check=0.235  target=0.880  (too big)
+    [adapt] h=1.5360  acc_check=0.548  target=0.904  (too big)
+    [adapt] h=1.2288  acc_check=0.892  target=0.923  (too big)
+    [adapt] h=0.9830  acc_check=0.931  target=0.939  (too big)
+    [adapt] h=0.7864  acc_check=0.960  target=0.951  (ACCEPT)
+    [refine] h=0.7864  acc=0.962  target=0.951  (ACCEPT)
+    [refine ↑] h=0.9830  acc=0.932  target=0.939  (too big)
+  d=237  t_map=0.46  t_hess=0.18  t_adapt=34.48  t_h_refine=0.89  t_burnin=4.36  t_sample=28.35
+  h=0.7864  n_burn/n_samp=6358/38147  adapt_acc=0.960  sample_acc=0.961  ess(avg/worst)=35,785/17,534
+  g/ess_avg = 2.23 ± 0.0179     g/ess_worst = 4.90 ± 0.3577
+  ess_avg/sec (total) = 180,405 ± 1593.8     ess_worst/sec (total) = 77,353 ± 5310.5
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 1/1 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_2sys_GLMM1.npz

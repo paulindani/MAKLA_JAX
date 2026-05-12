@@ -1,0 +1,21 @@
+[bench_common] BENCH_USE_X64=0  default_dtype=float32  matmul_precision=highest
+[bench_makla] n_devices=1  shards=1  par_per_shard=140
+[bench_makla] BENCH_ONLY filter -> 1 models: ['fims_Aus_Jpn_irt_2pl_latent_reg_irt']
+
+=== fims_Aus_Jpn_irt_2pl_latent_reg_irt ===
+    h=2.4000  acc=0.158  target=0.850  (too big)
+    h=1.9200  acc=0.183  target=0.880  (too big)
+    h=1.5360  acc=0.208  target=0.904  (too big)
+    h=1.2288  acc=0.247  target=0.923  (too big)
+    h=0.9830  acc=0.342  target=0.939  (too big)
+    h=0.7864  acc=0.502  target=0.951  (too big)
+    h=0.6291  acc=0.777  target=0.961  (too big)
+    h=0.5033  acc=0.934  target=0.969  (too big)
+    h=0.4027  acc=0.985  target=0.975  (ACCEPT)
+  t_map=1.97  t_hess=0.38  t_adapt=2.39  t_burnin=6.20  t_sample=38.99
+  h=0.4027  n_burn/n_samp=12418/74506  acc=0.974  ess(avg/worst)=953.9/5.43
+  g/ess_avg = 1178.8 ± 19.15     g/ess_worst = 27,249 ± 2462.9
+  ess_avg/sec (total) = 3499.2 ± 89.86     ess_worst/sec (total) = 19.80 ± 1.86
+  R-hat(min/max)=1.0000/1.1078
+
+Done. 1/1 succeeded. NPZ: results_big_gpu/bench_makla_2pl_irt.npz

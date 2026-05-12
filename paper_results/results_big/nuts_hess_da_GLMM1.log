@@ -1,0 +1,18 @@
+2026-05-09 13:33:57,249 - jax._src.xla_bridge - INFO - Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: dlopen(libtpu.so, 0x0001): tried: 'libtpu.so' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibtpu.so' (no such file), '/usr/lib/libtpu.so' (no such file, not in dyld cache), 'libtpu.so' (no such file)
+[bench_nuts] n_devices=14  shards=14  par_per_shard=10
+[bench_nuts] BENCH_ONLY filter -> 1 models
+
+=== GLMM_data_GLMM1_model ===
+  [warmup] mode=da  t_adapt=1.3s  step_size=0.4202  acc=0.798  inv_mass_shape=(237,)
+  [burnin] chunked: 2000 iters in chunks of 500
+  [burnin] t_burnin=71.6s  (2000 NUTS iters)
+  [sample] chunked: 8000 iters in chunks of 500
+  [sample] t_sample=287.3s  (8000 NUTS iters, ~81.0 grads/iter, mean_acc=0.809)
+  t_map=0.44  t_hess=0.12  t_adapt=1.28  t_burnin=71.60  t_sample=287.28
+  variant: precond=hess  warmup=da  inv_mass_shape=(237,)  max_doublings=10  div_thr=1000
+  step=0.4202  grads/iter=80.99  ess(avg/worst)=8231.4/5688.7
+  g/ess_avg = 79.38 ± 0.6570     g/ess_worst = 127.0 ± 8.14
+  ess_avg/sec (total) = 4099.8 ± 35.69     ess_worst/sec (total) = 2495.7 ± 155.7
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 1/1 succeeded. NPZ: /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_nuts_hess_da_GLMM1.npz

@@ -1,0 +1,153 @@
+
+======================================================================
+  Model: GLMM1 (GLMM_data_GLMM1_model)
+======================================================================
+
+[makla | GLMM1] SKIPPED via --skip-sampler
+
+[1sys | GLMM1] launching /Users/danielpaulin/venv314/bin/python -u /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[1sys | GLMM1] model = GLMM_data_GLMM1_model
+[1sys | GLMM1] env override: {'BENCH_MODELS_PKG': 'jax_models_big,jax_models', 'BENCH_INTEGRATOR': 'bcss2', 'BENCH_N_CHAINS_ADAPT': '20', 'BENCH_ADAPT_TIME': '5000', 'BENCH_RESET_TIMES': '250,500,750,1000,1250,1500,1750,2000,2250,2500', 'BENCH_BURNIN_TIME': '5000', 'BENCH_SAMPLE_TIME': '10000', 'BENCH_NUM_SYSTEMS': '1'}
+[1sys | GLMM1] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/1sys_GLMM1.log
+[1sys | GLMM1] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_1sys_GLMM1.npz
+[1sys | GLMM1] DONE in 45.6s
+
+[2sys | GLMM1] launching /Users/danielpaulin/venv314/bin/python -u /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[2sys | GLMM1] model = GLMM_data_GLMM1_model
+[2sys | GLMM1] env override: {'BENCH_MODELS_PKG': 'jax_models_big,jax_models', 'BENCH_INTEGRATOR': 'bcss2', 'BENCH_N_CHAINS_ADAPT': '20', 'BENCH_ADAPT_TIME': '5000', 'BENCH_RESET_TIMES': '250,500,750,1000,1250,1500,1750,2000,2250,2500', 'BENCH_BURNIN_TIME': '5000', 'BENCH_SAMPLE_TIME': '10000', 'BENCH_NUM_SYSTEMS': '2'}
+[2sys | GLMM1] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/2sys_GLMM1.log
+[2sys | GLMM1] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_2sys_GLMM1.npz
+[2sys | GLMM1] DONE in 54.3s
+
+[nuts_hess_da | GLMM1] SKIPPED via --skip-sampler
+
+[nuts_hess_wnd_diag | GLMM1] SKIPPED via --skip-sampler
+
+[nuts_hess_wnd_full | GLMM1] SKIPPED via --skip-sampler
+
+[nuts_van_wnd_diag | GLMM1] SKIPPED via --skip-sampler
+
+[nuts_van_wnd_full | GLMM1] SKIPPED via --skip-sampler
+
+======================================================================
+  Model: Mth (Mth_data_Mth_model)
+======================================================================
+
+[makla | Mth] SKIPPED via --skip-sampler
+
+[1sys | Mth] launching /Users/danielpaulin/venv314/bin/python -u /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[1sys | Mth] model = Mth_data_Mth_model
+[1sys | Mth] env override: {'BENCH_MODELS_PKG': 'jax_models_big,jax_models', 'BENCH_INTEGRATOR': 'bcss2', 'BENCH_N_CHAINS_ADAPT': '20', 'BENCH_ADAPT_TIME': '5000', 'BENCH_RESET_TIMES': '250,500,750,1000,1250,1500,1750,2000,2250,2500', 'BENCH_BURNIN_TIME': '5000', 'BENCH_SAMPLE_TIME': '10000', 'BENCH_NUM_SYSTEMS': '1'}
+[1sys | Mth] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/1sys_Mth.log
+[1sys | Mth] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_1sys_Mth.npz
+[1sys | Mth] DONE in 192.1s
+
+[2sys | Mth] launching /Users/danielpaulin/venv314/bin/python -u /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[2sys | Mth] model = Mth_data_Mth_model
+[2sys | Mth] env override: {'BENCH_MODELS_PKG': 'jax_models_big,jax_models', 'BENCH_INTEGRATOR': 'bcss2', 'BENCH_N_CHAINS_ADAPT': '20', 'BENCH_ADAPT_TIME': '5000', 'BENCH_RESET_TIMES': '250,500,750,1000,1250,1500,1750,2000,2250,2500', 'BENCH_BURNIN_TIME': '5000', 'BENCH_SAMPLE_TIME': '10000', 'BENCH_NUM_SYSTEMS': '2'}
+[2sys | Mth] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/2sys_Mth.log
+[2sys | Mth] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_2sys_Mth.npz
+[2sys | Mth] DONE in 225.9s
+
+[nuts_hess_da | Mth] SKIPPED via --skip-sampler
+
+[nuts_hess_wnd_diag | Mth] SKIPPED via --skip-sampler
+
+[nuts_hess_wnd_full | Mth] SKIPPED via --skip-sampler
+
+[nuts_van_wnd_diag | Mth] SKIPPED via --skip-sampler
+
+[nuts_van_wnd_full | Mth] SKIPPED via --skip-sampler
+
+======================================================================
+  Model: 2pl_irt (fims_Aus_Jpn_irt_2pl_latent_reg_irt)
+======================================================================
+
+[makla | 2pl_irt] SKIPPED via --skip-sampler
+
+[1sys | 2pl_irt] launching /Users/danielpaulin/venv314/bin/python -u /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[1sys | 2pl_irt] model = fims_Aus_Jpn_irt_2pl_latent_reg_irt
+[1sys | 2pl_irt] env override: {'BENCH_MODELS_PKG': 'jax_models_big,jax_models', 'BENCH_INTEGRATOR': 'bcss2', 'BENCH_N_CHAINS_ADAPT': '20', 'BENCH_ADAPT_TIME': '5000', 'BENCH_RESET_TIMES': '250,500,750,1000,1250,1500,1750,2000,2250,2500', 'BENCH_BURNIN_TIME': '5000', 'BENCH_SAMPLE_TIME': '10000', 'BENCH_NUM_SYSTEMS': '1'}
+[1sys | 2pl_irt] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/1sys_2pl_irt.log
+[1sys | 2pl_irt] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_1sys_2pl_irt.npz
+[1sys | 2pl_irt] DONE in 506.2s
+
+[2sys | 2pl_irt] launching /Users/danielpaulin/venv314/bin/python -u /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/bench_3phase_atf.py
+[2sys | 2pl_irt] model = fims_Aus_Jpn_irt_2pl_latent_reg_irt
+[2sys | 2pl_irt] env override: {'BENCH_MODELS_PKG': 'jax_models_big,jax_models', 'BENCH_INTEGRATOR': 'bcss2', 'BENCH_N_CHAINS_ADAPT': '20', 'BENCH_ADAPT_TIME': '5000', 'BENCH_RESET_TIMES': '250,500,750,1000,1250,1500,1750,2000,2250,2500', 'BENCH_BURNIN_TIME': '5000', 'BENCH_SAMPLE_TIME': '10000', 'BENCH_NUM_SYSTEMS': '2'}
+[2sys | 2pl_irt] log -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/2sys_2pl_irt.log
+[2sys | 2pl_irt] npz -> /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big/bench_2sys_2pl_irt.npz
+[2sys | 2pl_irt] DONE in 549.4s
+
+[nuts_hess_da | 2pl_irt] SKIPPED via --skip-sampler
+
+[nuts_hess_wnd_diag | 2pl_irt] SKIPPED via --skip-sampler
+
+[nuts_hess_wnd_full | 2pl_irt] SKIPPED via --skip-sampler
+
+[nuts_van_wnd_diag | 2pl_irt] SKIPPED via --skip-sampler
+
+[nuts_van_wnd_full | 2pl_irt] SKIPPED via --skip-sampler
+
+======================================================================
+Wall-time per (sampler, model):
+  1sys | GLMM1                        45.6s
+  2sys | GLMM1                        54.3s
+  1sys | Mth                          192.1s
+  2sys | Mth                          225.9s
+  1sys | 2pl_irt                      506.2s
+  2sys | 2pl_irt                      549.4s
+[bench_common] BENCH_USE_X64=1  default_dtype=float64  matmul_precision=highest
+
+================================================================================
+  Summary -- /Users/danielpaulin/Library/CloudStorage/GoogleDrive-paulindani@gmail.com/My Drive/MAKLA/results_big
+  (point estimates from all chains; SD via B=200 bootstrap, see _sd cols)
+================================================================================
+
+  grad_per_ess_avg
+  sampler                        GLMM1           Mth       2pl_irt
+  ----------------------------------------------------------------
+  makla                           2.27         30.36        1475.1
+  1sys                            2.21          3.58          4.49
+  2sys                            2.24          4.04          4.85
+  nuts_hess_da                   79.98         202.3         698.5
+  nuts_hess_wnd_diag              6.18         15.28         155.5
+  nuts_hess_wnd_full              8.66         12.11        1016.1
+  nuts_van_wnd_diag               6.45          8.23         36.84
+  nuts_van_wnd_full               8.71         16.62         24.44
+
+  grad_per_ess_max
+  sampler                        GLMM1           Mth       2pl_irt
+  ----------------------------------------------------------------
+  makla                           5.64         551.8        25,745
+  1sys                            4.16         89.40         14.98
+  2sys                            4.43         125.5         14.41
+  nuts_hess_da                   113.9        1566.5        3636.2
+  nuts_hess_wnd_diag              9.65         248.8         747.4
+  nuts_hess_wnd_full             12.81         75.30        2395.0
+  nuts_van_wnd_diag              11.24         116.8         279.5
+  nuts_van_wnd_full              12.98         89.34         52.90
+
+  _direct_ess_min_per_sec_total
+  sampler                        GLMM1           Mth       2pl_irt
+  ----------------------------------------------------------------
+  makla                         70,547         189.2          1.18
+  1sys                          97,851        1137.7        2023.5
+  2sys                          90,215         818.9        2111.6
+  nuts_hess_da                  2772.3         73.62          6.56
+  nuts_hess_wnd_diag            47,201         583.6         50.29
+  nuts_hess_wnd_full            19,868        1170.3          9.03
+  nuts_van_wnd_diag             54,124        1636.7         171.3
+  nuts_van_wnd_full             26,518         792.9         470.7
+
+  rhat_max
+  sampler                        GLMM1           Mth       2pl_irt
+  ----------------------------------------------------------------
+  makla                         1.0000        1.0010        1.1002
+  1sys                          1.0000        1.0014        1.0003
+  2sys                          1.0000        1.0016        1.0003
+  nuts_hess_da                  1.0000        1.0004        1.0003
+  nuts_hess_wnd_diag            1.0000        1.0004        1.0001
+  nuts_hess_wnd_full            1.0000        1.0003        1.0001
+  nuts_van_wnd_diag             1.0000        1.0004        1.0002
+  nuts_van_wnd_full             1.0000        1.0003        1.0000

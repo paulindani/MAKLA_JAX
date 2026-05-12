@@ -1,0 +1,29 @@
+2026-05-08 12:37:00,831 - jax._src.xla_bridge - INFO - Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: dlopen(libtpu.so, 0x0001): tried: 'libtpu.so' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibtpu.so' (no such file), '/usr/lib/libtpu.so' (no such file, not in dyld cache), 'libtpu.so' (no such file)
+2026-05-08 12:37:01,036 - arviz - INFO - Found 'auto' as default backend, checking available backends
+2026-05-08 12:37:01,073 - arviz - INFO - Matplotlib is available, defining as default backend
+2026-05-08 12:37:01,125 - arviz - INFO - arviz_base 1.1.0 available, exposing its functions as part of the `arviz` namespace
+2026-05-08 12:37:01,328 - arviz - INFO - arviz_stats 1.1.0 available, exposing its functions as part of the `arviz` namespace
+2026-05-08 12:37:01,419 - arviz - INFO - arviz_plots 1.1.0 available, exposing its functions as part of the `arviz` namespace
+[bench_makla_big] n_devices=14  shards=14  par_per_shard=10
+[bench_makla_big] models = ['Mth_data_Mth_model']
+
+=== Mth_data_Mth_model ===
+    h=2.4000  acc=0.140  target=0.850  (too big)
+    h=1.9200  acc=0.161  target=0.880  (too big)
+    h=1.5360  acc=0.182  target=0.904  (too big)
+    h=1.2288  acc=0.201  target=0.923  (too big)
+    h=0.9830  acc=0.214  target=0.939  (too big)
+    h=0.7864  acc=0.233  target=0.951  (too big)
+    h=0.6291  acc=0.255  target=0.961  (too big)
+    h=0.5033  acc=0.316  target=0.969  (too big)
+    h=0.4027  acc=0.567  target=0.975  (too big)
+    h=0.3221  acc=0.890  target=0.980  (too big)
+    h=0.2577  acc=0.982  target=0.984  (too big)
+    h=0.2062  acc=0.991  target=0.987  (ACCEPT)
+  t_map=0.85  t_hess=0.12  t_adapt=25.42  t_burnin=64.82  t_sample=390.22
+  h=0.2062  n_burn/n_samp=24254/145520  acc=0.991  ess(avg/worst)=19,507/527.4
+  g/ess_avg = 30.10 ± 0.8308     g/ess_worst = 544.6 ± 62.93
+  ess_avg/sec (total) = 7154.8 ± 62.53     ess_worst/sec (total) = 194.5 ± 24.09
+  R-hat(min/max)=1.0000/1.0010
+
+Done. 1/1 succeeded. NPZ: results_big/bench_makla_Mth.npz

@@ -1,0 +1,18 @@
+[bench_common] BENCH_USE_X64=0  default_dtype=float32  matmul_precision=highest
+[bench_makla] n_devices=1  shards=1  par_per_shard=140
+[bench_makla] BENCH_ONLY filter -> 1 models: ['GLMM_data_GLMM1_model']
+
+=== GLMM_data_GLMM1_model ===
+    h=2.4000  acc=0.238  target=0.850  (too big)
+    h=1.9200  acc=0.563  target=0.880  (too big)
+    h=1.5360  acc=0.818  target=0.904  (too big)
+    h=1.2288  acc=0.892  target=0.923  (too big)
+    h=0.9830  acc=0.931  target=0.939  (too big)
+    h=0.7864  acc=0.959  target=0.951  (ACCEPT)
+  t_map=1.04  t_hess=0.40  t_adapt=0.21  t_burnin=0.68  t_sample=3.99
+  h=0.7864  n_burn/n_samp=6358/38147  acc=0.958  ess(avg/worst)=36,946/14,482
+  g/ess_avg = 2.22 ± 0.0190     g/ess_worst = 5.69 ± 0.4283
+  ess_avg/sec (total) = 1,322,038 ± 11,613     ess_worst/sec (total) = 472,911 ± 34,705
+  R-hat(min/max)=1.0000/1.0000
+
+Done. 1/1 succeeded. NPZ: results_big_gpu/bench_makla_GLMM1.npz
